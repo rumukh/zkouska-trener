@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cut">
+<title>Zkouška trenér · Anatomie & První pomoc</title>
+<meta name="description" content="Hravá příprava na zkušební testy z anatomie a první pomoci. Vysvětlení ke každé odpovědi, volitelný ruský překlad.">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🫀</text></svg>">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <button class="logo" id="homeBtn" aria-label="Domů">🫀 <span data-t="appName"></span></button>
+  <div class="stats">
+    <span title="XP" class="pill">⭐ <b id="xp">0</b></span>
+    <span title="Série dní" class="pill">🔥 <b id="streak">0</b></span>
+  </div>
+  <button class="icon" id="settingsBtn" aria-label="Nastavení">⚙️</button>
+</header>
+<main id="app"></main>
+<dialog id="settings">
+  <form method="dialog">
+    <h2 data-t="settings"></h2>
+    <label class="row"><span data-t="uiLang"></span>
+      <select id="uiLang"><option value="cs">Čeština</option><option value="ru">Русский</option></select></label>
+    <label class="row"><span data-t="subtitles"></span><input type="checkbox" id="subs"></label>
+    <p class="hint" data-t="subtitlesHint"></p>
+    <label class="row"><span data-t="explLang"></span>
+      <select id="explLang"><option value="cs">Čeština</option><option value="ru">Русский</option><option value="both">CS + RU</option></select></label>
+    <label class="row"><span data-t="sound"></span><input type="checkbox" id="sound"></label>
+    <hr>
+    <button type="button" class="danger" id="resetBtn" data-t="reset"></button>
+    <menu><button value="ok" class="primary">OK</button></menu>
+  </form>
+</dialog>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
