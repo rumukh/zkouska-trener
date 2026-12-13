@@ -9,7 +9,7 @@ A playful trainer for Czech practice exams in **anatomy** (*Zkušební test anat
 - 📝 Mock exam: a full A or B test in its printed order, with a PROSPĚL/NEPROSPĚL result
 - 🩹 Mistakes review, 📖 browse everything
 - An explanation and a memory hook for every answer (Czech and/or Russian)
-- Optional Russian line-by-line translation (**Settings → Ruský podstrojový překlad**)
+- Optional Russian line-by-line translation (**Settings → Ruský překlad pod textem**)
 - Works offline (PWA); progress is stored only in your browser
 
 Answers follow the course's answer keys. Where a key differs from textbooks or current ERC guidelines, a ⚠ note explains it.

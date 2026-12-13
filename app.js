@@ -9,7 +9,7 @@ const app = $('#app');
 /* ---------- i18n ---------- */
 const T = {
   cs: {
-    appName:'Zkouška trenér', settings:'Nastavení', uiLang:'Jazyk aplikace', subtitles:'Ruský podstrojový překlad',
+    appName:'Zkouška trenér', settings:'Nastavení', uiLang:'Jazyk aplikace', subtitles:'Ruský překlad pod textem',
     subtitlesHint:'Pod každou otázkou a odpovědí se zobrazí ruský překlad.', explLang:'Jazyk vysvětlení', sound:'Zvuky',
     reset:'Smazat můj postup', resetQ:'Opravdu smazat celý postup?',
     hello:'Ahoj! Připravíme se na zkoušku?', all:'Vše', anat:'Anatomie', pp:'První pomoc',

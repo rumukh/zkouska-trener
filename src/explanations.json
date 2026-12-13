@@ -1,1 +1,848 @@
-{}
+{
+ "anat001": {
+  "cs": "Hrudní kost (sternum) má tři části: nahoře rukojeť (manubrium), uprostřed tělo a dole mečovitý výběžek (processus xiphoideus). Žebra ani jejich „dolní hrany“ k ní nepatří – pravá žebra se k hrudní kosti jen připojují žeberními chrupavkami. Proto jsou obě možnosti se žebry chybné.",
+  "ru": "Грудина (sternum) состоит из трёх частей: вверху рукоятка (manubrium), посередине тело и внизу мечевидный отросток (processus xiphoideus). Рёбра и их «нижние края» в состав грудины не входят — истинные рёбра лишь прикрепляются к ней рёберными хрящами. Поэтому оба варианта с рёбрами неверны.",
+  "hook_cs": "Hrudní kost vypadá jako meč: rukojeť – čepel (tělo) – hrot (mečovitý výběžek).",
+  "hook_ru": "Грудина похожа на меч: рукоятка — клинок (тело) — острие (мечевидный отросток)."
+ },
+ "anat002": {
+  "cs": "Dospělý člověk má přibližně 206 kostí. Novorozenec jich má víc (asi 270–300), protože mnoho kostí během růstu srůstá – např. části lebečních kostí, obratle kosti křížové nebo tři části kosti pánevní. Číslo 260 je past s přehozenými číslicemi a 200 je jen hrubé zaokrouhlení.",
+  "ru": "У взрослого человека примерно 206 костей. У новорождённого их больше (около 270–300), потому что многие кости по мере роста срастаются — например, части костей черепа, крестцовые позвонки (в крестец) или три части тазовой кости. 260 — ловушка с переставленными цифрами, а 200 — просто грубое округление.",
+  "hook_cs": "Kostra jako auto Peugeot 206: 2-0-6, ne 2-6-0.",
+  "hook_ru": "Скелет как «Пежо-206»: 2-0-6, а не 2-6-0."
+ },
+ "anat003": {
+  "cs": "Loketní kloub je složený kloub: kost pažní (humerus) se v něm stýká s oběma kostmi předloktí – s kostí loketní (ulna) a vřetenní (radius). Kost stehenní a lýtková patří k dolní končetině, takže v lokti být nemohou.",
+  "ru": "Локтевой сустав — сложный: в нём плечевая кость соединяется с обеими костями предплечья, локтевой (ulna) и лучевой (radius). Бедренная и малоберцовая кости относятся к нижней конечности, поэтому в локте их быть не может.",
+  "hook_cs": "Loket = 1 kost paže + 2 kosti předloktí = 3 kosti.",
+  "hook_ru": "Локоть = 1 кость плеча + 2 кости предплечья = 3 кости."
+ },
+ "anat004": {
+  "cs": "V lokti ruku ohýbáme (flexe) a natahujeme (extenze) a díky spojení kosti vřetenní s loketní navíc otáčíme radiem – pronace a supinace (dlaní dolů a nahoru). Upažení i abdukce jsou pohyby ramenního kloubu; do strany se loket hýbat neumí, proto jsou ostatní možnosti chybné.",
+  "ru": "В локте руку сгибают (флексия) и разгибают (экстензия), а благодаря соединению лучевой кости с локтевой ещё и вращают лучевую кость — пронация и супинация (ладонью вниз и вверх). Отведение руки в сторону (абдукция) — движение плечевого сустава; вбок локоть двигаться не умеет, поэтому остальные варианты неверны.",
+  "hook_cs": "Loket umí ohnout, natáhnout a otočit dlaní jako klíčem – do strany nic.",
+  "hook_ru": "Локоть умеет согнуть, разогнуть и повернуть ладонь, как при повороте ключа, — но не в сторону."
+ },
+ "anat005": {
+  "cs": "Kyčelní kloub je kulovitý (tzv. ořechový) kloub – hlavice stehenní kosti sedí hluboko v jamce pánve, takže umožňuje pohyb ve všech osách: flexi, extenzi, abdukci, addukci, vnitřní i zevní rotaci a krouživý pohyb (cirkumdukci). Ostatní možnosti jmenují jen část těchto pohybů.",
+  "ru": "Тазобедренный сустав — шаровидный (чашеобразный): головка бедренной кости глубоко сидит в вертлужной впадине таза, поэтому возможны движения во всех осях — сгибание, разгибание, отведение, приведение, внутренняя и наружная ротация и круговое движение (циркумдукция). Остальные варианты называют лишь часть этих движений.",
+  "hook_cs": "Kulovitý kloub = joystick: jede všemi směry.",
+  "hook_ru": "Шаровидный сустав = джойстик: двигается во все стороны."
+ },
+ "anat006": {
+  "cs": "Hamstringy – dvojhlavý sval stehenní (dlouhá hlava), sval pološlašitý a poloblanitý – začínají společně na hrbolu sedací kosti (tuber ischiadicum), tedy na kosti, na které sedíme. Jedinou výjimkou je krátká hlava dvojhlavého svalu, která začíná na drsné čáře (linea aspera) stehenní kosti. Na stydké kosti začínají hlavně přitahovače (adduktory) stehna, ne hamstringy.",
+  "ru": "Хамстринги — двуглавая мышца бедра (длинная головка), полусухожильная и полуперепончатая мышцы — начинаются общим началом от седалищного бугра, то есть от той кости, на которой мы сидим. Единственное исключение — короткая головка двуглавой мышцы: она начинается от шероховатой линии (linea aspera) бедренной кости. От лобковой кости начинаются в основном приводящие мышцы бедра, а не хамстринги.",
+  "hook_cs": "Hamstringy „sedí“ na sedacím hrbolu – přesně na tom, na čem sedíš.",
+  "hook_ru": "Хамстринги «сидят» на седалищном бугре — ровно на том, на чём сидишь ты."
+ },
+ "anat007": {
+  "cs": "Nárazové hmaty působí rychlými opakovanými impulzy, které se přenášejí do hloubky tkáně: tepání (údery hranami dlaní, prsty, vyhloubenou dlaní nebo pěstí) a chvění (vibrace). Tření, roztírání a hnětení jsou naopak plynulé hmaty bez nárazů – tkáň se hladí, posouvá nebo prohnětává, proto do této skupiny nepatří.",
+  "ru": "Ударные приёмы действуют быстрыми повторяющимися толчками, которые передаются вглубь тканей: поколачивание (удары рёбрами ладоней, пальцами, ладонью «лодочкой» или кулаком) и вибрация. Поглаживание, растирание и разминание — плавные приёмы без ударов: ткань гладят, смещают или разминают. Во многих русских учебниках массажа ударные приёмы вообще считают разновидностью прерывистой вибрации, поэтому они и идут в паре.",
+  "hook_cs": "Náraz dělá „buch“ (tepání) a „brrr“ (chvění).",
+  "hook_ru": "Удар — это «бум» (поколачивание) и «брр» (вибрация)."
+ },
+ "anat008": {
+  "cs": "Kolenní kloub tvoří kost stehenní, kost holenní a čéška (patella), která klouže po přední ploše stehenní kosti. Kost lýtková do kolenního kloubu nezasahuje – s holenní kostí se spojuje pod kolenem, mimo jeho kloubní pouzdro – a kost patní je kost zánártí.",
+  "ru": "Коленный сустав образуют бедренная кость, большеберцовая кость и надколенник (patella), который скользит по передней поверхности бедренной кости. Малоберцовая кость в коленный сустав не входит — с большеберцовой она соединяется ниже колена, вне его суставной капсулы, — а пяточная кость — это кость предплюсны (стопы).",
+  "hook_cs": "Koleno = stehenní + holenní + čéška; lýtková kost stojí stranou.",
+  "hook_ru": "Колено = бедренная + большеберцовая + надколенник; малоберцовая стоит в сторонке."
+ },
+ "anat009": {
+  "cs": "Přední skupinu svalů stehna tvoří čtyřhlavý sval stehenní (m. quadriceps femoris) a sval krejčovský (m. sartorius). Bedrokyčlostehenní sval (m. iliopsoas) sice vede přes přední stranu kyčle na stehenní kost, ale v české anatomii se řadí mezi svaly pánve (svaly kyčelního kloubu), ne mezi svaly stehna – proto jsou varianty s ním chybné.",
+  "ru": "Переднюю группу мышц бедра образуют четырёхглавая мышца бедра (m. quadriceps femoris) и портняжная мышца (m. sartorius). Подвздошно-поясничная мышца (m. iliopsoas) хоть и проходит по передней стороне тазобедренного сустава к бедренной кости, в чешской и русской анатомии относится к внутренним мышцам таза, а не к мышцам бедра, поэтому варианты с ней неверны.",
+  "hook_cs": "Krejčí šije se zkříženýma nohama – krejčovský sval, nejdelší sval těla, běží šikmo přes přední stranu stehna.",
+  "hook_ru": "Портной шьёт, скрестив ноги: портняжная — самая длинная мышца тела — идёт наискосок по передней поверхности бедра."
+ },
+ "anat010": {
+  "cs": "Zadní skupinu svalů paže tvoří trojhlavý sval pažní (m. triceps brachii) a malý loketní sval (m. anconeus), který mu pomáhá natahovat loket. Dvojhlavý sval pažní (biceps) leží vpředu a loket ohýbá, proto do zadní skupiny nepatří.",
+  "ru": "Заднюю группу мышц плеча образуют трёхглавая мышца плеча (трицепс) и маленькая локтевая мышца (m. anconeus), которая помогает ей разгибать локоть (в русских учебниках её часто относят к мышцам предплечья, в чешских — к мышцам плеча). Двуглавая мышца плеча (бицепс) лежит спереди и сгибает руку в локте, поэтому к задней группе не относится.",
+  "hook_cs": "Biceps se předvádí vpředu, triceps se schovává vzadu.",
+  "hook_ru": "Бицепс красуется спереди, трицепс прячется сзади."
+ },
+ "anat011": {
+  "cs": "Zadní skupinu svalů bérce (lýtko) tvoří hlavně trojhlavý sval lýtkový (m. triceps surae = m. gastrocnemius + m. soleus) a drobný sval plantární (m. plantaris); hlouběji leží ještě zadní sval holenní a dlouhé ohybače prstů a palce. Čtyřhlavý sval stehenní je přední sval stehna, ne bérce – proto obě možnosti s ním neplatí.",
+  "ru": "Заднюю группу мышц голени (икру) образуют прежде всего трёхглавая мышца голени (m. triceps surae = икроножная + камбаловидная) и тонкая подошвенная мышца (m. plantaris); глубже лежат задняя большеберцовая мышца и длинные сгибатели пальцев и большого пальца. Четырёхглавая мышца — передняя мышца бедра, а не голени, поэтому оба варианта с ней неверны.",
+  "hook_cs": "Lýtko = tři hlavy (triceps surae) + tenká „plantární nitka“ – obě táhnou za patu.",
+  "hook_ru": "Икра = три головки (трицепс голени) + тонкая «подошвенная ниточка»; обе тянут за пятку."
+ },
+ "anat012": {
+  "cs": "Kostrč (os coccygis) vzniká srůstem 3–5 zakrnělých kostrčních obratlů. Nejčastěji jsou čtyři, ale jejich počet se mezi lidmi liší, proto se uvádí rozmezí 3–5; možnosti „4“ a „4–5“ jsou příliš úzké.",
+  "ru": "Копчик (os coccygis) образован сращением 3–5 рудиментарных копчиковых позвонков. Чаще всего их четыре, но у разных людей число отличается, поэтому указывают диапазон 3–5; варианты «4» и «4–5» слишком узкие.",
+  "hook_cs": "Kostrč je zbytek ocasu – každému zůstal jinak dlouhý: 3 až 5 obratlů.",
+  "hook_ru": "Копчик — остаток хвоста, и у каждого он «разной длины»: от 3 до 5 позвонков."
+ },
+ "anat013": {
+  "cs": "Zdravá páteř je při pohledu z boku dvojitě esovitě prohnutá: krční a bederní lordóza (prohnutí dopředu) se střídají s hrudní a křížovou kyfózou (prohnutí dozadu). Skolióza je boční vybočení páteře s rotací obratlů a řadí se k vadám páteře, proto do správné odpovědi nepatří.",
+  "ru": "Здоровый позвоночник при взгляде сбоку изогнут двойной буквой S: шейный и поясничный лордоз (изгиб выпуклостью вперёд) чередуются с грудным и крестцовым кифозом (выпуклостью назад). Сколиоз — боковое искривление позвоночника с поворотом позвонков, это нарушение, поэтому в правильный ответ не входит.",
+  "hook_cs": "Esíčko z boku = zdravá páteř; esíčko zepředu (skolióza) = vada.",
+  "hook_ru": "Буква S сбоку — норма; буква S спереди (сколиоз) — нарушение."
+ },
+ "anat014": {
+  "cs": "Páteř tvoří 7 krčních, 12 hrudních, 5 bederních, 5 křížových (srostlých v kost křížovou) a 3–5 kostrčních obratlů. V chybných možnostech jsou čísla přeházená (3 bederní a 3 křížové, 5 krčních a 7 hrudních) nebo kostrč úplně chybí.",
+  "ru": "Позвоночник состоит из 7 шейных, 12 грудных, 5 поясничных, 5 крестцовых (сросшихся в крестец) и 3–5 копчиковых позвонков. В неверных вариантах числа перепутаны (3 поясничных и 3 крестцовых, 5 шейных и 7 грудных) или копчик вовсе пропущен.",
+  "hook_cs": "Snídaně v 7, oběd ve 12, večeře v 5 – pak 5 křížových a 3–5 kostrčních.",
+  "hook_ru": "Завтрак в 7, обед в 12, ужин в 5 — потом 5 крестцовых и 3–5 копчиковых."
+ },
+ "anat015": {
+  "cs": "Základní dělení kostry je na osovou kostru (páteř a hrudní koš; obvykle se k ní počítá i lebka) a kostru končetin (včetně pletenců – ramenního a pánevního). Mozková a obličejová část jsou jen dva oddíly lebky, ne hlavní oddíly celé kostry.",
+  "ru": "Скелет в основном делят на осевой скелет (позвоночник и грудная клетка; обычно к нему относят и череп) и скелет конечностей (вместе с поясами — плечевым и тазовым). Мозговой и лицевой отделы — лишь части черепа, а не главные отделы всего скелета.",
+  "hook_cs": "Kostra jako strom: kmen = osová kostra, větve = končetiny.",
+  "hook_ru": "Скелет как дерево: ствол — осевой скелет, ветви — конечности."
+ },
+ "anat016": {
+  "cs": "Nervová tkáň přijímá podněty, vede a zpracovává vzruchy, a tím řídí a koordinuje činnost celého těla – její hlavní funkce je řídící. Vylučování je úkolem hlavně ledvin (a také kůže, plic a střeva) a látková přeměna (metabolismus) probíhá ve všech buňkách, nejvíc v játrech – za hlavní funkci nervové tkáně se ani jedno nepovažuje.",
+  "ru": "Нервная ткань воспринимает раздражения, проводит и обрабатывает нервные импульсы и тем самым управляет работой всего организма и координирует её — её главная функция управляющая (регулирующая). Выделение — задача прежде всего почек (а также кожи, лёгких и кишечника), а обмен веществ идёт во всех клетках, больше всего в печени; главной функцией нервной ткани ни то ни другое не считается.",
+  "hook_cs": "Nervová soustava = dirigent orchestru těla: sama nehraje, ale řídí.",
+  "hook_ru": "Нервная система — дирижёр оркестра организма: сама не играет, но управляет."
+ },
+ "anat017": {
+  "cs": "Patologické jsou odchylky od normálních křivek páteře: jejich zvětšení (hyperlordóza, hyperkyfóza), jejich vyhlazení (plochá záda) a také boční vybočení – skolióza, která tu mezi možnostmi chybí. Ostatní dvě možnosti nejsou v podstatě chybné, ale jsou neúplné – každá jednu vadu vynechává; správná je ta, která jmenuje všechny tři.",
+  "ru": "Патологическими считаются отклонения от нормальных изгибов позвоночника: их усиление (гиперлордоз, гиперкифоз), их сглаживание (плоская спина), а также боковое искривление — сколиоз, которого среди вариантов нет. Два других варианта по сути не ошибочны, но неполны — в каждом пропущено одно нарушение; правильный ответ называет все три.",
+  "hook_cs": "Příliš prohnutá (hyper-), nebo příliš rovná (plochá) – obojí je vada.",
+  "hook_ru": "Слишком изогнута (гипер-) или слишком прямая (плоская) — и то и другое нарушение."
+ },
+ "anat018": {
+  "cs": "Hrudní koš tvoří 12 hrudních obratlů vzadu, 12 párů žeber po stranách a hrudní kost vpředu. Klíční kosti patří k pletenci horní končetiny (ramennímu pletenci), ne k hrudnímu koši, a krční ani bederní obratle žebra nenesou.",
+  "ru": "Грудную клетку образуют 12 грудных позвонков сзади, 12 пар рёбер по бокам и грудина спереди. Ключицы относятся к поясу верхней конечности (плечевому поясу), а не к грудной клетке, а шейные и поясничные позвонки рёбер не несут.",
+  "hook_cs": "Hrudní koš = 12 + 12 + 1: dvanáct obratlů, dvanáct párů žeber, jedna hrudní kost.",
+  "hook_ru": "Грудная клетка = 12 + 12 + 1: двенадцать позвонков, двенадцать пар рёбер, одна грудина."
+ },
+ "anat019": {
+  "cs": "Klíční kost je vzpěra mezi hrudníkem a ramenem: vnitřním koncem se spojuje s hrudní kostí (sternoklavikulární kloub) a zevním koncem s nadpažkem lopatky (akromioklavikulární kloub). Do vlastního ramenního kloubu nezasahuje – ten tvoří jen kloubní jamka lopatky a hlavice pažní kosti, proto jsou možnosti s „ramenním kloubem“ chybné.",
+  "ru": "Ключица — распорка между грудной клеткой и плечом: внутренним концом она соединяется с грудиной (грудино-ключичный сустав), наружным — с акромионом лопатки (акромиально-ключичный сустав). В сам плечевой сустав она не входит — его образуют только суставная впадина лопатки и головка плечевой кости, поэтому варианты с «плечевым суставом» неверны.",
+  "hook_cs": "Klíční kost = most mezi hrudní kostí a lopatkou.",
+  "hook_ru": "Ключица — мостик между грудиной и лопаткой."
+ },
+ "anat020": {
+  "cs": "Pažní kost je nahoře spojena s lopatkou (ramenní kloub) a dole s kostí loketní a vřetenní (loketní kloub). S klíční kostí se přímo nestýká – ta se spojuje jen s lopatkou a hrudní kostí – a možnost „jen s lopatkou“ zapomíná na loket.",
+  "ru": "Плечевая кость вверху соединена с лопаткой (плечевой сустав), а внизу — с локтевой и лучевой костями (локтевой сустав). С ключицей она напрямую не соединяется — ключица сочленяется только с лопаткой и грудиной, — а вариант «только с лопаткой» забывает про локоть.",
+  "hook_cs": "Pažní kost má dva konce: nahoře rameno (lopatka), dole loket (předloktí).",
+  "hook_ru": "У плечевой кости два конца: вверху плечо (лопатка), внизу локоть (предплечье)."
+ },
+ "anat021": {
+  "cs": "Nožní klenba má dva směry: podélnou klenbu (od paty k hlavičkám nártních kostí; vnitřní je vyšší než zevní) a příčnou klenbu (napříč nohou). „Vysoká“ a „propadlá“ klenba nejsou druhy klenby, ale její vady – vysoká klenba u nohy vyklenuté (duté), propadlá u nohy ploché.",
+  "ru": "Свод стопы имеет два направления: продольный свод (от пятки к головкам плюсневых костей; внутренний выше наружного) и поперечный свод (поперёк стопы). «Высокий» и «опущенный» свод — не виды свода, а его нарушения: высокий — при полой стопе, опущенный — при плоскостопии.",
+  "hook_cs": "Klenba jako most ve dvou směrech: podél chodidla a napříč.",
+  "hook_ru": "Свод — как мост в двух направлениях: вдоль стопы и поперёк."
+ },
+ "anat022": {
+  "cs": "Osteoporóza je řídnutí kosti: ubývá kostní hmoty, kost je pórovitá a křehká a snadno se zlomí (typicky krček stehenní kosti, obratle, zápěstí). Měknutí kosti je osteomalacie (nedostatečná mineralizace, nejčastěji z nedostatku vitaminu D) a křivice je totéž u dětí – proto jsou ostatní možnosti chybné.",
+  "ru": "Остеопороз — это разрежение кости: костной массы становится меньше, кость делается пористой и хрупкой и легко ломается (типично — шейка бедра, позвонки, запястье). Размягчение кости — это остеомаляция (недостаточная минерализация, чаще всего из-за нехватки витамина D), а рахит — то же самое у детей, поэтому остальные варианты неверны.",
+  "hook_cs": "Osteo-POR-óza = kost plná PÓRŮ, jako houba.",
+  "hook_ru": "Остео-ПОР-оз — кость вся в ПОРАХ, как губка."
+ },
+ "anat023": {
+  "cs": "Chrupavka je pevná a pružná pojivová tkáň: tvoří ji chrupavčité buňky (chondrocyty) uložené v mezibuněčné hmotě, kterou zpevňují kolagenní a elastická vlákna – odtud správná odpověď. Meziobratlová destička (ploténka) a menisky jsou útvary z vazivové chrupavky, ne stavební součásti chrupavky, proto jsou zbylé možnosti chybné.",
+  "ru": "Хрящ — плотная и упругая соединительная ткань: её образуют хрящевые клетки (хондроциты), лежащие в межклеточном веществе, которое укрепляют коллагеновые и эластические волокна, — отсюда правильный ответ. Межпозвонковый диск и мениски — это образования из волокнистого хряща, а не составные части хряща, поэтому остальные варианты неверны.",
+  "hook_cs": "Ploténka a meniskus jsou výrobky z chrupavky, ne její suroviny.",
+  "hook_ru": "Диск и мениск — изделия из хряща, а не его «сырьё»."
+ },
+ "anat024": {
+  "cs": "Kost je živá tkáň: tvoří ji kostní buňky (osteoblasty kost stavějí, osteocyty ji udržují, osteoklasty ji odbourávají) a mezibuněčná hmota z kolagenních vláken a minerálů (hlavně fosforečnanu vápenatého). Bez buněk by se kost nemohla přestavovat ani hojit po zlomenině a chrupavka je samostatný druh pojivové tkáně (na kostech ji najdeme hlavně na kloubních plochách), ne součást kostní tkáně.",
+  "ru": "Кость — живая ткань: её образуют костные клетки (остеобласты строят кость, остеоциты её поддерживают, остеокласты разрушают) и межклеточное вещество из коллагеновых волокон и минеральных солей (в основном фосфата кальция). Без клеток кость не могла бы перестраиваться и срастаться после перелома, а хрящ — отдельный вид соединительной ткани (на костях он встречается главным образом на суставных поверхностях), а не часть костной ткани.",
+  "hook_cs": "Kost jako železobeton: kolagen = ocelové pruty, minerály = beton, buňky = stavební parta.",
+  "hook_ru": "Кость как железобетон: коллаген — арматура, минералы — бетон, клетки — бригада строителей."
+ },
+ "anat025": {
+  "cs": "Rozlišujeme tři typy svaloviny: příčně pruhovanou kosterní (ovládáme ji vůlí), hladkou ve stěnách vnitřních orgánů a cév (pracuje mimovolně) a srdeční (příčně pruhovanou, ale mimovolní). Vazivo a šlachy jsou pojivová tkáň, ne sval – šlacha jen připojuje sval ke kosti a sama se nestahuje.",
+  "ru": "Различают три типа мышечной ткани: поперечнополосатую скелетную (подчиняется воле), гладкую в стенках внутренних органов и сосудов (работает непроизвольно) и сердечную (поперечнополосатую, но непроизвольную). Соединительная ткань и сухожилия — не мышцы: сухожилие лишь прикрепляет мышцу к кости и само не сокращается.",
+  "hook_cs": "Kosterní poslouchá, hladká pracuje sama, srdeční bije nonstop.",
+  "hook_ru": "Скелетная слушается, гладкая работает сама, сердечная бьётся без перерыва."
+ },
+ "anat026": {
+  "cs": "Hrudních obratlů je 12 (Th1–Th12) – každý nese jeden pár žeber a žeber je také 12 párů. Th10 a Th11 jsou jen jednotlivé obratle z této řady, ne jejich počet.",
+  "ru": "Грудных позвонков 12 (Th1–Th12): каждый несёт одну пару рёбер, и пар рёбер тоже 12. Th10 и Th11 — лишь отдельные позвонки этого ряда, а не их количество.",
+  "hook_cs": "12 hrudních obratlů = 12 párů žeber = 12 měsíců v roce.",
+  "hook_ru": "12 грудных позвонков = 12 пар рёбер = 12 месяцев в году."
+ },
+ "anat027": {
+  "cs": "Neuron (nervová buňka) je základní stavební a funkční jednotka nervové soustavy: tělem a dendrity přijímá vzruchy a neuritem (axonem) je vede dál. Krevní buňky jsou červené a bílé krvinky a krevní destičky a kostní dřeň je krvetvorná tkáň uvnitř kostí – nervová tkáň to není.",
+  "ru": "Нейрон (нервная клетка) — основная структурная и функциональная единица нервной системы: телом и дендритами он принимает импульсы, а аксоном передаёт их дальше. Клетки крови — это эритроциты, лейкоциты и тромбоциты, а костный мозг — кроветворная ткань внутри костей; его не путать со спинным мозгом, который относится к нервной системе.",
+  "hook_cs": "NEURON jako NEUROlog – všechno kolem nervů.",
+  "hook_ru": "НЕЙРОН — как НЕЙРОхирург: всё про нервы."
+ },
+ "anat028": {
+  "cs": "Krevní skupiny systému AB0 jsou čtyři: 0, A, B a AB – podle toho, zda červené krvinky nesou antigen A, B, oba, nebo žádný. Skupiny „R“ ani „C“ neexistují; Rh faktor (Rh+ / Rh−) je samostatný systém, který se ke skupině jen připisuje (např. A Rh+).",
+  "ru": "Групп крови системы AB0 четыре: 0, A, B и AB — в зависимости от того, несут ли эритроциты антиген A, B, оба или ни одного (в российской записи 0 — I, A — II, B — III, AB — IV). Групп «R» и «C» не существует; резус-фактор (Rh+ / Rh−) — отдельная система, которую лишь приписывают к группе (например, A Rh+).",
+  "hook_cs": "A, B, obojí (AB), nebo nic (0).",
+  "hook_ru": "A, B, оба (AB) или ничего (0)."
+ },
+ "anat029": {
+  "cs": "Odpadní látky odcházejí z těla čtyřmi cestami: ledvinami (moč), kůží (pot), plícemi (oxid uhličitý a vodní pára) a střevem (stolice). V užším smyslu se vylučovací soustavou myslí jen močové ústrojí, ale otázka chce široké pojetí. Možnost bez ledvin vynechává hlavní vylučovací orgán a krevní oběh odpadní látky jen přenáší, nevylučuje je.",
+  "ru": "Продукты обмена покидают организм четырьмя путями: через почки (моча), кожу (пот), лёгкие (углекислый газ и водяной пар) и кишечник (кал). В узком смысле выделительная система — это только мочевыделительные органы, но вопрос подразумевает широкое понимание. Вариант без почек пропускает главный выделительный орган, а кровообращение отходы лишь переносит, но не выводит.",
+  "hook_cs": "Čtyři „výstupy“ odpadu: moč, pot, dech, stolice.",
+  "hook_ru": "Четыре «выхода» для отходов: моча, пот, дыхание, стул."
+ },
+ "anat030": {
+  "cs": "Nefron je základní stavební a funkční jednotka ledviny (řecky nefros = ledvina): v ledvinném tělísku se z krve filtruje primární moč a v kanálcích se upravuje na definitivní moč; každá ledvina má asi milion nefronů. Jednotkou nervové soustavy je neuron – pozor na záměnu podobných slov – a krevní soustava žádné nefrony nemá.",
+  "ru": "Нефрон — основная структурная и функциональная единица почки (греч. nephros — почка): в почечном тельце из крови фильтруется первичная моча, а в канальцах она превращается в окончательную; в каждой почке около миллиона нефронов. Единица нервной системы — нейрон (не путать похожие слова), а у системы крови никаких нефронов нет.",
+  "hook_cs": "NEFRON → nefrologie (ledviny); NEURON → neurologie (nervy).",
+  "hook_ru": "НЕФРОН → нефролог (почки); НЕЙРОН → невролог (нервы)."
+ },
+ "anat031": {
+  "cs": "Imunitní systém tvoří hlavně lymfatické orgány a tkáně – brzlík (v něm dozrávají T-lymfocyty), kostní dřeň, slezina, mízní uzliny a mandle – spolu s bílými krvinkami. Kůže a žaludek nejsou imunitní orgány v užším smyslu, ale patří k první, nespecifické bariéře obrany (kyselá žaludeční šťáva ničí mikroby z potravy). Podle klíče je správná nejúplnější možnost – jen ta obsahuje brzlík; ostatní dvě ho vynechávají, a jsou proto neúplné.",
+  "ru": "Иммунную систему образуют прежде всего лимфоидные органы и ткани — тимус (вилочковая железа, в ней созревают T-лимфоциты), красный костный мозг, селезёнка, лимфатические узлы и миндалины — вместе с лейкоцитами. Кожа и желудок — не иммунные органы в узком смысле, но входят в первый, неспецифический барьер защиты (кислый желудочный сок убивает микробов из пищи). По ключу верен самый полный вариант — только в нём есть тимус; два других его пропускают и потому неполны.",
+  "hook_cs": "Hledej brzlík – „školu“ T-lymfocytů; varianta bez něj je neúplná.",
+  "hook_ru": "Ищи тимус — «школу» T-лимфоцитов; вариант без него неполный."
+ },
+ "anat032": {
+  "cs": "Zánět se projevuje zarudnutím, teplem, otokem a bolestí; masáž by ještě zvýšila prokrvení, mohla by zánět zhoršit a infekci rozšířit do okolí nebo krví – proto je zánětlivé onemocnění (zejména akutní a s horečkou) kontraindikací. Chronická neurologická onemocnění a vadné držení těla jsou naopak typické indikace: masáž uvolňuje zkrácené svaly, zlepšuje prokrvení a je součástí rehabilitace.",
+  "ru": "Воспаление проявляется покраснением, жаром, отёком и болью; массаж ещё больше усилил бы приток крови, мог бы усугубить воспаление и разнести инфекцию по соседним тканям или с кровью — поэтому воспалительное заболевание (особенно острое и с температурой) — противопоказание. Хронические неврологические заболевания и нарушения осанки, наоборот, типичные показания: массаж расслабляет укороченные мышцы, улучшает кровообращение и входит в реабилитацию.",
+  "hook_cs": "Zánět = oheň, masáž = přilévání oleje do ohně.",
+  "hook_ru": "Воспаление — огонь, массаж — масло в огонь."
+ },
+ "anat033": {
+  "cs": "Místní účinky se projeví přímo v masírovaném místě: lepší prokrvení přivádí tkáni víc kyslíku a živin a odvádí zplodiny látkové výměny, svaly se uvolní a klouby jsou pohyblivější. „Podpora fyziologických pochodů v organismu“ je účinek celkový (na celé tělo) a „odezva na vzdálených místech“ je účinek reflexní – přes nervovou soustavu, např. z reflexních zón.",
+  "ru": "Местные эффекты проявляются прямо в массируемой области: усиленный кровоток приносит тканям больше кислорода и питательных веществ и уносит продукты обмена, мышцы расслабляются, суставы становятся подвижнее. «Поддержка физиологических процессов в организме» — общий эффект (на весь организм), а «ответ в отдалённых участках» — рефлекторный эффект, через нервную систему, например с рефлекторных зон.",
+  "hook_cs": "Místní = tam, kde jsou ruce maséra.",
+  "hook_ru": "Местный — там, где руки массажиста."
+ },
+ "anat034": {
+  "cs": "Kůže chrání tělo, podílí se na termoregulaci (pocení, rozšiřování a zužování cév), potem vylučuje vodu, soli a močovinu, ukládá tuk a tvoří vitamin D. Díky receptorům je i smyslovým orgánem (dotyk, tlak, teplo, chlad, bolest), tato funkce se ale nazývá smyslová (čidlová), ne „neurologická“ – proto podle klíče do funkcí kůže nepatří. Termoregulace a vylučování jsou nesporné funkce kůže.",
+  "ru": "Кожа защищает организм, участвует в терморегуляции (потоотделение, расширение и сужение сосудов), с потом выделяет воду, соли и мочевину, запасает жир и образует витамин D. Благодаря рецепторам она ещё и орган чувств (прикосновение, давление, тепло, холод, боль), но эту функцию называют чувствительной (рецепторной), а не «неврологической» — поэтому по ключу она к функциям кожи не относится. Терморегуляция и выделение — бесспорные функции кожи.",
+  "hook_cs": "Kůže chrání, chladí a potí se; „neurologická“ zní jako mozek, ne kůže.",
+  "hook_ru": "Кожа защищает, охлаждает и потеет; «неврологическая» — это про мозг, а не про кожу."
+ },
+ "anat035": {
+  "cs": "Kůže má tři vrstvy: pokožku (epidermis) na povrchu, škáru (dermis) s cévami, nervy, žlázami a vlasovými váčky a podkožní vazivo s tukem (hypodermis). Mazové žlázy a pigment (melanin) nejsou vrstvy, ale součásti uvnitř vrstev, a možnost „podkoží a nadkoží“ vynechává škáru – střední, hlavní vrstvu kůže.",
+  "ru": "Кожа состоит из трёх слоёв: эпидермиса на поверхности, дермы с сосудами, нервами, железами и волосяными фолликулами и подкожной жировой клетчатки (гиподермы). Сальные железы и пигмент (меланин) — не слои, а составные части внутри слоёв, а вариант «подкожная клетчатка и надкожица» пропускает дерму — средний, основной слой кожи.",
+  "hook_cs": "Tři patra: pokožka = střecha, škára = obytné patro, podkoží = tukový sklep.",
+  "hook_ru": "Три этажа: эпидермис — крыша, дерма — жилой этаж, подкожная клетчатка — жировой подвал."
+ },
+ "anat036": {
+  "cs": "Správně je 7 krčních, 12 hrudních, 5 bederních, 5 křížových (srostlých v kost křížovou) a 3–5 kostrčních obratlů. Krčních obratlů je vždy 7 (ne 6) a bederních 5 (ne 4); ve druhé chybné možnosti jsou počty bederních, křížových a kostrčních obratlů přeházené.",
+  "ru": "Правильно: 7 шейных, 12 грудных, 5 поясничных, 5 крестцовых (сросшихся в крестец) и 3–5 копчиковых позвонков. Шейных позвонков всегда 7 (не 6), поясничных 5 (не 4); во втором неверном варианте числа поясничных, крестцовых и копчиковых позвонков перепутаны.",
+  "hook_cs": "I žirafa má jen 7 krčních obratlů; pak 12 (jako měsíců), 5 + 5 (prsty obou rukou) a 3–5 kostrč.",
+  "hook_ru": "Даже у жирафа всего 7 шейных позвонков; дальше 12 (как месяцев), 5 + 5 (пальцы обеих рук) и 3–5 копчик."
+ },
+ "anat037": {
+  "cs": "Onemocněním (vadou) páteře je nadměrné zakřivení: hyperkyfóza (kulatá záda) a hyperlordóza (nadměrné prohnutí v bedrech nebo v krku). Hrudní kyfóza a bederní lordóza samy o sobě jsou normální fyziologická zakřivení zdravé páteře, takže nemocí nejsou.",
+  "ru": "Заболевание (нарушение) позвоночника — это чрезмерный изгиб: гиперкифоз (круглая спина) и гиперлордоз (чрезмерный прогиб в пояснице или в шее). Грудной кифоз и поясничный лордоз сами по себе — нормальные физиологические изгибы здорового позвоночника, поэтому болезнью не являются.",
+  "hook_cs": "„Hyper“ = příliš; bez „hyper“ je to normál.",
+  "hook_ru": "«Гипер» = слишком; без «гипер» — норма."
+ },
+ "anat038": {
+  "cs": "V této otázce kurz dělí kostru na tři části: lebku, osovou kostru (páteř a hrudní koš) a kostru končetin (včetně pletenců). Ostatní možnosti jsou neúplné – „páteř a hrudní koš“ je jen osová kostra a „lebka a kostra končetin“ vynechává trup. (Když se lebka počítá do osové kostry, mluví se o dvou částech – viz otázka o základním rozdělení kostry.)",
+  "ru": "В этом вопросе курс делит скелет на три части: череп, осевой скелет (позвоночник и грудная клетка) и скелет конечностей (вместе с поясами). Остальные варианты неполны: «позвоночник и грудная клетка» — это только осевой скелет, а «череп и скелет конечностей» пропускает туловище. (Если череп относят к осевому скелету, говорят о двух частях — см. вопрос об основном делении скелета.)",
+  "hook_cs": "Nakresli panáčka: hlava (lebka), trup (páteř a hrudník), ruce a nohy (končetiny).",
+  "hook_ru": "Нарисуй человечка: голова (череп), туловище (позвоночник и грудная клетка), руки и ноги (конечности)."
+ },
+ "anat039": {
+  "cs": "Žeber je 12 párů: 7 párů pravých (1.–7.) se připojuje vlastní chrupavkou přímo k hrudní kosti, 3 páry nepravých (8.–10.) se napojují chrupavkou na chrupavku žebra nad sebou a podílejí se na žeberním oblouku a 2 páry volných (11.–12.) končí volně ve svalech břišní stěny. Chybné možnosti mají přehozená čísla (3 + 7 + 2) nebo jen jeden pár volných žeber (7 + 4 + 1).",
+  "ru": "Рёбер 12 пар: 7 пар истинных (I–VII) прикрепляются собственным хрящом прямо к грудине, 3 пары ложных (VIII–X) присоединяются хрящом к хрящу вышележащего ребра и участвуют в образовании рёберной дуги, а 2 пары колеблющихся (XI–XII) свободно заканчиваются в мышцах брюшной стенки. В неверных вариантах числа переставлены (3 + 7 + 2) или свободная пара только одна (7 + 4 + 1).",
+  "hook_cs": "7–3–2: čím níž, tím volněji.",
+  "hook_ru": "7–3–2: чем ниже, тем свободнее."
+ },
+ "anat040": {
+  "cs": "Holenní kost (tibia) je silnější ze dvou kostí bérce; leží na jeho vnitřní straně a její přední hranu – holeň – nahmatáme přímo pod kůží. Na bérci je ještě tenká kost lýtková (fibula) – pozor na záměnu jmen; „lýtko“ v odpovědi znamená celý bérec. Na paži je kost pažní a na předloktí kost vřetenní a loketní.",
+  "ru": "Большеберцовая кость (tibia) — более толстая из двух костей голени; она лежит с внутренней стороны, и её передний край прощупывается прямо под кожей. На голени есть ещё тонкая малоберцовая кость (fibula), по-чешски «kost lýtková», — не перепутайте; «lýtko» (икра) в ответе означает голень вообще. На плече — плечевая кость, на предплечье — лучевая и локтевая.",
+  "hook_cs": "Holeň, kterou se bolestivě praštíš o hranu postele, je přední hrana holenní kosti.",
+  "hook_ru": "Большеберцовая — та самая кость, которой больно ударяешься о край кровати."
+ },
+ "anat041": {
+  "cs": "Zánártí (tarsus) tvoří 7 kostí: kost hlezenní, patní, loďkovitá, krychlová a tři kosti klínové. Pětka je past – 5 je kostí nártních (metatarzů), jedna pro každý prst; 10 neodpovídá žádné skupině kostí nohy.",
+  "ru": "Предплюсну (tarsus) образуют 7 костей: таранная, пяточная, ладьевидная, кубовидная и три клиновидные. Пятёрка — ловушка: 5 — это кости плюсны (по одной на каждый палец); 10 не соответствует ни одной группе костей стопы.",
+  "hook_cs": "Zápěstí 8, zánártí 7 – noha má o kůstku míň; nártních je 5 jako prstů.",
+  "hook_ru": "Запястье 8, предплюсна 7 — у стопы на косточку меньше; плюсневых 5, как пальцев."
+ },
+ "anat042": {
+  "cs": "Kostra horní končetiny zahrnuje pletenec (klíční kost a lopatku) i volnou končetinu: kost pažní, kost vřetenní a loketní, zápěstní kůstky (8), záprstní kůstky (5) a články prstů (14). Ostatní možnosti jsou neúplné: jedné chybí pletenec, zápěstí a články prstů, druhé kost pažní a kosti předloktí.",
+  "ru": "Скелет верхней конечности включает пояс (ключицу и лопатку) и свободную конечность: плечевую кость, лучевую и локтевую кости, кости запястья (8), пястные кости (5) и фаланги пальцев (14). В остальных вариантах чего-то не хватает: в одном — пояса, запястья и фаланг, в другом — плечевой кости и костей предплечья.",
+  "hook_cs": "Projdi ruku od krku k nehtům: klíční kost → lopatka → paže → předloktí → zápěstí → záprstí → prsty.",
+  "hook_ru": "Пройди руку от шеи до ногтей: ключица → лопатка → плечо → предплечье → запястье → пясть → пальцы."
+ },
+ "anat043": {
+  "cs": "Typický obratel má tělo, oblouk a 7 výběžků: 1 trnový (dozadu), 2 příčné (do stran) a 4 kloubní (2 horní a 2 dolní, kterými se spojuje se sousedními obratli). Meziobratlová ploténka není součástí obratle – leží mezi těly dvou obratlů.",
+  "ru": "Типичный позвонок состоит из тела, дуги и 7 отростков: 1 остистого (назад), 2 поперечных (в стороны) и 4 суставных (2 верхних и 2 нижних, ими он сочленяется с соседними позвонками). Межпозвонковый диск не входит в состав позвонка — он лежит между телами двух позвонков.",
+  "hook_cs": "1 + 2 + 4 = 7: jeden trnový, dva příčné, čtyři kloubní.",
+  "hook_ru": "1 + 2 + 4 = 7: один остистый, два поперечных, четыре суставных."
+ },
+ "anat044": {
+  "cs": "Velký chocholík (trochanter major) je mohutný hrbol na horním konci stehenní kosti, v místě, kde krček přechází v tělo kosti; upíná se na něj střední a malý hýžďový sval a zevní rotátory kyčle a snadno ho nahmatáme na zevní straně boku. Koleno není kost, ale kloub, a na pažní kosti je jen podobně pojmenovaný velký hrbolek (tuberculum majus) – chocholíky (velký i malý) má jen kost stehenní.",
+  "ru": "Большой вертел (trochanter major) — массивный выступ на верхнем конце бедренной кости, в месте перехода шейки в тело кости; к нему крепятся средняя и малая ягодичные мышцы и наружные ротаторы бедра, и его легко прощупать сбоку, в верхней части бедра. Колено — не кость, а сустав, а на плечевой кости есть лишь похожий по названию большой бугорок (tuberculum majus); вертелы (большой и малый) есть только у бедренной кости.",
+  "hook_cs": "Chocholík trčí nahoře na stehenní kosti jako chochol – nahmatáš ho na boku.",
+  "hook_ru": "Вертел: на нём крепятся мышцы, которые отводят и «вертят» бедро."
+ },
+ "anat045": {
+  "cs": "Podle Jandy se horní část trapézového svalu chová jako posturální sval – při stresu a sezení u počítače je stále v napětí a má sklon ke zkrácení –, kdežto střední a dolní část (fázické) mají sklon k ochabnutí. Je to typický obraz horního zkříženého syndromu; ostatní možnosti to obracejí nebo tvrdí, že ochabují obě části.",
+  "ru": "По Янде верхняя часть трапециевидной мышцы ведёт себя как постуральная мышца — при стрессе и сидении за компьютером она постоянно напряжена и склонна к укорочению, — а средняя и нижняя части (фазические) склонны к ослаблению. Это типичная картина верхнего перекрёстного синдрома; остальные варианты либо переворачивают это, либо утверждают, что слабеют обе части.",
+  "hook_cs": "Stres = ramena u uší: horní trapéz pořád maká a zkracuje se, dolní zahálí a ochabuje.",
+  "hook_ru": "Стресс = плечи у ушей: верхняя трапеция всё время работает и укорачивается, нижняя бездельничает и слабеет."
+ },
+ "anat046": {
+  "cs": "Addukce = přitažení paže k trupu. Z nabízených svalů paži přitahuje hlavně velký oblý sval, pomáhají mu podlopatkový a malý oblý sval a dolní vlákna podhřebenového svalu. Ostatní dvě varianty obsahují deltový sval, který je hlavním odtahovačem (abduktorem) paže; malý prsní sval se navíc na pažní kost vůbec neupíná, hýbe jen lopatkou. Nejsilnější adduktory – velký prsní sval a široký sval zádový – mezi možnostmi chybějí, proto je tato odpověď nejlepší z nabízených.",
+  "ru": "Аддукция — приведение руки к туловищу. Из предложенных мышц руку приводит прежде всего большая круглая, ей помогают подлопаточная, малая круглая и нижние волокна подостной. Два других варианта содержат дельтовидную мышцу — главную отводящую мышцу руки; к тому же малая грудная к плечевой кости вообще не крепится и двигает только лопатку. Самые сильные приводящие мышцы — большая грудная и широчайшая мышца спины — среди вариантов отсутствуют, поэтому этот ответ — лучший из предложенных.",
+  "hook_cs": "Hledej variantu BEZ deltového svalu – ten paži odtahuje, ne přitahuje.",
+  "hook_ru": "Ищи вариант БЕЗ дельтовидной: она руку отводит, а не приводит."
+ },
+ "anat047": {
+  "cs": "Hamstringy jsou tři svaly zadní strany stehna, které natahují kyčel a ohýbají koleno: dvojhlavý sval stehenní, pološlašitý a poloblanitý sval. Trojhlavý sval lýtkový (dvojhlavý a šikmý sval lýtkový) leží na lýtku a Achillovou šlachou se upíná na patní kost, takže mezi hamstringy nepatří. Poloblanitý i pološlašitý sval naopak hamstringy jsou.",
+  "ru": "Хамстринги — три мышцы задней поверхности бедра, которые разгибают бедро и сгибают колено: двуглавая мышца бедра, полусухожильная и полуперепончатая. Трёхглавая мышца голени (икроножная + камбаловидная) лежит на голени и через ахиллово сухожилие крепится к пяточной кости, поэтому к хамстрингам не относится. Полуперепончатая и полусухожильная, наоборот, как раз хамстринги.",
+  "hook_cs": "Anglicky ham = kýta (stehno): hamstringy jsou jen na stehně; trojhlavý sval lýtkový je na lýtku.",
+  "hook_ru": "Англ. ham — окорок (бедро): хамстринги только на бедре; всё, что на голени (икре), — мимо."
+ },
+ "anat048": {
+  "cs": "Trapézový sval začíná na týlní kosti, přes šíjový vaz na trnových výběžcích krčních obratlů a dále na trnových výběžcích všech hrudních obratlů (až po Th12); upíná se na klíční kost, nadpažek a hřeben lopatky. Bederní obratle k němu nepatří (tam začíná široký sval zádový) a varianta „jen hrudní obratle“ vynechává celou horní, krční část, kterou krčíme rameny.",
+  "ru": "Трапециевидная мышца начинается от затылочной кости, через выйную связку — от остистых отростков шейных позвонков и далее от остистых отростков всех грудных позвонков до XII грудного; прикрепляется к ключице, акромиону и ости лопатки. Поясничные позвонки к ней не относятся (там начинается широчайшая мышца спины), а вариант «только грудные позвонки» теряет всю верхнюю, шейную часть — ту, которой мы пожимаем плечами.",
+  "hook_cs": "Trapéz = „kapuce“ (starý název m. cucullaris): sahá od týla po konec hrudní páteře, bedra nechává širokému zádovému.",
+  "hook_ru": "Трапеция — «капюшон» (старое название m. cucullaris): от затылка до конца грудного отдела, поясница — территория широчайшей."
+ },
+ "anat049": {
+  "cs": "Na vnitřní (mediální) okraj lopatky se ze zadní strany upínají rombické svaly, které lopatku táhnou k páteři, a z přední, žeberní strany přední sval pilovitý, který ji táhne dopředu kolem hrudníku. Podlopatkový sval vyplňuje přední plochu lopatky a deltový sval začíná na hřebeni lopatky, nadpažku a klíční kosti – oba se upínají na pažní kost. Malý a velký oblý sval začínají u zevního okraje a dolního úhlu lopatky a také směřují na pažní kost.",
+  "ru": "К медиальному краю лопатки сзади прикрепляются ромбовидные мышцы, тянущие лопатку к позвоночнику, а спереди, с рёберной стороны, — передняя зубчатая мышца, тянущая её вперёд вокруг грудной клетки. Подлопаточная мышца заполняет переднюю поверхность лопатки, а дельтовидная начинается от ости лопатки, акромиона и ключицы — обе прикрепляются к плечевой кости. Малая и большая круглые мышцы начинаются у латерального края и нижнего угла лопатки и тоже идут к плечевой кости.",
+  "hook_cs": "Romboidy a pilovitý sval se přetahují o vnitřní okraj lopatky jako o lano; když pilovitý ochabne, lopatka odstává („scapula alata“).",
+  "hook_ru": "Ромбовидные и передняя зубчатая перетягивают медиальный край лопатки, как канат; ослабла зубчатая — лопатка торчит («крыловидная лопатка»)."
+ },
+ "anat050": {
+  "cs": "Plantární flexe = špička nohy dolů (stoj na špičkách, šlápnutí na plyn). Hlavní je trojhlavý sval lýtkový, který přes Achillovu šlachu táhne za patní kost; pomáhají mu dlouhý a krátký sval lýtkový (peroneální svaly), jejichž šlachy běží za zevním kotníkem. Přední sval holenní dělá opačný pohyb – dorzální flexi – a samotný dvojhlavý sval lýtkový je jen část trojhlavého, takže varianta jen s ním je neúplná.",
+  "ru": "Подошвенное сгибание — носок вниз (встать на цыпочки, нажать на газ). Главная мышца — трёхглавая мышца голени, которая через ахиллово сухожилие тянет пяточную кость; ей помогают длинная и короткая малоберцовые мышцы, сухожилия которых идут позади наружной лодыжки. Передняя большеберцовая делает обратное — тыльное сгибание, а одна икроножная мышца — лишь часть трёхглавой, поэтому вариант только с ней неполный.",
+  "hook_cs": "Planta = chodidlo: plantární flexe = „šlápni na plyn“ – lýtko a svaly za zevním kotníkem.",
+  "hook_ru": "Planta — подошва: подошвенное сгибание = «жми на газ» — икры и малоберцовые мышцы за наружной лодыжкой."
+ },
+ "anat051": {
+  "cs": "Extenze paže = zapažení, pohyb paže dozadu. Dělá ji široký sval zádový, velký oblý sval, zadní část deltového svalu a dlouhá hlava trojhlavého svalu pažního, která začíná na lopatce, a proto působí i na ramenní kloub. Přední pilovitý a rombické svaly hýbou jen lopatkou, nikoli pažní kostí, a dvojhlavý sval pažní je naopak flexor (předpažení).",
+  "ru": "Разгибание плеча — движение руки назад. Его выполняют широчайшая мышца спины, большая круглая мышца, задняя часть дельтовидной и длинная головка трёхглавой мышцы плеча, которая начинается от лопатки и поэтому действует и на плечевой сустав. Передняя зубчатая и ромбовидные мышцы двигают только лопатку, а не плечевую кость, а двуглавая мышца плеча, наоборот, сгибатель (рука вперёд).",
+  "hook_cs": "Zapažení = „sáhni si do zadní kapsy“ nebo „zaber veslem“: široký zádový, velký oblý, zadní delta, triceps.",
+  "hook_ru": "Разгибание = «достать кошелёк из заднего кармана» или «гребок веслом»: широчайшая, большая круглая, задняя дельта, трицепс."
+ },
+ "anat052": {
+  "cs": "Rombické svaly vedou od trnových výběžků dolních krčních a horních hrudních obratlů k vnitřnímu okraji lopatky, proto lopatky přitahují k páteři (retrakce, „lopatky k sobě“) a mírně je zvedají. Od páteře lopatku odtahuje jejich antagonista, přední sval pilovitý, a dolů ji stahuje hlavně dolní část trapézového svalu a malý prsní sval.",
+  "ru": "Ромбовидные мышцы идут от остистых отростков нижних шейных и верхних грудных позвонков к медиальному краю лопатки, поэтому притягивают лопатки к позвоночнику (ретракция, «лопатки вместе») и слегка поднимают их. От позвоночника лопатку отводит их антагонист — передняя зубчатая мышца, а вниз её тянут главным образом нижняя часть трапециевидной и малая грудная мышца.",
+  "hook_cs": "Romboidy = „vojenský postoj“: lopatky k sobě, hrudník ven.",
+  "hook_ru": "Ромбовидные — «военная осанка»: лопатки вместе, грудь вперёд."
+ },
+ "anat053": {
+  "cs": "Podle Jandova pojetí svalových dysbalancí patří všechny tři hýžďové svaly – velký, střední i malý – mezi svaly s tendencí k ochabování. Proti nim stojí flexory kyčle (hlavně bedrokyčlostehenní sval), které se zkracují; sezení tuto dysbalanci prohlubuje (dolní zkřížený syndrom). Varianty se zkracováním hýžďových svalů jsou proto chybné.",
+  "ru": "По концепции мышечного дисбаланса Янды все три ягодичные мышцы — большая, средняя и малая — относятся к мышцам, склонным к ослаблению. Им противостоят сгибатели бедра (прежде всего подвздошно-поясничная мышца), которые склонны к укорочению; сидячий образ жизни усиливает этот дисбаланс (нижний перекрёстный синдром). Поэтому варианты с укорочением ягодичных мышц неверны.",
+  "hook_cs": "Hýždě celý den „sedí na židli“, usínají a ochabují – flexory kyčle se mezitím zkracují.",
+  "hook_ru": "Ягодицы весь день «сидят на стуле», засыпают и слабеют, а сгибатели бедра тем временем укорачиваются."
+ },
+ "anat054": {
+  "cs": "Bedrokyčlostehenní sval je hlavní flexor kyčle (přednožení, zvednutí kolena), takže jeho antagonistou je hlavní extenzor kyčle – velký sval hýžďový. Přímý sval stehenní (součást čtyřhlavého) kyčel také ohýbá, je to tedy synergista, ne antagonista. Vzpřimovač trupu napřimuje páteř a v dolním zkříženém syndromu se zkracuje spolu s bedrokyčlostehenním svalem.",
+  "ru": "Подвздошно-поясничная мышца — главный сгибатель бедра (нога вперёд, подъём колена), значит её антагонист — главный разгибатель бедра, большая ягодичная мышца. Прямая мышца бедра (часть четырёхглавой) тоже сгибает бедро, то есть это синергист, а не антагонист. Мышца, выпрямляющая позвоночник, разгибает позвоночник и при нижнем перекрёстном синдроме укорачивается вместе с подвздошно-поясничной.",
+  "hook_cs": "Antagonista = opačný pohyb ve stejném kloubu: bedrokyčlostehenní sval táhne stehno dopředu, velký hýžďový dozadu.",
+  "hook_ru": "Антагонист = противоположное движение в том же суставе: подвздошно-поясничная тянет бедро вперёд, ягодица — назад."
+ },
+ "anat055": {
+  "cs": "Flexe kyčle = přednožení, přitažení kolena k břichu. Hlavním flexorem je bedrokyčlostehenní sval, pomáhají přímý sval stehenní (jediná hlava čtyřhlavého svalu, která přechází přes kyčel) a krejčovský sval. Dvojhlavý sval stehenní je hamstring, tedy extenzor kyčle, a celý čtyřhlavý sval kyčel neohýbá – jeho tři široké hlavy začínají až na stehenní kosti, proto varianta s celým čtyřhlavým svalem nestačí.",
+  "ru": "Сгибание бедра — нога вперёд, подтягивание колена к животу. Главный сгибатель — подвздошно-поясничная мышца, помогают прямая мышца бедра (единственная головка четырёхглавой, переходящая через тазобедренный сустав) и портняжная мышца. Двуглавая мышца бедра — хамстринг, то есть разгибатель бедра, а четырёхглавая целиком бедро не сгибает: три её широкие головки начинаются уже на бедренной кости, поэтому вариант со всей четырёхглавой мышцей неточен.",
+  "hook_cs": "Krejčí sedí se zkříženýma nohama: krejčovský sval ohýbá kyčel i koleno a vytáčí stehno zevně.",
+  "hook_ru": "Портной сидит, скрестив ноги: портняжная мышца сгибает бедро и колено и разворачивает бедро наружу."
+ },
+ "anat056": {
+  "cs": "Široký sval zádový vede od dolní části zad a pánve k přední straně horního konce pažní kosti, takže paži táhne dolů, dozadu a dovnitř: addukce, extenze a vnitřní rotace. Je to sval šplhání, přítahů na hrazdě a veslování. Flexi, abdukci ani zevní rotaci nedělá – to jsou pohyby jeho antagonistů.",
+  "ru": "Широчайшая мышца спины идёт от нижней части спины и таза к передней стороне верхнего конца плечевой кости, поэтому тянет руку вниз, назад и внутрь: приведение, разгибание и внутренняя ротация. Это мышца лазания по канату, подтягиваний и гребли. Сгибание, отведение и наружную ротацию она не выполняет — это движения её антагонистов.",
+  "hook_cs": "„Sval pout“: ruce v poutech za zády = paže dozadu, k tělu a dovnitř – přesně funkce širokého zádového.",
+  "hook_ru": "«Мышца наручников»: руки в наручниках за спиной = назад, к телу и внутрь — ровно функция широчайшей."
+ },
+ "anat057": {
+  "cs": "Malý prsní sval začíná na 3.–5. žebru a upíná se na hákovitý výběžek lopatky (processus coracoideus) – hýbe tedy lopatkou, ne paží. Na pažní kost (hřeben velkého hrbolku) se upíná velký prsní sval a u dolního úhlu lopatky začíná velký oblý sval.",
+  "ru": "Малая грудная мышца начинается от III–V рёбер и прикрепляется к клювовидному отростку лопатки — значит, двигает лопатку, а не руку. К плечевой кости (гребень большого бугорка) прикрепляется большая грудная мышца, а от нижнего угла лопатки начинается большая круглая мышца.",
+  "hook_cs": "Malý prsní = malý háček: zavěšený na hákovitém výběžku táhne lopatku dopředu a dolů; velký prsní jde až na paži.",
+  "hook_ru": "Малая грудная «клюёт» клювовидный отросток (coracoid — «вороний клюв») и двигает лопатку; большая грудная идёт к плечевой кости."
+ },
+ "anat058": {
+  "cs": "Široký sval zádový je plošně největší sval zad a má i nejširší začátek: trnové výběžky dolních šesti hrudních (Th7–Th12) a všech bederních obratlů (přes hrudobederní fascii), kost křížová, hřeben kosti kyčelní a poslední 3 žebra. Týlní kost patří trapézovému svalu, ne jemu, a varianta jen s kyčelním hřebenem a křížovou kostí je neúplná.",
+  "ru": "Широчайшая мышца спины — самая большая по площади мышца спины, и начало у неё самое широкое: остистые отростки шести нижних грудных (Th7–Th12) и всех поясничных позвонков (через пояснично-грудную фасцию), крестец, подвздошный гребень и три нижних ребра. Затылочная кость — место начала трапециевидной, а вариант только с подвздошным гребнем и крестцом неполный.",
+  "hook_cs": "Široký = nejširší začátek: „6 dolních hrudních + všechny bederní + kost křížová + hřeben kyčelní kosti + 3 žebra“.",
+  "hook_ru": "Широчайшая — и начало самое широкое: «6 нижних грудных + все поясничные + крестец + подвздошный гребень + 3 ребра»."
+ },
+ "anat059": {
+  "cs": "Dlouhá hlava trojhlavého svalu pažního začíná na lopatce pod kloubní jamkou, postranní a vnitřní hlava na zadní ploše pažní kosti; všechny tři se spojují ve šlachu na okovci (olekranu) loketní kosti, proto sval natahuje loket. Uvnitř ramenního kloubu žádná hlava tricepsu neběží (tam vede šlacha dlouhé hlavy bicepsu) a podpaží není místo začátku svalu.",
+  "ru": "Длинная головка трёхглавой мышцы плеча начинается от лопатки под суставной впадиной, латеральная и медиальная — от задней поверхности плечевой кости; все три сходятся в сухожилие к локтевому отростку (olecranon) локтевой кости, поэтому мышца разгибает локоть. Внутри плечевого сустава головок трицепса нет (там проходит сухожилие длинной головки бицепса), а подмышечная впадина — не место начала мышцы.",
+  "hook_cs": "Triceps 2 + 1: dvě hlavy „doma“ na pažní kosti, jedna „u sousedů“ na lopatce – všechny končí na lokti.",
+  "hook_ru": "Трицепс 2 + 1: две головки «дома» на плечевой кости, одна «в гостях» на лопатке — все сходятся на локте."
+ },
+ "anat060": {
+  "cs": "Deltový sval začíná na zevní třetině klíční kosti, na nadpažku (akromionu) a na hřebeni lopatky a upíná se na drsnatinu na zevní straně pažní kosti. Pažní kost je tedy jeho úpon, ne začátek, a týlní kost s ním nesouvisí – ta patří trapézovému svalu. Deltový sval začíná přesně tam, kde se upíná trapézový.",
+  "ru": "Дельтовидная мышца начинается от латеральной трети ключицы, акромиона и ости лопатки и прикрепляется к дельтовидной бугристости на наружной стороне плечевой кости. Плечевая кость — место её прикрепления, а не начала, а затылочная кость к ней не относится — это трапециевидная. Дельтовидная начинается ровно там, где прикрепляется трапециевидная.",
+  "hook_cs": "Trapéz a delta si předávají štafetu na stejných místech: klíční kost – nadpažek – hřeben lopatky.",
+  "hook_ru": "Трапеция и дельта передают эстафету в одних и тех же точках: ключица – акромион – ость лопатки."
+ },
+ "anat061": {
+  "cs": "Malý prsní sval vede od 3.–5. žebra k hákovitému výběžku lopatky, takže lopatku táhne dopředu a dolů; při fixované lopatce zvedá žebra jako pomocný vdechový sval. Vnitřní rotaci paže dělá velký prsní sval (malý se na pažní kost neupíná) a k páteři lopatku přitahují rombické svaly a trapézový sval.",
+  "ru": "Малая грудная мышца идёт от III–V рёбер к клювовидному отростку лопатки, поэтому тянет лопатку вперёд и вниз; при фиксированной лопатке поднимает рёбра как вспомогательная мышца вдоха. Внутреннюю ротацию руки выполняет большая грудная (малая к плечевой кости не крепится), а к позвоночнику лопатку притягивают ромбовидные и трапециевидная мышцы.",
+  "hook_cs": "Zkrácený malý prsní = ramena stočená dopředu a dolů – typické „počítačové“ držení.",
+  "hook_ru": "Укороченная малая грудная — плечи, завёрнутые вперёд и вниз: типичная «компьютерная» сутулость."
+ },
+ "anat062": {
+  "cs": "Rotátorovou manžetu tvoří čtyři svaly, jejichž šlachy obemykají hlavici pažní kosti a srůstají s kloubním pouzdrem: nadhřebenový, podhřebenový, malý oblý a podlopatkový sval. Velký oblý sval se upíná níže na pažní kost (hřeben malého hrbolku, vedle širokého svalu zádového) a do manžety nepatří; podlopatkový i malý oblý sval ano.",
+  "ru": "Вращательную манжету образуют четыре мышцы, сухожилия которых охватывают головку плечевой кости и срастаются с капсулой сустава: надостная, подостная, малая круглая и подлопаточная. Большая круглая мышца прикрепляется ниже на плечевой кости (гребень малого бугорка, рядом с широчайшей) и в манжету не входит; подлопаточная и малая круглая — входят.",
+  "hook_cs": "SITS (Supraspinatus, Infraspinatus, Teres minor, Subscapularis) – v manžetě je jen MALÝ oblý sval; velký je „pomocník širokého zádového“.",
+  "hook_ru": "SITS (надостная, подостная, малая круглая, подлопаточная) — в манжете только МАЛАЯ круглая; большая — «помощница широчайшей»."
+ },
+ "anat063": {
+  "cs": "Hamstringy – pološlašitý sval, poloblanitý sval a dlouhá hlava dvojhlavého svalu stehenního – začínají společně na hrbolu sedací kosti, tedy na kosti, na které sedíme. Jedinou výjimkou je krátká hlava dvojhlavého svalu stehenního, která začíná na zadní straně stehenní kosti (drsná čára); proto je přesná jen odpověď, která tuto výjimku uvádí. Na hřebeni kosti kyčelní začínají jiné svaly (např. široký sval zádový), ne hamstringy.",
+  "ru": "Хамстринги — полусухожильная, полуперепончатая мышцы и длинная головка двуглавой мышцы бедра — начинаются вместе от седалищного бугра, то есть от кости, на которой мы сидим. Единственное исключение — короткая головка двуглавой мышцы бедра, которая начинается от задней поверхности бедренной кости (шероховатая линия); поэтому точен только ответ, где эта оговорка есть. От подвздошного гребня начинаются другие мышцы (например, широчайшая мышца спины), а не хамстринги.",
+  "hook_cs": "Hamstringy „sedí“ na sedacím hrbolu – jen krátká hlava bicepsu se drží stehenní kosti.",
+  "hook_ru": "Хамстринги «сидят» на седалищном бугре — только короткая головка бицепса бедра держится за бедренную кость."
+ },
+ "anat064": {
+  "cs": "Šlacha dlouhého svalu lýtkového jde za zevním kotníkem, podbíhá chodidlo napříč od zevní k vnitřní straně a upíná se na 1. nártní kost a vnitřní klínovou kost – jako popruh nohu příčně stahuje, a tím drží příčnou klenbu. Přední sval holenní se upíná na tytéž kosti z vnitřní strany a podpírá hlavně podélnou klenbu (s dlouhým lýtkovým svalem tvoří „třmen“); dvojhlavý sval lýtkový klenbu nedrží, dělá plantární flexi.",
+  "ru": "Сухожилие длинной малоберцовой мышцы проходит позади наружной лодыжки, пересекает подошву поперёк от наружного края к внутреннему и прикрепляется к I плюсневой и медиальной клиновидной костям — как ремень, оно стягивает стопу поперёк и держит поперечный свод. Передняя большеберцовая крепится к тем же костям с внутренней стороны и поддерживает в основном продольный свод (вместе с длинной малоберцовой образует «стремя»); икроножная мышца свод не держит, она выполняет подошвенное сгибание.",
+  "hook_cs": "Dlouhý lýtkový = „příčný popruh“ pod chodidlem: jeho šlacha běží napříč ploskou a stahuje ji jako pásek.",
+  "hook_ru": "Длинная малоберцовая — «поперечный ремень» под стопой: сухожилие идёт поперёк подошвы и стягивает её, как пояс."
+ },
+ "anat065": {
+  "cs": "Přímý břišní sval je dlouhý svalový pás mezi hrudníkem a stydkou kostí. Podle klíče tohoto testu (a části českých učebnic) je jeho začátkem horní konec – dolní část hrudní kosti (mečovitý výběžek) a chrupavky 5.–7. žebra – a úponem stydká kost; mezinárodní učebnice popisují začátek a úpon obráceně, u zkoušky ale zaškrtni odpověď s hrudní kostí a žebry. Hřeben kosti kyčelní k němu nepatří – tam se připojují šikmé břišní svaly a příčný břišní sval.",
+  "ru": "Прямая мышца живота — длинная мышечная лента между грудной клеткой и лобковой костью. По ключу этого теста (и в части чешских пособий) её началом считается верхний конец — нижняя часть грудины (мечевидный отросток) и хрящи V–VII рёбер, а прикреплением — лобковая кость; в российских и международных учебниках начало и прикрепление описаны наоборот, но на этом экзамене выбирай ответ с грудиной и рёбрами. Подвздошный гребень к ней не относится — там крепятся косые и поперечная мышцы живота.",
+  "hook_cs": "„Šest kostek“ zavěšených shora: od hrudní kosti a 5.–7. žebra dolů ke stydké kosti (tak to chce tento test).",
+  "hook_ru": "«Кубики пресса» подвешены сверху: от грудины и V–VII рёбер вниз к лобку (так требует этот тест)."
+ },
+ "anat066": {
+  "cs": "Přední pilovitý sval začíná devíti zuby na 9 horních žebrech po boku hrudníku – odtud název, připomíná zuby pily – a upíná se na vnitřní okraj lopatky z její žeberní strany. Táhne lopatku dopředu a přitlačuje ji k hrudníku; při jeho ochrnutí lopatka odstává. Varianta „hákovitý výběžek – 3.–5. žebro“ je obráceně popsaný malý prsní sval a varianta s pažní a klíční kostí s pilovitým svalem vůbec nesouvisí.",
+  "ru": "Передняя зубчатая мышца начинается девятью зубцами от 9 верхних рёбер на боковой стенке грудной клетки — отсюда название, она похожа на зубья пилы — и прикрепляется к медиальному краю лопатки с её рёберной стороны. Она тянет лопатку вперёд и прижимает к грудной клетке; при её параличе лопатка отстаёт («крыловидная лопатка»). Вариант «клювовидный отросток – III–V рёбра» — это перевёрнутое описание малой грудной мышцы, а вариант с плечевой костью и ключицей к зубчатой мышце вообще не относится.",
+  "hook_cs": "Pilovitý = zuby pily na žebrech; „boxerský sval“ – při úderu posouvá lopatku dopředu.",
+  "hook_ru": "Зубчатая — зубья пилы на рёбрах; «мышца боксёра»: при ударе выдвигает лопатку вперёд."
+ },
+ "anat067": {
+  "cs": "Abdukce (latinsky ab = od, ducere = vést) je odtažení – pohyb části těla od střední roviny těla, např. upažení. Přitažení k tělu je addukce (ad = k) a natažení je extenze.",
+  "ru": "Абдукция (лат. ab — от, ducere — вести) — отведение: движение части тела от средней линии тела, например подъём руки в сторону. Приведение к телу — аддукция (ad — к), а вытягивание (разгибание) — экстензия.",
+  "hook_cs": "AB-dukce = od těla (abstinent se drží od alkoholu); AD-dukce = k tělu.",
+  "hook_ru": "AB — «от» (абстинент держится подальше от алкоголя), AD — «к» (аддукция — к телу)."
+ },
+ "anat068": {
+  "cs": "Všechny čtyři hlavy čtyřhlavého svalu stehenního se přes čéšku a čéškový vaz upínají na drsnatinu holenní kosti, proto je to hlavní extenzor (natahovač) kolena. Přímý sval stehenní jako jediná hlava začíná na pánvi (na předním dolním trnu kyčelním), takže přechází i přes kyčel a ohýbá ji. Flexi kolena dělají hamstringy a extenzi kyčle velký hýžďový sval s hamstringy, proto jsou ostatní varianty chybné.",
+  "ru": "Все четыре головки четырёхглавой мышцы бедра через надколенник и связку надколенника прикрепляются к бугристости большеберцовой кости, поэтому это главный разгибатель колена. Прямая мышца бедра — единственная головка, начинающаяся на тазе (от передней нижней подвздошной ости), поэтому она переходит и через тазобедренный сустав и сгибает бедро. Сгибание колена выполняют хамстринги, а разгибание бедра — большая ягодичная мышца с хамстрингами, поэтому остальные варианты неверны.",
+  "hook_cs": "Kop do míče: přímý sval stehenní zvedne stehno (flexe kyčle) a celý čtyřhlavý sval natáhne koleno.",
+  "hook_ru": "Удар по мячу: прямая мышца бедра поднимает бедро (сгибание в тазобедренном), а вся четырёхглавая выпрямляет колено."
+ },
+ "anat069": {
+  "cs": "Čéška (patella) je největší sezamská kost těla: je vložená do šlachy čtyřhlavého svalu stehenního na přední straně kolena a zlepšuje páku svalu při natahování kolena. Na patě je patní kost a v kyčli hlavice stehenní kosti s jamkou pánve – čéška tam není.",
+  "ru": "Надколенник (patella) — самая крупная сесамовидная кость тела: он встроен в сухожилие четырёхглавой мышцы бедра на передней поверхности колена и увеличивает рычаг мышцы при разгибании колена. На пятке находится пяточная кость, а в тазобедренном суставе — головка бедренной кости и вертлужная впадина; надколенника там нет.",
+  "hook_cs": "Čéška = „malá číše“ (latinsky patella = mistička), která kryje koleno jako poklička.",
+  "hook_ru": "Надколенник — «над коленом»: название само говорит, где он; в народе — «коленная чашечка» (patella по-латыни — «маленькое блюдце»)."
+ },
+ "anat070": {
+  "cs": "Dvojhlavý sval pažní začíná oběma hlavami na lopatce: dlouhá hlava na hrbolku nad kloubní jamkou (její šlacha probíhá ramenním kloubem a žlábkem mezi hrbolky pažní kosti), krátká hlava na hákovitém výběžku. Upíná se na drsnatinu vřetenní kosti, proto ohýbá loket a vytáčí předloktí do supinace. Na velkém hrbolu pažní kosti ani v podpaží nezačíná; slovo „podpažek“ ve špatných variantách navíc neoznačuje žádný standardní anatomický útvar (existuje jen nadpažek = akromion), jde tedy o chyták.",
+  "ru": "Двуглавая мышца плеча начинается обеими головками от лопатки: длинная — от надсуставного бугорка над суставной впадиной (её сухожилие проходит через плечевой сустав и межбугорковую борозду плечевой кости), короткая — от клювовидного отростка. Прикрепляется к бугристости лучевой кости, поэтому сгибает локоть и супинирует предплечье. От большого бугорка плечевой кости и из подмышки она не начинается; слово «podpažek» в неверных вариантах не обозначает никакого стандартного анатомического образования (есть только nadpažek — акромион), так что это ловушка.",
+  "hook_cs": "Krátká hlava – krátká cesta na hákovitý výběžek, dlouhá hlava – dlouhá cesta přes ramenní kloub nad jamku; biceps je „vývrtka“, supinací otáčí vřetenní kostí.",
+  "hook_ru": "Короткая головка — короткий путь к клювовидному отростку, длинная — длинный путь через сустав над впадиной; бицепс — «штопор»: супинирует, поворачивая лучевую кость."
+ },
+ "anat071": {
+  "cs": "Trapézový sval se upíná na zevní třetinu klíční kosti, na nadpažek (akromion) a hřeben lopatky – tedy na pletenec horní končetiny, ne na pažní kost. Hýbe proto lopatkou a klíční kostí (zvedá ramena, přitahuje lopatky k páteři, rotuje lopatku při upažení nad horizontálu), ale samotnou paží ne. Z těchto míst vede na pažní kost až deltový sval, který tu začíná.",
+  "ru": "Трапециевидная мышца прикрепляется к латеральной трети ключицы, акромиону и ости лопатки — то есть к поясу верхней конечности, а не к плечевой кости. Поэтому она двигает лопатку и ключицу (поднимает плечи, приводит лопатки к позвоночнику, поворачивает лопатку при подъёме руки выше горизонтали), но не саму руку. От этих точек к плечевой кости идёт уже дельтовидная мышца, которая здесь начинается.",
+  "hook_cs": "Trapéz končí tam, kde delta začíná: klíční kost – nadpažek – hřeben lopatky.",
+  "hook_ru": "Трапеция заканчивается там, где начинается дельта: ключица – акромион – ость лопатки."
+ },
+ "anat072": {
+  "cs": "Velký prsní sval vede z klíční kosti, hrudní kosti a žeber na přední stranu pažní kosti, takže paži přitahuje (addukce), stáčí dovnitř (vnitřní rotace) a klavikulární částí předpaží (flexe). Při opřených pažích zvedá hrudník, je tedy pomocný dýchací sval. Hlavním dýchacím svalem je bránice; extenze, abdukce a zevní rotace jsou pohyby jeho antagonistů a „pouze pomocný dýchací sval“ je neúplná odpověď.",
+  "ru": "Большая грудная мышца идёт от ключицы, грудины и рёбер к передней стороне плечевой кости, поэтому приводит руку, вращает её внутрь и ключичной частью сгибает (поднимает руку вперёд). При упоре руками она поднимает грудную клетку, то есть это вспомогательная дыхательная мышца. Главная дыхательная мышца — диафрагма; разгибание, отведение и наружная ротация — движения её антагонистов, а «только вспомогательная дыхательная мышца» — неполный ответ.",
+  "hook_cs": "Objetí: paže dopředu, k tělu a dovnitř = velký prsní sval; zadýchaný běžec se opře rukama o kolena, aby mu velký prsní sval pomáhal s dechem.",
+  "hook_ru": "Объятие: руки вперёд, к телу и внутрь — это большая грудная; запыхавшийся бегун упирается руками в колени, чтобы она помогала дышать."
+ },
+ "anat073": {
+  "cs": "Rotátorovou manžetu tvoří čtyři svaly z lopatky, jejichž šlachy obepínají hlavici pažní kosti a drží ji v mělké kloubní jamce: nadhřebenový, podhřebenový, malý oblý a podlopatkový sval. Deltový sval leží povrchově nad manžetou a nepatří do ní, stejně jako velký oblý sval, který se upíná níže a pracuje spíš se širokým svalem zádovým.",
+  "ru": "Вращательную манжету образуют четыре мышцы лопатки, сухожилия которых охватывают головку плечевой кости и удерживают её в мелкой суставной впадине: надостная, подостная, малая круглая и подлопаточная. Дельтовидная мышца лежит поверх манжеты и в неё не входит, как и большая круглая, которая крепится ниже и работает скорее вместе с широчайшей мышцей спины.",
+  "hook_cs": "SITS: Supraspinatus – Infraspinatus – Teres minor – Subscapularis; delta ani velký oblý sval v manžetě nejsou.",
+  "hook_ru": "SITS: надостная — подостная — малая круглая — подлопаточная; ни дельты, ни большой круглой в манжете нет."
+ },
+ "anat074": {
+  "cs": "Flexe paže = předpažení. Dělá ji přední část deltového svalu, klavikulární část velkého prsního svalu a dvojhlavý sval pažní, jehož obě hlavy začínají na lopatce, takže přechází i přes ramenní kloub. Malý prsní sval se na pažní kost neupíná a hýbe jen lopatkou, proto jsou obě varianty s ním chybné.",
+  "ru": "Сгибание плеча — подъём руки вперёд. Его выполняют передняя часть дельтовидной мышцы, ключичная часть большой грудной и двуглавая мышца плеча, обе головки которой начинаются от лопатки и поэтому переходят через плечевой сустав. Малая грудная мышца к плечевой кости не крепится и двигает только лопатку, поэтому оба варианта с ней неверны.",
+  "hook_cs": "Předpažení = nesení tácu: přední delta + horní část velkého prsního + biceps; malý prsní na paži nedosáhne.",
+  "hook_ru": "Подъём руки вперёд — «несу поднос»: передняя дельта + верх большой грудной + бицепс; малая грудная до плеча не дотягивается."
+ },
+ "anat075": {
+  "cs": "Podle Jandova pojetí svalových dysbalancí patří všechny tři hamstringy – dvojhlavý sval stehenní, pološlašitý a poloblanitý sval – mezi posturální svaly s tendencí ke zkracování. Typicky se to projeví tak, že v předklonu s propnutými koleny nedosáhneš na zem a natažená noha jde vleže zvednout jen málo. Varianty, podle kterých některé nebo všechny hamstringy ochabují, jsou proto chybné.",
+  "ru": "По концепции мышечного дисбаланса Янды все три хамстринга — двуглавая мышца бедра, полусухожильная и полуперепончатая — относятся к постуральным мышцам, склонным к укорочению. Типичный признак: в наклоне с прямыми коленями не достаёшь до пола, а прямую ногу лёжа удаётся поднять лишь немного. Поэтому варианты, где часть или все хамстринги ослабевают, неверны.",
+  "hook_cs": "Hamstringy jsou „struny“ (string = struna): napjaté a zkrácené – v předklonu nedosáhneš na špičky.",
+  "hook_ru": "Хамстринги — «струны» (string): натянутые и укороченные — в наклоне не достаёшь до носков."
+ },
+ "anat076": {
+  "cs": "Velký sval hýžďový je hlavní extenzor kyčle (zanožení, vstávání ze sedu), takže jeho antagonistou je hlavní flexor kyčle – bedrokyčlostehenní sval. Střední hýžďový sval je hlavně abduktor kyčle a s velkým hýžďovým spíš spolupracuje, než by mu oponoval, a čtyřhlavý sval stehenní pracuje hlavně v koleni (kyčel ohýbá jen jeho přímá hlava), proto není hlavním antagonistou.",
+  "ru": "Большая ягодичная мышца — главный разгибатель бедра (нога назад, вставание со стула), поэтому её антагонист — главный сгибатель бедра, подвздошно-поясничная мышца. Средняя ягодичная — в основном отводящая мышца бедра и скорее помогает большой ягодичной, чем противодействует ей, а четырёхглавая мышца бедра работает главным образом в колене (бедро сгибает лишь её прямая головка), поэтому главным антагонистом не является.",
+  "hook_cs": "Hýždě vs. bedrokyčlostehenní sval = přetahovaná o stehno: jeden táhne dozadu, druhý dopředu (viz i obrácenou otázku).",
+  "hook_ru": "Ягодица против подвздошно-поясничной — перетягивание бедра: одна тянет назад, другая вперёд (см. и обратный вопрос)."
+ },
+ "anat077": {
+  "cs": "Extenze kyčle = zanožení, vstávání ze dřepu, chůze do schodů. Dělá ji velký sval hýžďový a hamstringy, tedy dvojhlavý sval stehenní (jeho dlouhá hlava), pološlašitý a poloblanitý sval. „Všechny hýžďové svaly“ neplatí, protože střední a malý hýžďový sval jsou hlavně abduktory, a krejčovský sval kyčel naopak ohýbá.",
+  "ru": "Разгибание бедра — нога назад, подъём из приседа, ходьба вверх по лестнице. Его выполняют большая ягодичная мышца и хамстринги: двуглавая мышца бедра (её длинная головка), полусухожильная и полуперепончатая. «Все ягодичные» неверно, потому что средняя и малая ягодичные — в основном отводящие мышцы, а портняжная, наоборот, сгибает бедро.",
+  "hook_cs": "Vstávání ze dřepu = velký hýžďový + 3 hamstringy; krejčovský sval patří k sezení (flexe).",
+  "hook_ru": "Подъём из приседа = большая ягодичная + 3 хамстринга; портняжная — для сидения (сгибание)."
+ },
+ "anat078": {
+  "cs": "Dorzální flexe = přitažení špičky nohy k bérci (chůze po patách). Hlavním svalem je přední sval holenní, jehož šlacha vede přes nárt na vnitřní okraj nohy; pomáhají dlouhé natahovače prstů. Trojhlavý sval lýtkový je naopak hlavní plantární flexor a dlouhý a krátký sval lýtkový nohu vytáčejí zevně (everze) a plantární flexi také pomáhají.",
+  "ru": "Тыльное сгибание — подтягивание носка к голени (ходьба на пятках). Главная мышца — передняя большеберцовая, сухожилие которой идёт через тыл стопы к её внутреннему краю; помогают длинные разгибатели пальцев. Трёхглавая мышца голени, наоборот, главный подошвенный сгибатель, а длинная и короткая малоберцовые мышцы поворачивают стопу наружу (эверсия) и тоже помогают подошвенному сгибанию.",
+  "hook_cs": "Chůze po patách = přední sval holenní; když ochrne, špička padá a vzniká „kohoutí chůze“.",
+  "hook_ru": "Ходьба на пятках — передняя большеберцовая; при её параличе носок свисает и появляется «петушиная походка» (степпаж)."
+ },
+ "anat079": {
+  "cs": "Abdukce paže = upažení. Pohyb zahajuje nadhřebenový sval (prvních asi 15°), dál zhruba do 90° ho vede deltový sval; nad horizontálu musí pomoci rotace lopatky (trapézový a přední pilovitý sval). Velký prsní a podlopatkový sval paži přitahují a stáčejí dovnitř a podhřebenový sval je hlavně zevní rotátor, proto ostatní varianty neplatí.",
+  "ru": "Отведение руки — подъём в сторону. Движение запускает надостная мышца (первые примерно 15°), а дальше, примерно до 90°, его ведёт дельтовидная; выше горизонтали нужен поворот лопатки (трапециевидная и передняя зубчатая мышцы). Большая грудная и подлопаточная руку приводят и вращают внутрь, а подостная — главным образом наружный ротатор, поэтому остальные варианты неверны.",
+  "hook_cs": "Nadhřebenový „nastartuje“, deltový „dojede“ – startér a motor upažení.",
+  "hook_ru": "Надостная «заводит», дельтовидная «везёт»: стартер и мотор отведения."
+ },
+ "anat080": {
+  "cs": "Upažení zahajuje nadhřebenový sval, jehož šlacha vede nad hlavicí pažní kosti k velkému hrbolu, a hlavní práci do vodorovné polohy pak odvede deltový sval, hlavně jeho střední část. Varianta s velkým prsním a podlopatkovým svalem obsahuje adduktor a vnitřní rotátor, varianta s podhřebenovým svalem přidává sval, který paži hlavně rotuje zevně, ne odtahuje.",
+  "ru": "Отведение руки начинает надостная мышца, сухожилие которой проходит над головкой плечевой кости к большому бугорку, а основную работу до горизонтали выполняет дельтовидная, прежде всего её средняя часть. Вариант с большой грудной и подлопаточной содержит приводящую мышцу и внутренний ротатор, а вариант с подостной добавляет мышцу, которая руку в основном вращает наружу, а не отводит.",
+  "hook_cs": "NADhřebenový zvedá paži NAHORU; PODhřebenový ji jen otáčí ven.",
+  "hook_ru": "НАДостная поднимает руку НАВЕРХ; ПОДостная её только вращает наружу."
+ },
+ "anat081": {
+  "cs": "Flexory (z latinského flectere = ohýbat) jsou ohybače – způsobují flexi, tedy ohnutí v kloubu, např. ohnutí lokte dvojhlavým svalem pažním. Natažení (extenzi) dělají extenzory a přitahovače jsou adduktory.",
+  "ru": "Флексоры (от лат. flectere — сгибать) — сгибатели: они вызывают флексию, то есть сгибание в суставе, например сгибание локтя двуглавой мышцей плеча. Разгибание (экстензию) выполняют экстензоры, а приводящие мышцы — это аддукторы.",
+  "hook_cs": "Flexibilní = ohebný: flexor ohýbá.",
+  "hook_ru": "Flexible по-английски — «гибкий»: флексор сгибает."
+ },
+ "anat082": {
+  "cs": "Trojhlavý sval lýtkový tvoří dvojhlavý sval lýtkový (m. gastrocnemius, dvě hlavy ze stehenní kosti) a pod ním ležící šikmý sval lýtkový (m. soleus, jedna hlava z holenní a lýtkové kosti) – dohromady tři hlavy, které se společnou Achillovou šlachou upínají na patní kost. „Přímý sval lýtkový“ neexistuje, takže obě varianty s ním jsou chybné.",
+  "ru": "Трёхглавую мышцу голени образуют икроножная мышца (dvojhlavý, две головки от бедренной кости) и лежащая под ней камбаловидная (šikmý, одна головка от большеберцовой и малоберцовой костей) — вместе три головки, которые общим ахилловым сухожилием крепятся к пяточной кости. «Прямой мышцы голени» не существует, поэтому оба варианта с ней неверны.",
+  "hook_cs": "2 + 1 = 3: dvojhlavý + šikmý = trojhlavý.",
+  "hook_ru": "2 + 1 = 3: икроножная (две головки) + камбаловидная (одна) = трёхглавая."
+ },
+ "anat083": {
+  "cs": "Menisky jsou dvě poloměsíčité destičky z vazivové chrupavky (vnitřní a zevní) uvnitř kolenního kloubu mezi stehenní a holenní kostí. Vyrovnávají nesoulad kloubních ploch, tlumí nárazy a stabilizují koleno; typicky se trhají při otočení na pokrčeném koleni (fotbal, lyže). V kyčelním a ramenním kloubu menisky nejsou – kloubní jamku tam prohlubuje chrupavčitý lem (labrum).",
+  "ru": "Мениски — две полулунные волокнисто-хрящевые пластинки (медиальная и латеральная) внутри коленного сустава между бедренной и большеберцовой костями. Они выравнивают несоответствие суставных поверхностей, амортизируют и стабилизируют колено; типично рвутся при повороте на согнутом колене (футбол, лыжи). В тазобедренном и плечевом суставах менисков нет — там суставную впадину углубляет хрящевая суставная губа (labrum).",
+  "hook_cs": "Meniskus = řecky „měsíček“: dva půlměsíce v koleni.",
+  "hook_ru": "Мениск по-гречески — «маленький месяц»: два полумесяца в колене."
+ },
+ "anat084": {
+  "cs": "Addukce (latinsky ad = k) je přitažení – pohyb části těla ke střední rovině těla, např. připažení. Ohnutí je flexe a otáčení je rotace; opakem addukce je abdukce (odtažení).",
+  "ru": "Аддукция (лат. ad — к) — приведение: движение части тела к средней линии тела, например опускание отведённой руки к туловищу. Сгибание — это флексия, вращение — ротация; противоположность аддукции — абдукция (отведение).",
+  "hook_cs": "ADDukce = anglicky „add“, přidat: paži „přidáváme“ zpátky k tělu.",
+  "hook_ru": "ADDукция — англ. «add», добавить: руку «добавляем» обратно к телу."
+ },
+ "anat085": {
+  "cs": "Zánětlivé onemocnění je kontraindikace masáže, nejpřísněji akutní zánět s horečkou, zarudnutím, otokem a bolestí: masáž zvyšuje prokrvení a mohla by zánět zhoršit nebo rozšířit infekci. Chronická neurologická onemocnění a vadné držení těla jsou naopak typické indikace – masáž tu uvolňuje zkrácené svaly a podporuje rehabilitaci.",
+  "ru": "Воспалительное заболевание — противопоказание к массажу, строже всего острое воспаление с температурой, покраснением, отёком и болью: массаж усиливает кровоток и может усилить воспаление или распространить инфекцию. Хронические неврологические заболевания и нарушение осанки, наоборот, типичные показания: массаж расслабляет укороченные мышцы и поддерживает реабилитацию.",
+  "hook_cs": "Zánět = rubor, calor, tumor, dolor (zarudnutí, teplo, otok, bolest) – kde je červeno a horko, tam se nemasíruje.",
+  "hook_ru": "Воспаление = rubor, calor, tumor, dolor (краснота, жар, отёк, боль) — где красно и горячо, там не массируют."
+ },
+ "anat086": {
+  "cs": "Hamstringy mají společný začátek na hrbolu sedací kosti, na kterém sedíme: začíná tu pološlašitý a poloblanitý sval i dlouhá hlava dvojhlavého svalu stehenního. Dvojhlavý sval stehenní má navíc krátkou hlavu, která začíná na zadní straně stehenní kosti (drsná čára) – odtud dodatek ve správné odpovědi. Varianty „stehenní kost“ a „hřeben kosti kyčelní“ jsou chybné; z hřebene kosti kyčelní hamstringy nezačínají vůbec.",
+  "ru": "У хамстрингов общее начало — седалищный бугор, на котором мы сидим: отсюда начинаются полусухожильная, полуперепончатая мышцы и длинная головка двуглавой мышцы бедра. У двуглавой мышцы бедра есть ещё короткая головка, которая начинается от задней поверхности бедренной кости (шероховатая линия), — отсюда оговорка в правильном ответе. Варианты «бедренная кость» и «гребень подвздошной кости» неверны: от подвздошного гребня хамстринги вообще не начинаются.",
+  "hook_cs": "Na čem sedíš, tam hamstringy začínají; jen krátká hlava bicepsu je „doma“ na stehenní kosti.",
+  "hook_ru": "На чём сидишь — оттуда хамстринги и начинаются; только короткая головка бицепса бедра «живёт» на бедренной кости."
+ },
+ "anat087": {
+  "cs": "Hlavním abduktorem paže do vodorovné polohy je deltový sval, především jeho střední (akromiální) část; prvních asi 15° pomáhá zahájit nadhřebenový sval. Trapézový sval se na pažní kost neupíná – při upažení jen natáčí lopatku, hlavně nad 90°, aby paže mohla výš – a velký prsní sval je naopak adduktor.",
+  "ru": "Главная мышца, отводящая руку до горизонтали, — дельтовидная, прежде всего её средняя (акромиальная) часть; первые примерно 15° помогает начать надостная. Трапециевидная мышца к плечевой кости не крепится — при отведении она лишь поворачивает лопатку, главным образом выше 90°, чтобы рука поднялась выше, — а большая грудная, наоборот, приводящая мышца.",
+  "hook_cs": "Deltový sval = „nárameník“ na rameni: upažení do 90° je jeho práce.",
+  "hook_ru": "Дельта — «погон» на плече: отведение руки до 90° — её работа."
+ },
+ "anat088": {
+  "cs": "Nervová tkáň přijímá podněty, zpracovává je a vede vzruchy, takže řídí a koordinuje činnost celého těla – její funkce je řídicí (spolu s hormonální regulací). Vylučování zajišťuje žlázový epitel a vylučovací orgány (ledviny) a látkovou přeměnu (metabolismus) mají všechny buňky, nejvíc játra – to nejsou specifické funkce nervové tkáně.",
+  "ru": "Нервная ткань воспринимает раздражители, обрабатывает их и проводит нервные импульсы, то есть управляет и координирует работу всего организма — её функция управляющая (вместе с гормональной регуляцией). Выделение обеспечивают железистый эпителий и органы выделения (почки), а обмен веществ идёт во всех клетках, больше всего в печени, — это не специфические функции нервной ткани.",
+  "hook_cs": "Nervová tkáň = řídicí centrum a kabeláž těla (počítač + dráty).",
+  "hook_ru": "Нервная ткань — пульт управления и провода организма (компьютер + кабели)."
+ },
+ "anat089": {
+  "cs": "Flexory kyčle zvedají stehno dopředu (přednožení, krok do schodů, sed-leh). Hlavní je bedrokyčlostehenní sval, pomáhá přímý sval stehenní (jediná hlava čtyřhlavého svalu, která přechází přes kyčel) a krejčovský sval. Dvojhlavý sval stehenní je hamstring a kyčel natahuje a celý čtyřhlavý sval kyčel neohýbá, protože jeho tři široké hlavy pracují jen v koleni – proto jsou ostatní varianty nepřesné.",
+  "ru": "Сгибатели бедра поднимают бедро вперёд (нога вперёд, шаг на ступеньку, подъём корпуса из положения лёжа). Главная — подвздошно-поясничная мышца, помогают прямая мышца бедра (единственная головка четырёхглавой, переходящая через тазобедренный сустав) и портняжная мышца. Двуглавая мышца бедра — хамстринг и разгибает бедро, а четырёхглавая целиком бедро не сгибает, потому что три её широкие мышцы работают только в колене, — поэтому остальные варианты неточны.",
+  "hook_cs": "Zvednutí kolena na schod = bedrokyčlostehenní + přímý stehenní + krejčovský sval; dvojhlavý stehenní táhne opačně.",
+  "hook_ru": "Подъём колена на ступеньку = подвздошно-поясничная + прямая мышца бедра + портняжная; двуглавая мышца бедра тянет в обратную сторону."
+ },
+ "pp090": {
+  "cs": "Masivní krvácení může během několika minut vést k šoku a smrti, proto patří mezi život ohrožující stavy vždy – spolu s bezvědomím a zástavou dechu a krevního oběhu. Kapilární krvácení (krev prosakuje z odřeniny) ani krvácení z nosu obvykle život neohrožují. Žilní krvácení může být silné, ale ne každé je život ohrožující – klíčové je slovo „každé“.",
+  "ru": "Массивное кровотечение за считаные минуты может привести к шоку и смерти, поэтому оно всегда относится к угрожающим жизни состояниям — наряду с потерей сознания и остановкой дыхания и кровообращения. Капиллярное кровотечение (кровь сочится из ссадины) и носовое кровотечение обычно жизни не угрожают. Венозное может быть сильным, но не каждое опасно для жизни — ключевое слово в вопросе «любое».",
+  "hook_cs": "„Každé“ platí jen pro masivní krvácení.",
+  "hook_ru": "«Любое» — только про массивное кровотечение."
+ },
+ "pp091": {
+  "cs": "Tlakový obvaz by vtlačil úlomky kosti hlouběji do rány a poškodil cévy, nervy i okolní tkáně. U otevřené zlomeniny proto ránu jen volně sterilně kryjeme (vyčnívající úlomek obložíme) a končetinu znehybníme; masivní krvácení z končetiny zastavíme zaškrcovadlem nad ránou. Ostatní možnosti jsou naopak typické situace pro tlakový obvaz: masivní krvácení, velké žilní krvácení, rány na končetinách (kromě otevřené zlomeniny se nepřikládá ještě kolem krku a přes cizí těleso v ráně).",
+  "ru": "Давящая повязка вдавила бы костные отломки глубже в рану и повредила сосуды, нервы и окружающие ткани. Поэтому при открытом переломе рану только свободно закрывают стерильной повязкой (торчащий отломок обкладывают) и обездвиживают конечность; массивное кровотечение из конечности останавливают жгутом выше раны. Остальные варианты — наоборот, типичные ситуации для давящей повязки: массивное кровотечение, сильное венозное кровотечение, раны на конечностях (кроме открытого перелома её не накладывают ещё вокруг шеи и поверх инородного тела в ране).",
+  "hook_cs": "Kost v ráně = žádný tlak na ránu.",
+  "hook_ru": "Кость в ране — на рану не давим."
+ },
+ "pp092": {
+  "cs": "Křeče mohou být prvním projevem zástavy oběhu (mozek bez kyslíku), proto po jejich odeznění hned kontrolujeme dech. Podle ERC platí: pokud postižený nereaguje a nedýchá normálně – nebo si nejsme jistí – voláme 155 a zahájíme resuscitaci. Stabilizovaná poloha je jen pro toho, kdo prokazatelně normálně dýchá; protišoková poloha nebo čekání na další křeče znamená ztrátu drahocenných minut.",
+  "ru": "Судороги могут быть первым проявлением остановки кровообращения (мозг без кислорода), поэтому после их окончания сразу проверяем дыхание. По ERC: если пострадавший не реагирует и не дышит нормально — или мы в этом не уверены, — звоним 155 и начинаем реанимацию. Стабильное положение — только для того, кто точно дышит нормально; противошоковое положение или ожидание новых судорог — потеря драгоценных минут.",
+  "hook_cs": "Pochybuješ, jestli dýchá normálně? Jednej, jako by nedýchal.",
+  "hook_ru": "Сомневаешься, дышит ли нормально? Действуй так, будто не дышит."
+ },
+ "pp093": {
+  "cs": "Lapavé, nepravidelné nádechy (gasping) jsou typickým příznakem zástavy oběhu v prvních minutách – nejde o normální dýchání. Proto voláme 155 (telefon na hlasitý odposlech, operátor nás povede) a ihned začneme stlačovat hrudník, případně použijeme AED. Uložit postiženého do stabilizované polohy nebo polosedu a „sledovat“ je častá smrtelná chyba; samotné dýchání z plic do plic bez stlačování hrudníku oběh nenahradí.",
+  "ru": "Судорожные нерегулярные вдохи (агональное дыхание, gasping) — типичный признак остановки кровообращения в первые минуты, это не нормальное дыхание. Поэтому звоним 155 (телефон на громкую связь, диспетчер подскажет) и сразу начинаем компрессии грудной клетки, при возможности используем АНД (дефибриллятор). Уложить в стабильное положение или усадить и «наблюдать» — частая смертельная ошибка; одно лишь дыхание «рот в рот» без компрессий кровообращение не заменит.",
+  "hook_cs": "Lapavé dechy nejsou dýchání → 155 + stlačování hrudníku.",
+  "hook_ru": "Агональные вдохи — это не дыхание → 155 + компрессии."
+ },
+ "pp094": {
+  "cs": "Předmět v ráně často sám ucpává poraněnou cévu – po jeho vytažení může začít masivní krvácení a předmět může cestou ven poškodit další tkáně. Proto ho ponecháme na místě, obložíme (např. srolovanými obvazy), zafixujeme a zajistíme ošetření lékařem – u většího předmětu voláme 155. Tlakovým obvazem přímo přes předmět ani zatlačením krvácení nezastavíme – předmět bychom jen vtlačili hlouběji a poranění zvětšili.",
+  "ru": "Инородный предмет часто сам затыкает повреждённый сосуд — если его вытащить, может начаться массивное кровотечение, а при извлечении он может повредить и другие ткани. Поэтому предмет оставляем на месте, обкладываем (например, скатанными бинтами), фиксируем и обеспечиваем помощь врача — при крупном предмете звоним 155. Давящей повязкой поверх предмета или надавливанием кровотечение не остановить — предмет только уйдёт глубже, а повреждение увеличится.",
+  "hook_cs": "Co v ráně vězí, v ráně zůstane – jen ho zafixuj.",
+  "hook_ru": "Что в ране торчит — там и остаётся, только зафиксируй."
+ },
+ "pp095": {
+  "cs": "Vsedě nebo v polosedu s oporou horních končetin (např. o stůl či o kolena, tzv. poloha kočího) se hrudník lépe rozvine a zapojí se pomocné dýchací svaly. Vleže na zádech se dýchá hůř a stabilizovaná poloha je určena pro lidi v bezvědomí. Protišoková poloha (zvednuté nohy) přivede víc krve k srdci a plicím a dušnost může zhoršit.",
+  "ru": "В положении сидя или полусидя с опорой на руки (например, на стол или на колени, «поза кучера») грудная клетка лучше расправляется и подключаются вспомогательные дыхательные мышцы. Лёжа на спине дышать труднее, а стабильное положение предназначено для людей без сознания. Противошоковое положение (ноги подняты) увеличивает приток крови к сердцу и лёгким и может усилить одышку.",
+  "hook_cs": "Špatně se dýchá? Sed s oporou rukou.",
+  "hook_ru": "Трудно дышать? Сидя, с опорой на руки."
+ },
+ "pp096": {
+  "cs": "V bezvědomí ochabnou svaly a kořen jazyka zapadne k zadní stěně hltanu – to je nejčastější příčina neprůchodnosti dýchacích cest. Řeší se jednoduše záklonem hlavy a zvednutím brady. Zvratky, voda nebo cizí těleso dýchací cesty také ucpou, ale jsou méně časté.",
+  "ru": "У человека без сознания мышцы расслабляются, и корень языка западает к задней стенке глотки — это самая частая причина непроходимости дыхательных путей. Решается просто: запрокинуть голову и поднять подбородок. Рвотные массы, вода или инородное тело тоже перекрывают дыхательные пути, но встречаются реже.",
+  "hook_cs": "Bezvědomí → zapadlý jazyk → záklon hlavy.",
+  "hook_ru": "Без сознания → язык западает → запрокинь голову."
+ },
+ "pp097": {
+  "cs": "Krev z plic musí mít možnost odtékat ven, proto postiženého posadíme do polosedu nebo mírného předklonu s oporou a můžeme přiložit studený obklad na hrudník; voláme 155. Vleže na zádech může krev zatékat zpět do dýchacích cest a hrozí udušení – a cucání ledu krvácení v plicích nezastaví. Stabilizovaná poloha je určena pro bezvědomí a samotné uklidňování nestačí.",
+  "ru": "Кровь из лёгких должна свободно выходить наружу, поэтому пострадавшего усаживаем полусидя или в лёгкий наклон вперёд с опорой, можно положить холодный компресс на грудную клетку; звоним 155. Лёжа на спине кровь может затекать обратно в дыхательные пути и есть риск задохнуться — а рассасывание льда кровотечение в лёгких не остановит. Стабильное положение — для пострадавших без сознания, а одних утешений мало.",
+  "hook_cs": "Krev z plic → sedět s předklonem, ne ležet.",
+  "hook_ru": "Кровь из лёгких → сидеть с наклоном вперёд, а не лежать."
+ },
+ "pp098": {
+  "cs": "Náhlá palčivá bolest na hrudi s pocením při námaze je typický obraz srdečního infarktu: srdce potřebuje klid, proto postiženého posadíme do polosedu, voláme 155 a sledujeme životní funkce (při zástavě oběhu resuscitace a AED). Další běh zvyšuje spotřebu kyslíku v srdci a infarkt zhoršuje. Běžné léky proti bolesti infarkt neléčí a jen oddalují volání ZZS (výjimkou je aspirin k rozkousání, nemá-li postižený alergii – nejlépe po poradě s operátorem ZZS). Protišoková poloha srdce ještě víc zatíží.",
+  "ru": "Внезапная жгучая боль в груди с потливостью при нагрузке — типичная картина инфаркта: сердцу нужен покой, поэтому усаживаем полусидя, звоним 155 и следим за жизненными функциями (при остановке кровообращения — реанимация и АНД). Продолжение бега увеличивает потребность сердца в кислороде и усугубляет инфаркт. Обычные обезболивающие инфаркт не лечат и только оттягивают вызов скорой (исключение — разжевать аспирин, если нет аллергии, лучше посоветовавшись с диспетчером скорой). Противошоковое положение ещё сильнее нагружает сердце.",
+  "hook_cs": "Bolest na hrudi = infarkt, dokud se neprokáže opak → klid, polosed, 155.",
+  "hook_ru": "Боль в груди — инфаркт, пока не доказано обратное → покой, полусидя, 155."
+ },
+ "pp099": {
+  "cs": "Operátor ZZS potřebuje hlavně vědět, KDE se to stalo, CO se stalo, kolik je postižených a v jakém jsou stavu (reagují? dýchají normálně?), a číslo, na kterém jsme k zastižení. Hovor neukončujeme jako první a řídíme se pokyny operátora, který nás případně provede i resuscitací. Nadmořská výška, pojišťovna ani přesná diagnóza se od laika nečekají a jen by zdržely; polohu v terénu pomůže určit třeba aplikace Záchranka.",
+  "ru": "Диспетчеру скорой важно знать, ГДЕ это случилось, ЧТО произошло, сколько пострадавших и в каком они состоянии (реагируют? дышат нормально?), а также номер, по которому до нас можно дозвониться. Разговор первыми не заканчиваем и выполняем указания диспетчера — при необходимости он проведёт нас и через реанимацию. Высота над уровнем моря, страховая компания или точный диагноз от непрофессионала не требуются и только задерживают; определить местоположение на природе поможет, например, чешское приложение Záchranka.",
+  "hook_cs": "KDE – CO – KOLIK – JAK, a nezavěšuj jako první.",
+  "hook_ru": "ГДЕ – ЧТО – СКОЛЬКО – В КАКОМ СОСТОЯНИИ, и не клади трубку первым."
+ },
+ "pp100": {
+  "cs": "Zmatenost, neklid a vrávorání po pádu z výšky ukazují na poranění mozku (a možné poranění páteře) – postižený má v klidu ležet, nesmí chodit, voláme 155 a sledujeme vědomí a dýchání. Stav se může i po zdánlivém zlepšení náhle zhoršit (krvácení uvnitř lebky), proto ho nedoprovázíme domů. Protišoková poloha se při poranění hlavy nepoužívá (může zvýšit nitrolební tlak) a kvízy jen zdržují a neklidného postiženého dál rozrušují.",
+  "ru": "Спутанность, беспокойство и шаткость после падения с высоты указывают на травму головного мозга (и возможную травму позвоночника) — пострадавший должен спокойно лежать, ходить ему нельзя; звоним 155 и следим за сознанием и дыханием. Состояние может резко ухудшиться даже после кажущегося улучшения (кровотечение внутри черепа), поэтому домой его не провожаем. Противошоковое положение при травме головы не применяют (может повысить внутричерепное давление), а загадки только задерживают помощь и ещё больше возбуждают пострадавшего.",
+  "hook_cs": "Po pádu zmatený = poranění hlavy → ležet, hlídat, 155.",
+  "hook_ru": "Спутан после падения = травма головы → лежать, наблюдать, 155."
+ },
+ "pp101": {
+  "cs": "Zaškrcovadlo se přikládá nad ránu (asi 5–7 cm nad ni, tedy blíž k srdci), nikdy přes kloub ani těsně u něj – tam by tepnu spolehlivě nestlačilo a mohlo by poškodit nervy. Musí být naopak dostatečně široké (pás látky, opasek, ideálně továrně vyrobený turniket) – tenký provázek či drát se zařezává do tkání. Při život ohrožujícím krvácení z končetiny, které nejde zastavit tlakem, se zaškrcovadlo použít má; dezinfekce kůže není potřeba a čas přiložení si poznamenáme.",
+  "ru": "Жгут накладывают выше раны (примерно на 5–7 см, ближе к сердцу), но никогда не на сустав и не вплотную к нему — там он не пережмёт артерию надёжно и может повредить нервы. Наоборот, он должен быть достаточно широким (полоса ткани, ремень, лучше всего фабричный турникет) — тонкая верёвка или проволока врезается в ткани. При угрожающем жизни кровотечении из конечности, которое не останавливается давлением, жгут применять нужно; дезинфицировать кожу не надо, а время наложения записываем.",
+  "hook_cs": "Zaškrcovadlo: široké, nad ránu, nikdy přes kloub, zapsat čas.",
+  "hook_ru": "Жгут: широкий, выше раны, не на сустав, записать время."
+ },
+ "pp102": {
+  "cs": "Kyselina leptá kůži, dokud ji neodplavíme – proto zasažené místo co nejdříve a dlouho (aspoň 15–20 minut) oplachujeme proudem čisté vody a svlékneme potřísněný oděv (sami se chráníme např. rukavicemi). Neutralizace louhem je nebezpečná: louh sám leptá, reakce navíc uvolňuje teplo a oplach se tím zdrží. Zabalení nebo ponechání na vzduchu bez oplachu nechá chemikálii dál působit.",
+  "ru": "Кислота разъедает кожу, пока её не смоют, поэтому поражённое место как можно раньше и долго (не менее 15–20 минут) промываем струёй чистой воды и снимаем загрязнённую одежду (себя защищаем, например, перчатками). Нейтрализация щёлочью опасна: щёлочь сама разъедает ткани, реакция ещё и выделяет тепло, а промывание откладывается. Если просто завернуть или оставить на воздухе без промывания, химикат продолжит действовать.",
+  "hook_cs": "Chemie na kůži → voda, voda, voda – a dlouho.",
+  "hook_ru": "Химия на коже → вода, вода, вода — и долго."
+ },
+ "pp103": {
+  "cs": "U člověka v bezvědomí ucpává dýchací cesty nejčastěji zapadlý jazyk a ten nejlépe uvolní záklon hlavy se zvednutím brady – dostatečný, ale šetrný (zvlášť při podezření na poranění krční páteře). Zasouvání hadiček či tvrdých předmětů do úst nebo krku může poranit sliznici a vyvolat zvracení a laik k tomu nemá výcvik ani vybavení. Nahřátý polštářek dýchací cesty neuvolní.",
+  "ru": "У человека без сознания дыхательные пути чаще всего перекрывает запавший язык, и лучше всего их освобождает запрокидывание головы с подъёмом подбородка — достаточное, но бережное (особенно при подозрении на травму шейного отдела позвоночника). Введение трубок или твёрдых предметов в рот или горло может травмировать слизистую и вызвать рвоту, да и навыков и оснащения для этого у непрофессионала нет. Тёплая подушечка дыхательные пути не освободит.",
+  "hook_cs": "Hlava dozadu, brada nahoru – cesta je volná.",
+  "hook_ru": "Голову назад, подбородок вверх — путь свободен."
+ },
+ "pp104": {
+  "cs": "Nejdůležitější je co nejdříve chladit popáleninu čistou studenou (ne ledovou) vodou – podle ERC alespoň 20 minut – a hned sundat prstýnky, hodinky a náramky, než končetina oteče. Vazelína, mast nebo olej drží teplo v ráně, znečišťují ji a v nemocnici se musí bolestivě odstraňovat; listy jitrocele zanášejí infekci. Nahřátý polštářek by popáleninu ještě prohloubil.",
+  "ru": "Главное — как можно раньше охлаждать ожог чистой прохладной (не ледяной) водой — по ERC не менее 20 минут — и сразу снять кольца, часы и браслеты, пока не появился отёк. Вазелин, мазь или масло удерживают тепло в ране, загрязняют её, а в больнице их приходится болезненно счищать; листья подорожника заносят инфекцию. Нагретая подушечка только углубила бы ожог.",
+  "hook_cs": "Popálenina: chladit vodou a sundat prstýnky – nic nemazat.",
+  "hook_ru": "Ожог: охлаждать водой и снять кольца — ничем не мазать."
+ },
+ "pp105": {
+  "cs": "Kdo mluví nebo jinak smysluplně reaguje, ten dýchá a má krevní oběh, takže resuscitaci nepotřebuje. U tonoucího, u dětí i při otravě se resuscitace naopak zahajuje vždy, když postižený nereaguje a nedýchá normálně. U tonutí a u dětí navíc začínáme 5 úvodními vdechy.",
+  "ru": "Кто разговаривает или иным образом осмысленно реагирует, тот дышит и имеет кровообращение — реанимация ему не нужна. А вот утопающим, детям и при отравлении реанимацию начинают всегда, если пострадавший не реагирует и не дышит нормально. При утоплении и у детей к тому же начинают с 5 начальных вдохов.",
+  "hook_cs": "Kdo mluví, ten dýchá – resuscitaci nepotřebuje.",
+  "hook_ru": "Кто говорит — тот дышит, реанимация не нужна."
+ },
+ "pp106": {
+  "cs": "Kdo je v bezvědomí, ale normálně dýchá, patří do stabilizované polohy: jazyk nezapadne a zvratky či sliny mohou volně vytékat z úst. Dech průběžně kontrolujeme (a voláme 155), protože se stav může kdykoli zhoršit – pak hned zahájíme resuscitaci. Na zádech, navíc s podloženou (předkloněnou) hlavou, hrozí zapadnutí jazyka a vdechnutí zvratků; resuscitace u normálně dýchajícího není na místě a nechat ho bez dohledu je nebezpečné.",
+  "ru": "Пострадавшего без сознания, но нормально дышащего укладывают в стабильное положение: язык не западает, а рвотные массы и слюна свободно вытекают изо рта. Дыхание постоянно контролируем (и звоним 155), потому что состояние может в любой момент ухудшиться — тогда сразу начинаем реанимацию. На спине, да ещё с подложенной под голову опорой (голова сгибается вперёд), может запасть язык, а рвотные массы — попасть в дыхательные пути; реанимация нормально дышащему не показана, а оставлять его без присмотра опасно.",
+  "hook_cs": "Bezvědomí + dýchá = stabilizovaná poloha a hlídat dech.",
+  "hook_ru": "Без сознания + дышит = стабильное положение и следить за дыханием."
+ },
+ "pp107": {
+  "cs": "Podle ERC stlačujeme hrudník frekvencí 100–120 za minutu do hloubky 5–6 cm a po každém stlačení necháme hrudník zcela povolit. Při 60–100 stlačeních za minutu je průtok krve mozkem příliš malý. „Co nejrychleji“ je také chyba – srdce se mezi stlačeními nestihne naplnit, stlačení jsou mělká a zachránce se rychle vyčerpá.",
+  "ru": "По ERC компрессии грудной клетки выполняют с частотой 100–120 в минуту на глубину 5–6 см, давая грудной клетке полностью расправиться после каждого нажатия. При 60–100 нажатиях в минуту кровоток в мозге слишком мал. «Как можно быстрее» — тоже ошибка: сердце не успевает наполниться между нажатиями, компрессии становятся поверхностными, а спасатель быстро выбивается из сил.",
+  "hook_cs": "Rytmus písně Stayin' Alive – asi dvě stlačení za sekundu.",
+  "hook_ru": "Ритм песни Stayin' Alive — примерно два нажатия в секунду."
+ },
+ "pp108": {
+  "cs": "Laik v resuscitaci pokračuje, dokud ji nepřevezme posádka ZZS, dokud postižený nezačne reagovat a normálně dýchat, nebo dokud se zachránci nevyčerpají (víc zachránců se střídá zhruba po 2 minutách). Pevný časový limit (např. 20 minut) pro laika neexistuje. Podmínka „jen při známkách života“ je postavená na hlavu: resuscitujeme právě proto, že chybí. A mimo nemocnici zbytečná není – včasná laická resuscitace zvyšuje šanci na přežití zhruba dvakrát až třikrát.",
+  "ru": "Непрофессионал продолжает реанимацию, пока её не примет бригада скорой, пока пострадавший не начнёт реагировать и нормально дышать или пока спасатели не выбьются из сил (несколько спасателей меняются примерно каждые 2 минуты). Жёсткого лимита времени (например, 20 минут) для непрофессионала нет. Условие «только при признаках жизни» поставлено с ног на голову: реанимируют как раз потому, что их нет. А вне больницы реанимация не бесполезна — своевременная СЛР очевидцами повышает шанс выжить примерно в 2–3 раза.",
+  "hook_cs": "Nepřestávej, dokud nepřijede ZZS, postižený se neprobere, nebo už nemůžeš.",
+  "hook_ru": "Не прекращай, пока не приедет скорая, человек не очнётся или пока есть силы."
+ },
+ "pp109": {
+  "cs": "Podle klíče je spolehlivou známkou obnovy krevního oběhu hmatný tep – klasický znak, který používají zdravotníci. Záškuby v obličeji mohou doprovázet lapavé dechy nebo být jen reflexní a „výdech“ bývá jen vzduch vytlačený z plic stlačováním hrudníku nebo unikající po umělém vdechu. Pozor: podle ERC laik tep nekontroluje; v praxi resuscitaci přerušíme, jen když se postižený probírá (otevírá oči, hýbe se) a začne normálně dýchat.",
+  "ru": "По ключу надёжный признак восстановления кровообращения — прощупываемый пульс; это классический признак, которым пользуются медики. Подёргивания лица могут сопровождать агональные вдохи или быть просто рефлекторными, а «выдох» — обычно лишь воздух, вытолкнутый из лёгких компрессиями или выходящий после искусственного вдоха. Важно: по ERC непрофессионал пульс не проверяет; на практике реанимацию прерывают, только если человек приходит в себя (открывает глаза, двигается) и начинает нормально дышать.",
+  "hook_cs": "V testu: tep. V praxi: probírá se a normálně dýchá.",
+  "hook_ru": "На тесте — пульс. На практике — очнулся и нормально дышит."
+ },
+ "pp110": {
+  "cs": "Podle ERC laik tep nehmatá: je to nespolehlivé (mýlí se i zdravotníci) a zdržuje to zahájení resuscitace. Stačí zjistit, že postižený nereaguje a nedýchá normálně – pak voláme 155 a začneme stlačovat hrudník. Hmatat krkavici 30 sekund znamená ztrátu času, tep na zápěstí (slabý či nitkovitý) o zahájení resuscitace nerozhoduje – rozhoduje, zda postižený reaguje a normálně dýchá – a hmatáním v oblasti solar plexu ani poslechem na hrudní kosti nic spolehlivě nezjistíme.",
+  "ru": "По ERC непрофессионал пульс не ищет: это ненадёжно (ошибаются даже медики) и задерживает начало реанимации. Достаточно установить, что пострадавший не реагирует и не дышит нормально, — тогда звоним 155 и начинаем компрессии грудной клетки. Щупать сонную артерию 30 секунд — потеря времени, пульс на запястье (слабый или нитевидный) не решает, начинать ли реанимацию, — решает то, реагирует ли человек и дышит ли нормально, а прощупывание солнечного сплетения или выслушивание грудины ничего надёжно не покажут.",
+  "hook_cs": "Nereaguje + nedýchá normálně = 155 a stlačování, tep nehledej.",
+  "hook_ru": "Не реагирует + не дышит нормально = 155 и компрессии, пульс не ищем."
+ },
+ "pp111": {
+  "cs": "U člověka v bezvědomí hrozí, že zapadlý jazyk ucpe dýchací cesty, proto je hned uvolníme záklonem hlavy a zvednutím brady a nejvýše 10 sekund zjišťujeme, zda normálně dýchá. Když nedýchá normálně, voláme 155 a zahájíme resuscitaci; když dýchá, uložíme ho do stabilizované polohy a 155 voláme také. Vyptávat se nemá smysl – v bezvědomí neodpoví – a podávat cokoli ústy (tekutiny, léky) je v bezvědomí nebezpečné, hrozí vdechnutí.",
+  "ru": "У человека без сознания запавший язык может перекрыть дыхательные пути, поэтому сразу освобождаем их, запрокинув голову и подняв подбородок, и не дольше 10 секунд проверяем, дышит ли он нормально. Если не дышит нормально — звоним 155 и начинаем реанимацию; если дышит — укладываем в стабильное положение и тоже звоним 155. Расспрашивать бессмысленно — без сознания он не ответит, а давать что-либо через рот (жидкость, лекарства) без сознания опасно: он может это вдохнуть.",
+  "hook_cs": "Bezvědomí → záklon hlavy → 10 s kontrola dechu.",
+  "hook_ru": "Без сознания → запрокинуть голову → 10 с проверяем дыхание."
+ },
+ "pp112": {
+  "cs": "Postiženého posadíme s hlavou v mírném předklonu, aby krev vytékala ven a nestékala do krku; pomůže stisknout měkkou část nosu (nosní křídla) asi na 10–15 minut a studený obklad na čelo a zátylek. Při záklonu hlavy krev stéká do hltanu, postižený ji polyká a může zvracet nebo ji vdechnout. Tampony z vaty či toaletního papíru při vytahování strhnou sraženinu a zanechávají vlákna; riziku nákazy předejdeme rukavicemi – nečinnost není řešení.",
+  "ru": "Пострадавшего усаживаем, слегка наклонив голову вперёд, чтобы кровь вытекала наружу, а не стекала в горло; помогает прижать мягкую часть носа (крылья носа) примерно на 10–15 минут и холодный компресс на лоб и затылок. При запрокинутой голове кровь стекает в глотку, человек её глотает, его может вырвать или он может её вдохнуть. Тампоны из ваты или туалетной бумаги при извлечении срывают сгусток и оставляют волокна; от риска заражения защищают перчатки — бездействие не выход.",
+  "hook_cs": "Krev z nosu: hlavu dopředu, ne dozadu.",
+  "hook_ru": "Кровь из носа: голову вперёд, а не назад."
+ },
+ "pp113": {
+  "cs": "Při hypoglykémii mozek strádá nedostatkem glukózy a rychle pomůže cukr ústy – hroznový cukr, slazený nápoj, cukr nebo sladkosti, pokud postižený bezpečně polyká; nezlepší-li se stav zhruba do 15 minut, voláme 155. Inzulin hladinu cukru dál snižuje a může postiženého zabít, minerálka cukr neobsahuje a pohyb jeho spotřebu ještě zvýší. V bezvědomí nikdy nic ústy – stabilizovaná poloha (pokud dýchá) a 155.",
+  "ru": "При гипогликемии мозг страдает от нехватки глюкозы, и быстро помогает сахар через рот — глюкоза (виноградный сахар), сладкий напиток, сахар или сладости, если пострадавший нормально глотает; если примерно за 15 минут не становится лучше — звоним 155. Инсулин ещё сильнее снижает сахар и может убить, в минералке сахара нет, а движение только увеличит его расход. Без сознания — ничего через рот: стабильное положение (если дышит) и 155.",
+  "hook_cs": "Diabetik se chová divně? Dej cukr, nikdy inzulin.",
+  "hook_ru": "Диабетик ведёт себя странно? Дай сахар, никогда не инсулин."
+ },
+ "pp114": {
+  "cs": "Záchvat zastavit nejde – postiženého nedržíme, jen odstraníme nebezpečné předměty z okolí, chráníme mu hlavu (podložíme ji něčím měkkým) a měříme, jak dlouho záchvat trvá. Roubík ani prsty do úst nedáváme: hrozí vylomení zubů, ucpání dýchacích cest a pokousání zachránce; svazování nebo zalehnutí může způsobit zlomeniny a vykloubení. Po záchvatu zkontrolujeme dech (normálně dýchá → stabilizovaná poloha, nedýchá → resuscitace); 155 voláme, pokud záchvat trvá déle než 5 minut, opakuje se, je první v životě nebo se postižený zranil.",
+  "ru": "Приступ остановить невозможно — пострадавшего не удерживаем, а только убираем опасные предметы вокруг, защищаем голову (подкладываем что-то мягкое) и засекаем время. Ни кляп, ни пальцы в рот не вставляем: можно выломать зубы, перекрыть дыхательные пути, а спасателя могут укусить; связывание или придавливание телом может привести к переломам и вывихам. После приступа проверяем дыхание (дышит нормально → стабильное положение, не дышит → реанимация); 155 вызываем, если приступ длится дольше 5 минут, повторяется, случился впервые или человек травмировался.",
+  "hook_cs": "Nedrž, nic do pusy, chraň hlavu.",
+  "hook_ru": "Не держать, ничего в рот, беречь голову."
+ },
+ "pp115": {
+  "cs": "Ruce s propnutými lokty klademe doprostřed hrudníku, tj. na dolní polovinu hrudní kosti, a stlačujeme do hloubky 5–6 cm. Vedle hrudní kosti (navíc vpravo – hrot srdce je vlevo) bychom lámali žebra a srdce účinně nestlačili. Spodní okraj hrudní kosti (mečovitý výběžek) a oblast pod hrudníkem jsou nebezpečné – hrozí poranění jater a žaludku.",
+  "ru": "Руки с выпрямленными локтями ставят на середину грудной клетки, то есть на нижнюю половину грудины, и надавливают на глубину 5–6 см. Сбоку от грудины (тем более справа — верхушка сердца слева) мы ломали бы рёбра, не сдавливая эффективно сердце. Нижний край грудины (мечевидный отросток) и область ниже грудной клетки опасны — можно повредить печень и желудок.",
+  "hook_cs": "Doprostřed hrudníku, lokty propnuté, 5–6 cm.",
+  "hook_ru": "Середина груди, локти прямые, 5–6 см."
+ },
+ "pp116": {
+  "cs": "Při přehřátí je potřeba tělo ochladit a doplnit tekutiny: postiženého přesuneme do stínu nebo chladu, uvolníme oděv, chladíme ho (vlhké obklady, ovívání) a při plném vědomí podáváme chladné nápoje – minerálka pomůže doplnit i minerály ztracené pocením. Teplé přikrytí by přehřátí dál zhoršilo a alkohol rozšiřuje cévy a odvodňuje; posadit ho na slunce je pravý opak (ledový obklad na čelo to nevyváží). Při zmatenosti, křečích nebo poruše vědomí jde o závažný úpal – voláme 155, rychle chladíme a nic nepodáváme ústy.",
+  "ru": "При перегревании нужно охладить тело и восполнить жидкость: переносим пострадавшего в тень или прохладу, ослабляем одежду, охлаждаем (влажные компрессы, обмахивание) и, если он в полном сознании, даём прохладное питьё — минералка поможет восполнить и соли, потерянные с потом. Тёплое укрывание ещё усилило бы перегрев, а алкоголь расширяет сосуды и обезвоживает; сажать на солнце — полная противоположность нужному (ледяной компресс на лоб этого не исправит). При спутанности, судорогах или нарушении сознания это тяжёлый тепловой удар — звоним 155, быстро охлаждаем и ничего не даём через рот.",
+  "hook_cs": "Horko: stín, chladit, pít – nikdy alkohol.",
+  "hook_ru": "Перегрев: тень, охлаждение, питьё — никакого алкоголя."
+ },
+ "pp117": {
+  "cs": "V Česku je 155 číslo zdravotnické záchranné služby (ZZS). 150 jsou hasiči, 156 městská policie a 158 Policie ČR; funguje i jednotné evropské číslo 112, kde operátoři mluví také cizími jazyky. Při úrazu nebo náhlém onemocnění voláme přímo 155 – hovor jde rovnou ke zdravotnickému operátorovi, který nás může provést i resuscitací.",
+  "ru": "В Чехии 155 — номер скорой медицинской помощи (ZZS). 150 — пожарные, 156 — городская полиция, 158 — полиция ЧР; работает и единый европейский номер 112, где операторы говорят и на иностранных языках. При травме или внезапном заболевании звоним прямо на 155 — звонок сразу попадает к медицинскому диспетчеру, который может провести нас и через реанимацию.",
+  "hook_cs": "155 – záchranka; 158 – policie (osmička jako pouta); 150 – hasiči.",
+  "hook_ru": "155 — скорая; 158 — полиция (восьмёрка как наручники); 150 — пожарные."
+ },
+ "pp118": {
+  "cs": "Krev vystřikující z rány na krku znamená poranění velké tepny (krkavice) a vykrvácení hrozí během několika minut – proto ránu okamžitě a silně stlačíme prsty (přes gázu nebo kus čisté látky, ideálně v rukavicích) proti páteři a tlak udržíme až do předání ZZS (155 volá někdo jiný, nebo voláme sami přes hlasitý odposlech). Zaškrcovadlo ani tlakový obvaz kolem krku nepoužíváme – stáhly by krk, zaškrtily dýchací cesty a zastavily přívod krve do mozku i ze zdravé strany. Předklon hlavy s bradou na hrudi krvácení nezastaví.",
+  "ru": "Кровь, бьющая струёй из раны на шее, означает повреждение крупной артерии (сонной), и смерть от кровопотери может наступить за несколько минут — поэтому сразу сильно прижимаем рану пальцами (через салфетку или кусок ткани, лучше в перчатках) к позвоночнику и держим давление до передачи бригаде скорой (155 звонит кто-то другой, или звоним сами по громкой связи). Ни жгут, ни давящую повязку вокруг шеи не накладывают — они сдавили бы шею, перекрыли дыхательные пути и прекратили приток крови к мозгу и с неповреждённой стороны. Наклон головы вперёд с прижатым к груди подбородком кровотечение не остановит.",
+  "hook_cs": "Krk: tlač prsty proti páteři – nic kolem krku.",
+  "hook_ru": "Шея: прижать пальцами к позвоночнику — ничего вокруг шеи."
+ },
+ "pp119": {
+  "cs": "Dech ověřujeme po uvolnění dýchacích cest (záklon hlavy) metodou „vidím – slyším – cítím“: ucho u úst a nosu postiženého, tváří cítíme proud vzduchu a očima sledujeme, zda se zvedá hrudník – nejvýše 10 sekund. Kapesník se může pohnout i průvanem nebo při ojedinělém lapavém nádechu a samotný pohled na obličej nic neprokáže. Přístroje nepotřebujeme – rozpoznat normální dýchání zvládne každý laik.",
+  "ru": "Дыхание проверяют после освобождения дыхательных путей (запрокидывание головы) по правилу «вижу — слышу — чувствую»: ухо у рта и носа пострадавшего, щекой чувствуем поток воздуха, а глазами смотрим, поднимается ли грудная клетка, — не дольше 10 секунд. Платок может шевельнуться от сквозняка или от единичного агонального вдоха, а один взгляд на лицо ничего не доказывает. Приборы не нужны — распознать нормальное дыхание может любой непрофессионал.",
+  "hook_cs": "Vidím – slyším – cítím, max. 10 sekund.",
+  "hook_ru": "Вижу — слышу — чувствую, максимум 10 секунд."
+ },
+ "pp120": {
+  "cs": "Podle ERC zachránce, který umí a je ochoten dýchat z plic do plic, střídá 30 stlačení hrudníku a 2 vdechy (u dětí a při tonutí navíc začíná 5 úvodními vdechy). Poměry 5 : 1 ani 10 : 1 se nepoužívají – vdechy by příliš často přerušovaly stlačování, a tím i průtok krve mozkem. Resuscitace jen stlačováním hrudníku je náhradní řešení pro toho, kdo dýchat neumí nebo nechce, nikoli pravidlo pro všechny dospělé.",
+  "ru": "По ERC спасатель, который умеет и готов делать вдохи «рот в рот», чередует 30 компрессий и 2 вдоха (детям и при утоплении сначала делают ещё 5 начальных вдохов). Соотношения 5 : 1 и 10 : 1 не применяются — вдохи слишком часто прерывали бы компрессии, а значит, и кровоток в мозге. Реанимация только компрессиями — запасной вариант для тех, кто не умеет или не готов делать вдохи, а не правило для всех взрослых.",
+  "hook_cs": "30 : 2 – třicet stlačení, dva vdechy.",
+  "hook_ru": "30 : 2 — тридцать нажатий, два вдоха."
+ },
+ "pp121": {
+  "cs": "Samotné zčervenání kůže je mírná alergická reakce: stačí podat lék proti alergii (antihistaminikum – např. vlastní lék postiženého, podle příbalového letáku) a postiženého sledovat; okamžitě volat ZZS kvůli samotnému zarudnutí není nutné (chlazení může jen zmírnit svědění). Na 155 voláme, jakmile se přidá dušnost, chrapot, otok rtů či jazyka, závrať nebo slabost – to už je anafylaxe; má-li postižený adrenalinový autoinjektor, pomůžeme mu ho použít. Resuscitace u dýchajícího člověka nemá smysl a obvaz nepomůže.",
+  "ru": "Одно лишь покраснение кожи — лёгкая аллергическая реакция: достаточно дать противоаллергическое средство (антигистаминное — например, собственное лекарство пострадавшего, по инструкции) и наблюдать; срочно вызывать скорую из-за одного покраснения не нужно (охлаждение может лишь уменьшить зуд). Звоним 155, как только появляются одышка, осиплость, отёк губ или языка, головокружение или слабость, — это уже анафилаксия; если у пострадавшего есть автоинъектор адреналина, помогаем им воспользоваться. Реанимация дышащему человеку не нужна, а повязка не поможет.",
+  "hook_cs": "Jen kůže → tableta a sledovat; dech, otok, slabost → 155.",
+  "hook_ru": "Только кожа → таблетка и наблюдение; дыхание, отёк, слабость → 155."
+ },
+ "pp122": {
+  "cs": "Smrt v Česku konstatuje jen lékař (při prohlídce zemřelého) – laik o smrti nerozhoduje, volá 155 a při zástavě dechu a oběhu resuscituje až do příjezdu ZZS. Ukončení resuscitace z vyčerpání není konstatování smrti a to, že postižený v přírodě nedýchá, je důvod resuscitaci zahájit, ne ji vzdát. Resuscitaci nezahajujeme jen při jistých známkách smrti (posmrtné skvrny, posmrtná ztuhlost, poranění neslučitelné se životem) – i tehdy ale smrt konstatuje až lékař.",
+  "ru": "В Чехии смерть констатирует только врач (при осмотре тела умершего) — непрофессионал о смерти не решает, звонит 155 и при остановке дыхания и кровообращения реанимирует до приезда скорой. Прекращение реанимации от изнеможения — не констатация смерти, а то, что человек на природе не дышит, — повод начать реанимацию, а не сдаться. Реанимацию не начинают только при достоверных признаках смерти (трупные пятна, трупное окоченение, травмы, несовместимые с жизнью), но и тогда смерть констатирует врач.",
+  "hook_cs": "Smrt konstatuje lékař, laik resuscituje.",
+  "hook_ru": "Смерть констатирует врач, непрофессионал реанимирует."
+ },
+ "pp123": {
+  "cs": "Podchlazeného zahříváme pomalu a šetrně: odstraníme chlad a vlhkost (mokré oblečení vyměníme za suché), přeneseme ho do tepla, teple přikryjeme včetně hlavy a při plném vědomí podáme teplé slazené nápoje (nikdy alkohol); voláme 155. S těžce podchlazeným zacházíme opatrně a nenecháme ho chodit – hrubá manipulace, pohyb nebo prudké zahřívání (horká koupel) mohou vyvolat kolaps a poruchy srdečního rytmu. Vroucí voda necitlivou kůži snadno popálí a omrzlá místa nikdy netřeme sněhem ani látkou – tření zmrzlou tkáň dál poškozuje a sníh ji ještě víc ochladí.",
+  "ru": "Переохлаждённого согревают медленно и бережно: устраняем холод и сырость (мокрую одежду меняем на сухую), переносим в тепло, тепло укрываем, включая голову, и, если он в полном сознании, даём тёплое сладкое питьё (никакого алкоголя); звоним 155. С тяжело переохлаждённым обращаемся осторожно и не даём ему ходить — грубые перемещения, движение или резкое согревание (горячая ванна) могут вызвать коллапс и нарушения ритма сердца. Кипяток легко обжигает нечувствительную кожу, а обмороженные места никогда не растирают ни снегом, ни тканью — трение ещё сильнее повреждает замёрзшие ткани, а снег их дополнительно охлаждает.",
+  "hook_cs": "Podchlazení: suché, teplé, sladké – nic netřít, nic horkého.",
+  "hook_ru": "Переохлаждение: сухо, тепло, сладко — ничего не растирать, ничего горячего."
+ },
+ "pp124": {
+  "cs": "Velká a rychlá ztráta krve vede k šoku, který se rozvíjí postupně: tělo ztrátu nejdřív kompenzuje (zrychlí tep a centralizuje oběh – stáhne cévy v kůži a končetinách), objeví se bledá, studená, opocená kůže, rychlý slabý tep, rychlé povrchní dýchání, neklid a žízeň a teprve nakonec porucha vědomí. Bezvědomí tedy obvykle nepřichází okamžitě, tělo se ale s velkou ztrátou krve samo nevyrovná a dýchání se zrychluje, ne zpomaluje. Proto zastavíme krvácení, voláme 155 a zahájíme protišoková opatření.",
+  "ru": "Большая и быстрая потеря крови приводит к шоку, который развивается постепенно: сначала организм компенсирует потерю (учащается пульс, происходит централизация кровообращения — сужаются сосуды кожи и конечностей), появляются бледная, холодная, потная кожа, частый слабый пульс, частое поверхностное дыхание, беспокойство и жажда, и лишь в конце — нарушение сознания. То есть сознание обычно теряется не мгновенно, но и само тело с большой кровопотерей не справится, а дыхание учащается, а не замедляется. Поэтому останавливаем кровотечение, звоним 155 и начинаем противошоковые меры.",
+  "hook_cs": "Ztráta krve → šok: bledý, studený pot, rychlý slabý tep.",
+  "hook_ru": "Кровопотеря → шок: бледность, холодный пот, частый слабый пульс."
+ },
+ "pp127": {
+  "cs": "Po ochlazení popáleninu jen volně kryjeme, aby se do ní nedostala nečistota: sterilním obvazem, čistou látkou nebo nejlépe potravinovou fólií, která se nepřilepí a lékař přes ni ránu uvidí (fólii klademe volně, ne natěsno kolem končetiny). Olej, mast ani krém po opalování na čerstvou popáleninu nepatří – drží teplo, znečišťují ránu a v nemocnici se musí bolestivě odstraňovat. Pevný elastický obvaz by škrtil, protože popálenina otéká, a masáž poškozuje tkáň a strhává puchýře.",
+  "ru": "После охлаждения ожог только свободно прикрывают, чтобы в него не попала грязь: стерильным бинтом, чистой тканью или лучше всего пищевой плёнкой, которая не прилипает и через которую врач увидит рану (плёнку кладём свободно, а не туго вокруг конечности). Масло, мазь или крем после загара на свежий ожог не наносят — они удерживают тепло, загрязняют рану, а в больнице их приходится болезненно счищать. Тугая эластичная повязка начнёт пережимать, ведь ожог отекает, а массаж повреждает ткани и срывает пузыри.",
+  "hook_cs": "Po chlazení: volně krýt (fólie) – nic nemazat, nic neutahovat.",
+  "hook_ru": "После охлаждения: свободно прикрыть (плёнка) — ничем не мазать, ничего не затягивать."
+ },
+ "pp129": {
+  "cs": "Chemikálie v oku působí, dokud ji nevypláchneme, proto oko co nejdříve vyplachujeme velkým množstvím čisté vody (dlouze, nejméně 15 minut) – jemným proudem od vnitřního koutku k vnějšímu, aby voda nestékala do druhého oka; víčka přitom roztáhneme a kontaktní čočky vyjmeme. Mast by chemikálii v oku uzavřela a obvaz bez výplachu ji tam nechá dál působit. Mnutím oko dál poškodíme a chemikálii rozetřeme; oko musí potom vždy vyšetřit lékař.",
+  "ru": "Химикат в глазу действует, пока его не смоют, поэтому глаз как можно раньше промываем большим количеством чистой воды (долго, не менее 15 минут) — мягкой струёй от внутреннего уголка к наружному, чтобы вода не затекала во второй глаз; веки при этом раздвигаем, контактные линзы снимаем. Мазь «запечатала» бы химикат в глазу, а повязка без промывания оставит его действовать дальше. Трением мы ещё сильнее повредим глаз и размажем химикат; потом глаз всегда должен осмотреть врач.",
+  "hook_cs": "Chemie v oku: hodně vody, od nosu ven – nemnout, nemazat.",
+  "hook_ru": "Химия в глазу: много воды, от носа наружу — не тереть, не мазать."
+ },
+ "pp130": {
+  "cs": "Postižený v bezvědomí, který dýchá, patří do stabilizované polohy – jazyk nezapadne a případné zvratky vytečou z úst; voláme 155, průběžně kontrolujeme dech a obaly od léků schováme pro ZZS. Na zádech hrozí udušení zapadlým jazykem nebo vdechnutými zvratky. U člověka v bezvědomí nikdy nevyvoláváme zvracení (zvratky by vdechl) a rozchodit ho nejde – vylučování jedů by to stejně neurychlilo.",
+  "ru": "Пострадавшего без сознания, который дышит, укладываем в стабильное положение — язык не западёт, а рвотные массы вытекут изо рта; звоним 155, постоянно проверяем дыхание, упаковки от лекарств сохраняем для скорой. Лёжа на спине он может задохнуться из-за запавшего языка или вдохнуть рвотные массы. Человеку без сознания никогда не вызываем рвоту (он вдохнёт рвотные массы), а «расходить» его невозможно — выведение ядов это всё равно не ускорило бы.",
+  "hook_cs": "Otrava + bezvědomí + dýchá → stabilizovaná poloha, obaly od léků pro ZZS.",
+  "hook_ru": "Отравление + без сознания + дышит → стабильное положение, упаковки от лекарств — скорой."
+ },
+ "pp131": {
+  "cs": "Stabilizovaná (zotavovací) poloha je poloha na boku s hlavou v záklonu a ústy mírně k zemi: dýchací cesty zůstávají volné a zvratky či krev mohou vytékat ven. Používá se u člověka v bezvědomí, který normálně dýchá. Poloha na zádech se zvednutými dolními končetinami je protišoková (autotransfuzní) poloha a poloha na břiše ani ve stoje stabilizovanou polohou nejsou.",
+  "ru": "Стабильное (восстановительное) положение — на боку, голова запрокинута, рот немного направлен к земле: дыхательные пути остаются свободными, а рвотные массы или кровь вытекают наружу. Его применяют у человека без сознания, который нормально дышит. Положение на спине с поднятыми ногами — противошоковое (аутотрансфузионное), а положения на животе или стоя стабильным положением не являются.",
+  "hook_cs": "Bok – záklon – ústa k zemi.",
+  "hook_ru": "Бок — голова назад — рот к земле."
+ },
+ "pp132": {
+  "cs": "Člověku v šoku nedáváme nic pít ani jíst: když se vědomí zhorší, hrozí zvracení a vdechnutí zvratků, a v nemocnici ho často čeká operace v narkóze, která vyžaduje prázdný žaludek – smíme mu jen svlažit rty. Teplé slazené nápoje patří k podchlazení, ne k šoku, a alkohol rozšiřuje cévy, takže šok ještě prohlubuje. Tekutiny podává až ZZS do žíly; my dodržujeme pravidlo 5 T – teplo, ticho, tišení bolesti (šetrnou polohou, znehybněním), tekutiny jen na rty a rychlý transport (volání 155).",
+  "ru": "Человеку в шоке не дают ни пить, ни есть: при ухудшении сознания возможна рвота с вдыханием рвотных масс, а в больнице ему часто предстоит операция под наркозом, для которой нужен пустой желудок, — можно лишь смочить губы. Тёплое сладкое питьё — помощь при переохлаждении, а не при шоке, а алкоголь расширяет сосуды и углубляет шок. Жидкость вводит внутривенно уже скорая; мы соблюдаем чешское правило «5 T»: тепло (teplo), покой и тишина (ticho), облегчение боли щадящим положением и иммобилизацией (tišení bolesti), жидкость только на губы (tekutiny) и быстрая транспортировка (transport — звонок 155).",
+  "hook_cs": "Šok: 5 T – teplo, ticho, tišení bolesti, tekutiny jen na rty, transport.",
+  "hook_ru": "Шок: «5 T» — тепло, покой, облегчение боли, губы только смочить, транспорт."
+ },
+ "pp133": {
+  "cs": "Děti resuscitujeme stejnou frekvencí jako dospělé – 100–120 stlačení za minutu; liší se hlavně hloubka (alespoň třetina hrudníku: asi 4 cm u kojence, 5 cm u většího dítěte) a technika a začíná se 5 úvodními vdechy. Představa, že se děti neresuscitují, je nebezpečný mýtus – pro dítě se zástavou oběhu je jakákoli resuscitace lepší než žádná. Frekvence 80–100 je příliš pomalá a 120–140 příliš rychlá – srdce by se mezi stlačeními nestihlo naplnit krví.",
+  "ru": "Детей реанимируют с той же частотой, что и взрослых, — 100–120 нажатий в минуту; отличаются в основном глубина (не менее трети грудной клетки: около 4 см у грудного ребёнка, 5 см у ребёнка постарше) и техника, а начинают с 5 начальных вдохов. Представление, что детей не реанимируют, — опасный миф: для ребёнка с остановкой кровообращения любая реанимация лучше, чем никакая. 80–100 — слишком медленно, а 120–140 — слишком быстро: сердце не успевало бы наполняться кровью между нажатиями.",
+  "hook_cs": "Stejné tempo pro všechny: 100–120 za minutu.",
+  "hook_ru": "Один темп для всех: 100–120 в минуту."
+ },
+ "pp134": {
+  "cs": "Na prvním místě je vlastní bezpečnost: dokud je postižený v kontaktu se zdrojem proudu, zasáhne proud i každého, kdo se ho dotkne – proto nejdřív vypneme proud (jistič, hlavní vypínač, vytažení zástrčky ze zásuvky), případně ho od zdroje odsuneme suchým nevodivým předmětem. Hned potom voláme 155, kontrolujeme dech a podle potřeby resuscitujeme (proud může vyvolat zástavu oběhu). Větrání s úrazem proudem nesouvisí; u vysokého napětí se k postiženému vůbec nepřibližujeme a voláme 112.",
+  "ru": "На первом месте — собственная безопасность: пока пострадавший под током, ток поразит и любого, кто к нему прикоснётся, — поэтому сначала отключаем ток (автомат, главный выключатель, вынуть вилку из розетки) или отодвигаем пострадавшего от источника сухим непроводящим предметом. Сразу после этого звоним 155, проверяем дыхание и при необходимости реанимируем (ток может вызвать остановку кровообращения). Проветривание к удару током отношения не имеет; при высоком напряжении к пострадавшему вообще не подходим и звоним 112.",
+  "hook_cs": "Nejdřív vypnout, pak sáhnout.",
+  "hook_ru": "Сначала отключи, потом прикасайся."
+ },
+ "pp135": {
+  "cs": "Opařeninu chladíme co nejdříve čistou studenou (ne ledovou) vodou – v testu asi 15 minut, dokud to přináší úlevu (ERC doporučuje alespoň 20 minut). Chlazení zastaví prohlubování popáleniny a tiší bolest. Mast nebo zubní pasta drží v ráně teplo, znečišťují ji a lékař je musí bolestivě odstraňovat; elastický obvaz bez chlazení by při otoku škrtil a teplá voda popáleninu nezchladí a tkáň by dál poškozovala.",
+  "ru": "Ожог кипятком как можно раньше охлаждают чистой прохладной (не ледяной) водой — в тесте около 15 минут, пока это приносит облегчение (ERC рекомендует не менее 20 минут). Охлаждение останавливает углубление ожога и уменьшает боль. Мазь или зубная паста удерживают тепло в ране, загрязняют её, и врачу приходится болезненно их счищать; эластичный бинт без охлаждения при отёке начнёт пережимать, а тёплая вода ожог не охладит и продолжит повреждать ткани.",
+  "hook_cs": "Popálenina = studená voda, ne zubní pasta.",
+  "hook_ru": "Ожог = холодная вода, а не зубная паста."
+ },
+ "pp136": {
+  "cs": "Laická resuscitace zahrnuje uvolnění dýchacích cest, stlačování hrudníku a dýchání z úst do úst, případně použití AED. Zavedení žaludeční sondy je odborný zdravotnický výkon a k resuscitaci nepatří – laik by mohl poranit jícen nebo sondu zavést do dýchacích cest. Ostatní tři možnosti jsou přesně to, co při resuscitaci děláme.",
+  "ru": "Реанимация очевидцами (СЛР) включает освобождение дыхательных путей, компрессии грудной клетки и дыхание «рот в рот», при возможности — использование АНД. Введение желудочного зонда — профессиональная медицинская процедура и к реанимации не относится: непрофессионал мог бы повредить пищевод или ввести зонд в дыхательные пути. Остальные три варианта — как раз то, что делают при реанимации.",
+  "hook_cs": "Resuscitace = dýchací cesty + stlačování + vdechy (+ AED); sonda patří do nemocnice.",
+  "hook_ru": "Реанимация = дыхательные пути + компрессии + вдохи (+ АНД); зонд — дело больницы."
+ },
+ "pp137": {
+  "cs": "Při podezření na poranění páteře může každý pohyb posunout poškozené obratle a poranit míchu (hrozí ochrnutí), proto s postiženým nehýbeme a vyzveme ho, ať zůstane v klidu; hlavu mu můžeme ručně stabilizovat v poloze, v jaké jsme ho našli, voláme 155 a chráníme ho před chladem. Přesouváme ho jen při bezprostředním nebezpečí (požár, provoz), a když nedýchá normálně, má přednost resuscitace. Ukládání do stabilizované či protišokové polohy nebo posazení do polosedu znamená zbytečnou manipulaci s páteří.",
+  "ru": "При подозрении на травму позвоночника любое движение может сместить повреждённые позвонки и травмировать спинной мозг (грозит паралич), поэтому пострадавшего не двигаем и просим его не шевелиться; голову можно вручную удерживать в том положении, в котором его нашли; звоним 155 и защищаем его от холода. Перемещаем только при непосредственной опасности (пожар, транспорт), а если он не дышит нормально, приоритет у реанимации. Укладывание в стабильное или противошоковое положение или усаживание полусидя — лишние манипуляции с позвоночником.",
+  "hook_cs": "Páteř: nehýbat, držet hlavu, volat 155.",
+  "hook_ru": "Позвоночник: не двигать, держать голову, звонить 155."
+ },
+ "pp138": {
+  "cs": "Zmatenost, neklid a vrávorání po pádu z výšky ukazují na poranění mozku (a možné poranění páteře) – postižený má v klidu ležet a nesmí chodit, ani naproti sanitce; voláme 155 a do příjezdu ZZS sledujeme vědomí a dýchání. Stav se může i po zdánlivém zlepšení náhle zhoršit (krvácení uvnitř lebky). Protišoková poloha se při poranění hlavy nepoužívá (může zvýšit nitrolební tlak) a kvízy jen zdržují a neklidného postiženého dál rozrušují.",
+  "ru": "Спутанность, беспокойство и шаткость после падения с высоты указывают на травму головного мозга (и возможную травму позвоночника) — пострадавший должен спокойно лежать, ходить ему нельзя, даже навстречу скорой; звоним 155 и до её приезда следим за сознанием и дыханием. Состояние может резко ухудшиться даже после кажущегося улучшения (кровотечение внутри черепа). Противошоковое положение при травме головы не применяют (может повысить внутричерепное давление), а загадки только задерживают помощь и ещё больше возбуждают пострадавшего.",
+  "hook_cs": "Po pádu zmatený = poranění hlavy → ležet, hlídat, 155.",
+  "hook_ru": "Спутан после падения = травма головы → лежать, наблюдать, 155."
+ },
+ "pp140": {
+  "cs": "U člověka v bezvědomí ucpává dýchací cesty nejčastěji zapadlý jazyk a ten nejlépe uvolní záklon hlavy se zvednutím brady – dostatečný, ale šetrný (zvlášť při podezření na poranění krční páteře). Zasouvání hadiček či tvrdých předmětů do úst nebo krku může poranit sliznici a vyvolat zvracení a laik k tomu nemá výcvik ani vybavení. Prudké vytažení jazyka ho poraní a po puštění jazyk znovu zapadne – spolehlivě ho od zadní stěny hltanu oddálí záklon hlavy se zvednutím brady, protože jazyk je upevněn k dolní čelisti.",
+  "ru": "У человека без сознания дыхательные пути чаще всего перекрывает запавший язык, и лучше всего их освобождает запрокидывание головы с подъёмом подбородка — достаточное, но бережное (особенно при подозрении на травму шейного отдела позвоночника). Введение трубок или твёрдых предметов в рот или горло может травмировать слизистую и вызвать рвоту, да и навыков и оснащения для этого у непрофессионала нет. Резкое вытягивание языка травмирует его, а отпущенный язык снова западёт — надёжно отводит его от задней стенки глотки запрокидывание головы с подъёмом подбородка, ведь язык прикреплён к нижней челюсти.",
+  "hook_cs": "Hlava dozadu, brada nahoru – cesta je volná.",
+  "hook_ru": "Голову назад, подбородок вверх — путь свободен."
+ },
+ "pp125": {
+  "cs": "Při přehřátí je potřeba tělo ochladit a doplnit tekutiny: postiženého přesuneme do stínu nebo chladu, uvolníme oděv, chladíme ho (vlhké obklady, ovívání) a při plném vědomí podáváme chladné nápoje – minerálka pomůže doplnit i minerály ztracené pocením. Teplé přikrytí by přehřátí dál zhoršilo a alkohol rozšiřuje cévy a odvodňuje; posadit ho na slunce je pravý opak (ledový obklad na čelo to nevyváží). Při zmatenosti, křečích nebo poruše vědomí jde o závažný úpal – voláme 155, rychle chladíme a nic nepodáváme ústy.",
+  "ru": "При перегревании нужно охладить тело и восполнить жидкость: переносим пострадавшего в тень или прохладу, ослабляем одежду, охлаждаем (влажные компрессы, обмахивание) и, если он в полном сознании, даём прохладное питьё — минералка поможет восполнить и соли, потерянные с потом. Тёплое укрывание ещё усилило бы перегрев, а алкоголь расширяет сосуды и обезвоживает; сажать на солнце — полная противоположность нужному (ледяной компресс на лоб этого не исправит). При спутанности, судорогах или нарушении сознания это тяжёлый тепловой удар — звоним 155, быстро охлаждаем и ничего не даём через рот.",
+  "hook_cs": "Horko: stín, chladit, pít – nikdy alkohol.",
+  "hook_ru": "Перегрев: тень, охлаждение, питьё — никакого алкоголя."
+ },
+ "pp126": {
+  "cs": "V Česku je 155 číslo zdravotnické záchranné služby (ZZS). 150 jsou hasiči, 156 městská policie a 158 Policie ČR; funguje i jednotné evropské číslo 112, kde operátoři mluví také cizími jazyky. Při úrazu nebo náhlém onemocnění voláme přímo 155 – hovor jde rovnou ke zdravotnickému operátorovi, který nás může provést i resuscitací.",
+  "ru": "В Чехии 155 — номер скорой медицинской помощи (ZZS). 150 — пожарные, 156 — городская полиция, 158 — полиция ЧР; работает и единый европейский номер 112, где операторы говорят и на иностранных языках. При травме или внезапном заболевании звоним прямо на 155 — звонок сразу попадает к медицинскому диспетчеру, который может провести нас и через реанимацию.",
+  "hook_cs": "155 – záchranka; 158 – policie (osmička jako pouta); 150 – hasiči.",
+  "hook_ru": "155 — скорая; 158 — полиция (восьмёрка как наручники); 150 — пожарные."
+ },
+ "pp128": {
+  "cs": "Krev vystřikující z rány na krku znamená poranění velké tepny (krkavice) a vykrvácení hrozí během několika minut – proto ránu okamžitě a silně stlačíme prsty (přes gázu nebo kus čisté látky, ideálně v rukavicích) proti páteři a tlak udržíme až do předání ZZS (155 volá někdo jiný, nebo voláme sami přes hlasitý odposlech). Zaškrcovadlo ani tlakový obvaz kolem krku nepoužíváme – stáhly by krk, zaškrtily dýchací cesty a zastavily přívod krve do mozku i ze zdravé strany. Předklon hlavy s bradou na hrudi krvácení nezastaví.",
+  "ru": "Кровь, бьющая струёй из раны на шее, означает повреждение крупной артерии (сонной), и смерть от кровопотери может наступить за несколько минут — поэтому сразу сильно прижимаем рану пальцами (через салфетку или кусок ткани, лучше в перчатках) к позвоночнику и держим давление до передачи бригаде скорой (155 звонит кто-то другой, или звоним сами по громкой связи). Ни жгут, ни давящую повязку вокруг шеи не накладывают — они сдавили бы шею, перекрыли дыхательные пути и прекратили приток крови к мозгу и с неповреждённой стороны. Наклон головы вперёд с прижатым к груди подбородком кровотечение не остановит.",
+  "hook_cs": "Krk: tlač prsty proti páteři – nic kolem krku.",
+  "hook_ru": "Шея: прижать пальцами к позвоночнику — ничего вокруг шеи."
+ },
+ "pp139": {
+  "cs": "Vsedě nebo v polosedu s oporou horních končetin (např. o stůl či o kolena, tzv. poloha kočího) se hrudník lépe rozvine a zapojí se pomocné dýchací svaly. Vleže na zádech se dýchá hůř a stabilizovaná poloha je určena pro lidi v bezvědomí. Protišoková poloha (zvednuté nohy) přivede víc krve k srdci a plicím a dušnost může zhoršit.",
+  "ru": "В положении сидя или полусидя с опорой на руки (например, на стол или на колени, «поза кучера») грудная клетка лучше расправляется и подключаются вспомогательные дыхательные мышцы. Лёжа на спине дышать труднее, а стабильное положение предназначено для людей без сознания. Противошоковое положение (ноги подняты) увеличивает приток крови к сердцу и лёгким и может усилить одышку.",
+  "hook_cs": "Špatně se dýchá? Sed s oporou rukou.",
+  "hook_ru": "Трудно дышать? Сидя, с опорой на руки."
+ },
+ "pp141": {
+  "cs": "Podle ERC laik tep nehmatá: je to nespolehlivé (mýlí se i zdravotníci) a zdržuje to zahájení resuscitace. Stačí zjistit, že postižený nereaguje a nedýchá normálně – pak voláme 155 a začneme stlačovat hrudník. Hmatat krkavici 30 sekund znamená ztrátu času, tep na zápěstí (slabý či nitkovitý) o zahájení resuscitace nerozhoduje – rozhoduje, zda postižený reaguje a normálně dýchá – a hmatáním v oblasti solar plexu ani poslechem na hrudní kosti nic spolehlivě nezjistíme.",
+  "ru": "По ERC непрофессионал пульс не ищет: это ненадёжно (ошибаются даже медики) и задерживает начало реанимации. Достаточно установить, что пострадавший не реагирует и не дышит нормально, — тогда звоним 155 и начинаем компрессии грудной клетки. Щупать сонную артерию 30 секунд — потеря времени, пульс на запястье (слабый или нитевидный) не решает, начинать ли реанимацию, — решает то, реагирует ли человек и дышит ли нормально, а прощупывание солнечного сплетения или выслушивание грудины ничего надёжно не покажут.",
+  "hook_cs": "Nereaguje + nedýchá normálně = 155 a stlačování, tep nehledej.",
+  "hook_ru": "Не реагирует + не дышит нормально = 155 и компрессии, пульс не ищем."
+ }
+}
