@@ -14,7 +14,9 @@ const T = {
     reset:'Smazat můj postup', resetQ:'Opravdu smazat celý postup?',
     hello:'Ahoj! Připravíme se na zkoušku?', all:'Vše', anat:'Anatomie', pp:'První pomoc',
     mastered:'zvládnuto', learning:'učím se', fresh:'nové', weak:'chyby',
-    dailyT:'Denní trénink', dailyD:'10 otázek – nejdřív ty, které ti nejdou',
+    dailyT:'Denní trénink', dailyD:'10 otázek na opakování i nové učivo',
+    freshT:'Jen nové otázky', freshD:'Po 10 bez opakování, s vysvětlením po každé odpovědi.',
+    covered:'Všechny vybrané otázky jsou zodpovězené.', remaining:'Zbývá', moreFresh:'Pokračovat', answered:'Zodpovězeno',
     blitzT:'Blesk 60 s', blitzD:'Kolik správných odpovědí stihneš za minutu?',
     examT:'Zkouška nanečisto', examD:'Celý test A nebo B jako na zkoušce, vysvětlení až na konci',
     mistakesT:'Oprava chyb', mistakesD:'Jen otázky, ve kterých jsi chyboval(a)',
@@ -32,7 +34,9 @@ const T = {
     reset:'Сбросить мой прогресс', resetQ:'Точно сбросить весь прогресс?',
     hello:'Привет! Готовимся к экзамену?', all:'Всё', anat:'Анатомия', pp:'Первая помощь',
     mastered:'выучено', learning:'учу', fresh:'новые', weak:'ошибки',
-    dailyT:'Ежедневная тренировка', dailyD:'10 вопросов — сначала те, что даются хуже',
+    dailyT:'Ежедневная тренировка', dailyD:'10 вопросов на повторение и изучение нового',
+    freshT:'Только новые', freshD:'По 10 без повторов. После каждого ответа — объяснение.',
+    covered:'Все вопросы в этой подборке пройдены.', remaining:'Осталось', moreFresh:'Продолжить', answered:'Пройдено',
     blitzT:'Блиц 60 с', blitzD:'Сколько верных ответов успеешь за минуту?',
     examT:'Пробный экзамен', examD:'Весь тест A или B как на экзамене, объяснения в конце',
     mistakesT:'Работа над ошибками', mistakesD:'Только вопросы, где были ошибки',
@@ -120,7 +124,7 @@ function stats(list) {
   return { m, l, n: list.length - m - l, w, total: list.length };
 }
 function home() {
-  stopTimer(); hud();
+  stopTimer(); R = null; hud();
   const st = stats(pool());
   const pct = v => (100 * v / Math.max(1, st.total)).toFixed(1) + '%';
   const subjBtn = (k, e) => `<button class="subj ${S.subj === k ? 'on' : ''}" data-subj="${k}"><span class="e">${e}</span>${t(k)}</button>`;
@@ -130,6 +134,7 @@ function home() {
     <div class="muted small">${t('level')} ${level()} · ${t('best')} ⚡ ${S.best}</div>
     <div class="subjects">${subjBtn('all', '📚')}${subjBtn('anat', '🦴')}${subjBtn('pp', '🚑')}</div>
     <div class="card">
+      <div style="margin-bottom:8px"><b>${t('answered')}: ${st.total - st.n} / ${st.total}</b></div>
       <div class="bar"><i style="width:${pct(st.m)};background:var(--ok)"></i><i style="width:${pct(st.l)};background:var(--brand2)"></i></div>
       <div class="legend"><span><b style="background:var(--ok)"></b>${st.m} ${t('mastered')}</span>
         <span><b style="background:var(--brand2)"></b>${st.l} ${t('learning')}</span>
@@ -137,6 +142,7 @@ function home() {
         <span>❗ ${st.w} ${t('weak')}</span></div>
     </div>
     <div class="modes">
+      <button class="mode" data-go="fresh" ${st.n ? '' : 'disabled'}><span class="e">${st.n ? '➜' : '✓'}</span><div><b>${t('freshT')}</b><span>${t(st.n ? 'freshD' : 'covered')}</span></div><span class="badge">${st.n}</span></button>
       <button class="mode" data-go="daily"><span class="e">🎯</span><div><b>${t('dailyT')}</b><span>${t('dailyD')}</span></div></button>
       <button class="mode" data-go="blitz"><span class="e">⚡</span><div><b>${t('blitzT')}</b><span>${t('blitzD')}</span></div></button>
       <div class="mode" style="display:block"><div style="display:flex;gap:12px;align-items:center"><span class="e">📝</span><div><b>${t('examT')}</b><span>${t('examD')}</span></div></div>
@@ -154,17 +160,24 @@ function home() {
 /* ---------- sessions ---------- */
 let R = null, timer = null;
 function stopTimer() { if (timer) clearInterval(timer); timer = null; }
+const unseen = q => !S.cards[q.id]?.seen;
 function pickDaily() {
   const now = Date.now();
   const p = shuffle(pool());
   const score = q => { const c = S.cards[q.id]; if (!c || !c.seen) return 2; if (c.due <= now) return c.box <= 1 ? 0 : 1; return 3 + c.box; };
-  return p.sort((a, b) => score(a) - score(b)).slice(0, 10);
+  // Even a full backlog of due reviews must not starve unseen questions.
+  const reserved = new Set(p.filter(unseen).slice(0, 3));
+  const rest = p.filter(q => !reserved.has(q)).sort((a, b) => score(a) - score(b));
+  return shuffle([...reserved, ...rest.slice(0, 10 - reserved.size)]);
 }
 function start(mode, arg) {
   stopTimer();
   let list;
   if (mode === 'daily') list = pickDaily();
-  else if (mode === 'blitz') list = shuffle(pool());
+  else if (mode === 'fresh') {
+    list = pool().filter(unseen).slice(0, 10);
+    if (!list.length) return home();
+  } else if (mode === 'blitz') list = shuffle(pool());
   else if (mode === 'mistakes') {
     list = shuffle(pool().filter(q => { const c = S.cards[q.id]; return c && c.wrong && c.box <= 2; }));
     if (!list.length) { app.innerHTML = `<div class="card result"><div class="big">🎉</div><h2>${t('noMistakes')}</h2></div><button class="primary" id="h">${t('home')}</button>`; $('#h').onclick = home; return; }
@@ -217,12 +230,13 @@ function answer(k, btn) {
   beep(ok);
   btns.forEach(b => { const kk = +b.dataset.k; if (q.o[kk].ok) b.classList.add('ok'); else if (kk === k) b.classList.add('bad'); else b.classList.add('dim'); });
   if (ok) floatText('+' + gain, btn); else btn.closest('.card').classList.add('shake');
-  if (blitz) { setTimeout(() => { R.i++; if (R.i >= R.list.length) R.i = 0, R.list = shuffle(R.list); ask(); }, ok ? 350 : 1100); return; }
+  if (blitz) { const run = R; setTimeout(() => { if (R !== run || !timer) return; R.i++; if (R.i >= R.list.length) R.i = 0, R.list = shuffle(R.list); ask(); }, ok ? 350 : 1100); return; }
   $('#fb').innerHTML = explain(q, ok);
   $('#nextWrap').hidden = false;
   const nb = $('#nextBtn'); nb.focus({ preventScroll: true });
   nb.onclick = () => { R.i++; ask(); };
-  setTimeout(() => $('#fb').scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 50);
+  const feedback = $('#fb');
+  setTimeout(() => feedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 50);
 }
 function explain(q, ok) {
   const e = q.e || {}, L = S.expl;
@@ -258,13 +272,17 @@ function result(timeUp) {
   if (pct >= 80 && n >= 5) confetti();
   hud();
   const wrongs = R.mode === 'blitz' ? [] : R.wrong;
+  const fresh = R.mode === 'fresh';
+  const left = fresh ? pool().filter(unseen).length : 0;
+  const actions = `<button class="primary" id="again">${fresh ? (left ? t('moreFresh') + ' →' : t('dailyT')) : t('again')}</button><button class="secondary" id="h">${t('home')}</button>`;
+  if (fresh) head += `<p><b>${left ? t('remaining') + ': ' + left : t('covered')}</b></p>${actions}`;
   app.innerHTML = `<div class="card result">${head}</div>
     ${wrongs.length ? `<h2>${t('reviewWrong')} (${wrongs.length})</h2>` + wrongs.map(w => {
       const q = byId[w.id];
       return `<div class="card"><div class="src">${esc(srcLabel(q))}</div><div class="q" style="font-size:17px">${esc(q.q.cs)}${ruLine(q.q.ru)}</div>
         <p class="small" style="color:var(--bad)">✗ ${esc(q.o[w.k].cs)}</p>${explain(q, undefined)}</div>`; }).join('') : ''}
-    <button class="primary" id="again">${t('again')}</button><button class="secondary" id="h">${t('home')}</button>`;
-  $('#again').onclick = () => start(R.mode, R.arg); $('#h').onclick = home;
+    ${fresh ? '' : actions}`;
+  $('#again').onclick = () => start(fresh && !left ? 'daily' : R.mode, R.arg); $('#h').onclick = home;
   scrollTo(0, 0);
 }
 function browse() {

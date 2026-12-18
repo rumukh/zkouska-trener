@@ -4,7 +4,8 @@ A playful trainer for Czech practice exams in **anatomy** (*Zkušební test anat
 
 **Live:** https://rumukh.github.io/zkouska-trener/
 
-- 🎯 Daily practice with spaced repetition (Leitner boxes): weak questions come back first
+- ➜ New questions only: batches of up to 10 unanswered questions per subject or across both subjects, with immediate explanations. Every answer counts toward coverage, even a mistake.
+- 🎯 Daily practice with spaced repetition (Leitner boxes): reserve 3 of 10 places for new questions when available, then prioritize due reviews.
 - ⚡ 60-second blitz with a personal record
 - 📝 Mock exam: a full A or B test in its printed order, with a PROSPĚL/NEPROSPĚL result
 - 🩹 Mistakes review, 📖 browse everything
