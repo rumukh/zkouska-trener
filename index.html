@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cut">
-<title>Zkouška trenér · Anatomie & První pomoc</title>
+<title>Zkouška trenér · Anatomie, první pomoc a diagnostika</title>
 <meta name="description" content="Hravá příprava na zkušební testy z anatomie a první pomoci. Vysvětlení ke každé odpovědi, volitelný ruský překlad.">
 <meta name="theme-color" content="#0f766e">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🫀</text></svg>">
@@ -36,6 +36,11 @@
   </form>
 </dialog>
 <script src="data.js"></script>
+<dialog id="guide" aria-labelledby="guideTitle">
+  <div class="guideTop"><strong id="guideTitle">Diagnostika</strong><button id="guidePrint" class="chip">Tisk</button><button id="guideClose" class="chip">Zavřít</button></div>
+  <iframe title="Diagnostika – analýza těla" id="guidePage"></iframe>
+</dialog>
+<script src="diagnostika.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

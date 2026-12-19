@@ -2,13 +2,19 @@
 (() => {
 'use strict';
 const QS = window.QUESTIONS || [];
-const byId = Object.fromEntries(QS.map(q => [q.id, q]));
+const DQ = window.DIAG || [], chapters = window.DIAG_CHAPTERS || [];
+const byId = Object.fromEntries([...QS,...DQ].map(q => [q.id, q]));
 const $ = s => document.querySelector(s);
 const app = $('#app');
 
 /* ---------- i18n ---------- */
 const T = {
   cs: {
+    diag:'Diagnostika', diagD:'Analýza těla · příručka a trénink', read:'Otevřít příručku', practice:'Procvičit',
+    cases:'Nové úlohy', casesD:'Až 5 situací bez opakování. Po odpovědi si můžeš otevřít příslušné schéma.',
+    study:'Příručka', plate:'Ukázat schéma', row:'řádek', print:'Tisk', close:'Zavřít', enlarge:'Zvětšit schéma', shrink:'Celé schéma',
+    diagNote:'Úlohy podle příručky, nikoli oficiální test. Pozorování samo o sobě nestačí ke stanovení diagnózy.',
+    diagBack:'Zpět na diagnostiku', mixed:'Smíšený trénink', retryD:'Zopakovat chyby', chapters:'Kapitoly',
     appName:'Zkouška trenér', settings:'Nastavení', uiLang:'Jazyk aplikace', subtitles:'Ruský překlad pod textem',
     subtitlesHint:'Pod každou otázkou a odpovědí se zobrazí ruský překlad.', explLang:'Jazyk vysvětlení', sound:'Zvuky',
     reset:'Smazat můj postup', resetQ:'Opravdu smazat celý postup?',
@@ -29,6 +35,11 @@ const T = {
     src:'v testu', perfect:'Bez chyby!', good:'Dobrá práce!', keep:'Ještě potrénuj, jde to!', level:'Úroveň'
   },
   ru: {
+    diag:'Диагностика', diagD:'Анализ тела · методичка и тренировка', read:'Открыть методичку', practice:'Тренировка',
+    cases:'Новые задания', casesD:'До 5 ситуаций без повторов. После ответа можно открыть нужную схему.',
+    study:'Методичка', plate:'Показать схему', row:'строка', print:'Печать', close:'Закрыть', enlarge:'Увеличить схему', shrink:'Схема целиком',
+    diagNote:'Это задания по методичке, не экзаменационные вопросы. Одного наблюдения недостаточно для постановки диагноза.',
+    diagBack:'К разделу диагностики', mixed:'Смешанная тренировка', retryD:'Повторить ошибки', chapters:'Темы',
     appName:'Тренажёр к экзамену', settings:'Настройки', uiLang:'Язык интерфейса', subtitles:'Русский подстрочный перевод',
     subtitlesHint:'Под каждым вопросом и ответом будет русский перевод.', explLang:'Язык объяснений', sound:'Звуки',
     reset:'Сбросить мой прогресс', resetQ:'Точно сбросить весь прогресс?',
@@ -84,6 +95,7 @@ const pool = () => QS.filter(q => S.subj === 'all' || q.subj === S.subj);
 const ruLine = ru => S.subs && ru ? `<span class="ru">${esc(ru)}</span>` : '';
 const subjName = s => t(s);
 function srcLabel(q) {
+  if (q.subj === 'diag') return `${chapterName(q.ch)} · ${t('row')} ${q.row}`;
   return q.src.map(s => `${t('exam')} ${s[0]} · ${s.slice(1)}`).join(', ');
 }
 function hud() { $('#xp').textContent = S.xp; $('#streak').textContent = S.streak; }
@@ -124,6 +136,7 @@ function stats(list) {
   return { m, l, n: list.length - m - l, w, total: list.length };
 }
 function home() {
+  if (location.hash === '#diagnostika') history.replaceState(null,'',location.pathname+location.search);
   stopTimer(); R = null; hud();
   const st = stats(pool());
   const pct = v => (100 * v / Math.max(1, st.total)).toFixed(1) + '%';
@@ -132,6 +145,7 @@ function home() {
   app.innerHTML = `
     <h1>${t('hello')}</h1>
     <div class="muted small">${t('level')} ${level()} · ${t('best')} ⚡ ${S.best}</div>
+    ${DQ.length ? `<a href="#diagnostika" class="diagEntry"><div><b>${t('diag')}</b><span>${t('diagD')}</span></div><strong>${stats(DQ).total-stats(DQ).n}/${DQ.length} ›</strong></a>` : ''}
     <div class="subjects">${subjBtn('all', '📚')}${subjBtn('anat', '🦴')}${subjBtn('pp', '🚑')}</div>
     <div class="card">
       <div style="margin-bottom:8px"><b>${t('answered')}: ${st.total - st.n} / ${st.total}</b></div>
@@ -157,6 +171,70 @@ function home() {
   scrollTo(0, 0);
 }
 
+/* ---------- practical diagnostics: independent from the exam pool ---------- */
+const chapterName = n => chapters[n-1][S.ui==='ru'?2:1];
+const missed = q => S.cards[q.id]?.wrong && S.cards[q.id].box===1;
+function diagnosticHub(){
+  stopTimer(); R=null; hud();
+  const left=DQ.filter(unseen).length, errors=DQ.filter(missed).length;
+  app.innerHTML=`<button id="backHome" class="chip">‹ ${t('home')}</button>
+    <h1>${t('diag')} · ${S.ui==='ru'?'Анализ тела':'Analýza těla'}</h1>
+    <p class="muted small">${t('diagNote')}</p>
+    <div class="card diagStart">
+      <b>${t('answered')}: ${DQ.length-left} / ${DQ.length}</b>
+      <div class="bar"><i style="background:var(--brand2);width:${100*(1-left/DQ.length)}%"></i></div>
+      <button class="primary" data-guide="0">${t('read')} · CZ</button>
+      <button class="secondary" data-drill="new" ${left?'':'disabled'}>${left?t('cases')+' · '+left+' →':'✓ '+t('covered')}</button>
+      ${left?`<p class="muted small">${t('casesD')}</p>`:''}
+      <div class="diagBtns"><button class="chip" data-drill="mix">${t('mixed')} · 5</button>
+        ${errors?`<button class="chip" data-drill="errors">${t('retryD')} · ${errors}</button>`:''}</div>
+    </div>
+    <h2>${t('chapters')}</h2>`+chapters.map((_,i)=>{
+      const n=i+1, items=DQ.filter(q=>q.ch===n);
+      return `<div class="card diagChapter"><b>${n}. ${chapterName(n)}</b><span class="muted small">${items.length-items.filter(unseen).length} / ${items.length}</span>
+        <div class="diagBtns"><button class="chip" data-guide="${n}">${t('study')}</button><button class="chip" data-drill="${n}">${t('practice')} →</button></div></div>`;
+    }).join('');
+  $('#backHome').onclick=home;
+  app.querySelectorAll('[data-drill]').forEach(b=>b.onclick=()=>start('diag',Number(b.dataset.drill)||b.dataset.drill));
+  bindGuide();scrollTo(0,0);
+}
+function bindGuide(){
+  app.querySelectorAll('[data-guide]').forEach(b=>b.onclick=()=>openGuide(+b.dataset.guide,+b.dataset.row));
+}
+function openGuide(ch,row){
+  const guide=$('#guide'), frame=$('#guidePage');
+  $('#guideTitle').textContent=ch?chapterName(ch)+(row?` · ${t('row')} ${row}`:''):t('study');
+  $('#guidePrint').textContent=t('print'); $('#guideClose').textContent=t('close');
+  $('#guideClose').onclick=()=>guide.close();
+  $('#guidePrint').onclick=()=>frame.contentWindow.print();
+  guide.showModal();
+  function focusChapter(){
+    const doc=frame.contentDocument;
+    doc.querySelectorAll('tr.selected').forEach(tr=>tr.classList.remove('selected'));
+    doc.querySelectorAll('.scroll').forEach(box=>{
+      box.classList.remove('zoom');box.scrollTo(0,0);
+      const btn=box.parentNode.querySelector('.zoom-button')||doc.createElement('button');
+      btn.className='zoom-button';btn.textContent='+ '+t('enlarge');btn.setAttribute('aria-pressed','false');
+      box.before(btn);
+      btn.onclick=box.onclick=()=>{
+        const zoomed=box.classList.toggle('zoom');
+        btn.textContent=zoomed?'− '+t('shrink'):'+ '+t('enlarge');btn.setAttribute('aria-pressed',String(zoomed));
+        box.scrollTo((box.scrollWidth-box.clientWidth)/2,0);
+      };
+    });
+    const part=ch && doc.getElementById(chapters[ch-1][0]);
+    if(part && row) part.querySelectorAll('tbody tr')[row-1]?.classList.add('selected');
+    if(part) part.scrollIntoView(); else frame.contentWindow.scrollTo(0,0);
+    $('#guidePrint').disabled=false;
+  }
+  if(frame.contentDocument?.querySelector('#zezadu')) focusChapter();
+  else {
+    $('#guidePrint').disabled=true;
+    frame.onload=focusChapter;
+    frame.src='prirucka.html';
+  }
+}
+
 /* ---------- sessions ---------- */
 let R = null, timer = null;
 function stopTimer() { if (timer) clearInterval(timer); timer = null; }
@@ -173,7 +251,11 @@ function pickDaily() {
 function start(mode, arg) {
   stopTimer();
   let list;
-  if (mode === 'daily') list = pickDaily();
+  if (mode === 'diag') {
+    list = arg==='new' ? DQ.filter(unseen).slice(0,5) : arg==='errors' ? shuffle(DQ.filter(missed)) :
+      arg==='mix' ? shuffle(DQ).slice(0,5) : shuffle(DQ.filter(q=>q.ch===arg));
+    if(!list.length) return diagnosticHub();
+  } else if (mode === 'daily') list = pickDaily();
   else if (mode === 'fresh') {
     list = pool().filter(unseen).slice(0, 10);
     if (!list.length) return home();
@@ -194,15 +276,16 @@ function start(mode, arg) {
   }
   ask();
 }
-function ask() {
+function ask(order) {
   const q = R.list[R.i];
   if (!q) return result();
   const exam = R.mode === 'exam', blitz = R.mode === 'blitz';
   const letters = 'abcd';
   // exam keeps printed order (like on paper); others shuffle to avoid memorising letter positions
-  R.order = exam ? q.o.map((_, k) => k) : shuffle(q.o.map((_, k) => k));
+  R.order = order || (exam ? q.o.map((_, k) => k) : shuffle(q.o.map((_, k) => k)));
   const progress = blitz ? '' : `<div class="bar"><i style="width:${100 * R.i / R.list.length}%;background:var(--brand2)"></i></div>`;
   app.innerHTML = `
+    ${R.mode==='diag' ? `<button class="chip" id="backDiag">‹ ${t('diagBack')}</button>` : ''}
     <div class="qhead">${blitz ? `<span class="timer" id="timer">⏱ ${R.left} s</span><span style="flex:1"></span>` : progress}
       <span class="muted small">${blitz ? '✔ ' + R.ok : (R.i + 1) + '/' + R.list.length}</span>
       <span class="combo">${R.combo >= 2 ? '🔥×' + R.combo : ''}</span></div>
@@ -213,6 +296,7 @@ function ask() {
       <div id="fb"></div>
     </div>
     <div class="next" id="nextWrap" hidden><button id="nextBtn">${R.i + 1 >= R.list.length && !blitz ? t('finish') : t('next')} →</button></div>`;
+  if ($('#backDiag')) $('#backDiag').onclick = diagnosticHub;
   app.querySelectorAll('.opt').forEach(b => b.onclick = () => answer(+b.dataset.k, b));
   scrollTo(0, 0);
 }
@@ -228,10 +312,16 @@ function answer(k, btn) {
   const gain = ok ? 10 + Math.min(R.combo - 1, 5) * 2 : 0;
   R.xp += gain; S.xp += gain; save(); hud();
   beep(ok);
-  btns.forEach(b => { const kk = +b.dataset.k; if (q.o[kk].ok) b.classList.add('ok'); else if (kk === k) b.classList.add('bad'); else b.classList.add('dim'); });
   if (ok) floatText('+' + gain, btn); else btn.closest('.card').classList.add('shake');
+  showFeedback(q,k,ok);
+}
+function showFeedback(q,k,ok) {
+  const blitz=R.mode==='blitz';
+  const btns=app.querySelectorAll('.opt');
+  btns.forEach(b => { b.disabled=true; const kk = +b.dataset.k; if (q.o[kk].ok) b.classList.add('ok'); else if (kk === k) b.classList.add('bad'); else b.classList.add('dim'); });
   if (blitz) { const run = R; setTimeout(() => { if (R !== run || !timer) return; R.i++; if (R.i >= R.list.length) R.i = 0, R.list = shuffle(R.list); ask(); }, ok ? 350 : 1100); return; }
   $('#fb').innerHTML = explain(q, ok);
+  if (q.subj==='diag') bindGuide();
   $('#nextWrap').hidden = false;
   const nb = $('#nextBtn'); nb.focus({ preventScroll: true });
   nb.onclick = () => { R.i++; ask(); };
@@ -250,6 +340,7 @@ function explain(q, ok) {
   if (!ok) html += `<p><b>${t('rightIs')}</b> ${esc(right.cs)}${ruLine(right.ru)}</p>`;
   html += L === 'both' ? part('cs') + part('ru') : part(L);
   if (q.notes && q.notes.length && (S.subs || S.ui === 'ru')) html += q.notes.map(n => `<div class="note">⚠ ${esc(n)}</div>`).join('');
+  if (q.subj==='diag') html += `<button class="secondary" data-guide="${q.ch}" data-row="${q.row}">${t('plate')} · ${t('row')} ${q.row}</button>`;
   return html + '</div>';
 }
 function result(timeUp) {
@@ -272,9 +363,10 @@ function result(timeUp) {
   if (pct >= 80 && n >= 5) confetti();
   hud();
   const wrongs = R.mode === 'blitz' ? [] : R.wrong;
-  const fresh = R.mode === 'fresh';
-  const left = fresh ? pool().filter(unseen).length : 0;
-  const actions = `<button class="primary" id="again">${fresh ? (left ? t('moreFresh') + ' →' : t('dailyT')) : t('again')}</button><button class="secondary" id="h">${t('home')}</button>`;
+  const diagnostic = R.mode === 'diag';
+  const fresh = R.mode === 'fresh' || (diagnostic && R.arg === 'new');
+  const left = fresh ? (diagnostic ? DQ : pool()).filter(unseen).length : 0;
+  const actions = `<button class="primary" id="again">${fresh ? (left ? t('moreFresh') + ' →' : t(diagnostic?'mixed':'dailyT')) : t('again')}</button><button class="secondary" id="h">${t(diagnostic?'diagBack':'home')}</button>`;
   if (fresh) head += `<p><b>${left ? t('remaining') + ': ' + left : t('covered')}</b></p>${actions}`;
   app.innerHTML = `<div class="card result">${head}</div>
     ${wrongs.length ? `<h2>${t('reviewWrong')} (${wrongs.length})</h2>` + wrongs.map(w => {
@@ -282,7 +374,15 @@ function result(timeUp) {
       return `<div class="card"><div class="src">${esc(srcLabel(q))}</div><div class="q" style="font-size:17px">${esc(q.q.cs)}${ruLine(q.q.ru)}</div>
         <p class="small" style="color:var(--bad)">✗ ${esc(q.o[w.k].cs)}</p>${explain(q, undefined)}</div>`; }).join('') : ''}
     ${fresh ? '' : actions}`;
-  $('#again').onclick = () => start(fresh && !left ? 'daily' : R.mode, R.arg); $('#h').onclick = home;
+  if (diagnostic) {
+    bindGuide();
+    const done = R.arg==='errors' && !DQ.some(missed);
+    if(done) $('#again').textContent=t('mixed');
+    $('#again').onclick = () => start('diag',done || (fresh && !left) ? 'mix' : R.arg);
+    $('#h').onclick = diagnosticHub;
+  } else {
+    $('#again').onclick = () => start(fresh && !left ? 'daily' : R.mode, R.arg); $('#h').onclick = home;
+  }
   scrollTo(0, 0);
 }
 function browse() {
@@ -310,16 +410,33 @@ $('#subs').onchange = e => { S.subs = e.target.checked; save(); };
 $('#explLang').onchange = e => { S.expl = e.target.value; save(); };
 $('#sound').onchange = e => { S.sound = e.target.checked; save(); };
 $('#resetBtn').onclick = () => { if (confirm(t('resetQ'))) { const keep = { ui: S.ui, subs: S.subs, expl: S.expl, sound: S.sound }; S = Object.assign({}, defaults, keep, { cards: {} }); save(); dlg.close(); home(); } };
-dlg.addEventListener('close', () => { if (!R || !app.querySelector('.opt')) home(); else if (R) { /* re-render current question with new language */ const fb = $('#fb'); if (!fb || !fb.innerHTML) ask(); } });
+dlg.addEventListener('close', () => {
+  if(location.hash==='#diagnostika') {
+    if(!R || !$('#fb')) return diagnosticHub();
+    const answered = $('#fb').hasChildNodes();
+    const savedOrder = R.order;
+    ask(savedOrder);
+    if(answered) {
+      const q=R.list[R.i], last=R.answers.at(-1);
+      showFeedback(q,last.k,last.ok);
+    }
+    return;
+  }
+  if (!R || !app.querySelector('.opt')) home(); else if (R) { /* re-render current question with new language */ const fb = $('#fb'); if (!fb || !fb.innerHTML) ask(); } });
 $('#homeBtn').onclick = home;
 document.addEventListener('keydown', e => {
-  if (dlg.open) return;
+  if (dlg.open || $('#guide').open) return;
   const opts = [...app.querySelectorAll('button.opt:not([disabled])')];
   const i = '1234abcd'.indexOf(e.key.toLowerCase());
   if (opts.length && i >= 0) { opts[i % 4] && opts[i % 4].click(); return; }
   if ((e.key === 'Enter' || e.key === ' ') && $('#nextBtn') && !$('#nextWrap').hidden) { e.preventDefault(); $('#nextBtn').click(); }
 });
 
-applyI18n(); home();
+function route(){
+  if ($('#guide').open) $('#guide').close();
+  if(location.hash==='#diagnostika' && DQ.length) diagnosticHub(); else home();
+}
+addEventListener('hashchange',route);
+applyI18n(); route();
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 })();

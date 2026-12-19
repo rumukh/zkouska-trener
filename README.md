@@ -16,3 +16,8 @@ A playful trainer for Czech practice exams in **anatomy** (*Zkušební test anat
 Answers follow the course's answer keys. Where a key differs from textbooks or current ERC guidelines, a ⚠ note explains it.
 
 Data: `src/questions.json`, `src/explanations.json` → `python3 tools/build_data.py` → `data.js`. No build step otherwise.
+
+## Diagnostika · analýza těla
+
+[Study hub](https://rumukh.github.io/zkouska-trener/#diagnostika) · [Czech handout, v6](prirucka.html).
+The five chapters include six zoomable diagrams. The 25 bilingual practice situations in `diagnostika.js` link to a chapter and numbered table row. They are study prompts, not official exam questions or clinical diagnoses. Their `diag` IDs use the existing local progress store but do not enter the 141-question exam pool. Review by chapter, in mixed sets of five, by mistakes, or only unanswered cases. Keep IDs stable when extending the set.

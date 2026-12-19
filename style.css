@@ -84,3 +84,14 @@ hr{border:0;border-top:1px solid var(--line);margin:12px 0}
 #confetti{position:fixed;inset:0;pointer-events:none;z-index:8}
 .footer{text-align:center;font-size:12px;color:var(--muted);margin-top:24px}
 .footer a{color:inherit}
+/* Practical diagnostics */
+.diagEntry,.diagChapter{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.diagEntry{color:var(--ink);background:color-mix(in srgb,var(--brand2) 10%,var(--card));border:1px solid var(--brand2);border-radius:14px;padding:10px 14px;margin:14px 0;text-decoration:none}
+.diagEntry span{display:block;color:var(--muted);font-size:13px}.diagEntry strong{white-space:nowrap}
+.diagStart .bar{margin:8px 0 16px}.diagBtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.diagBtns button,#guide button,#backDiag,#backHome{min-height:42px}
+.diagStart .secondary:disabled{color:var(--muted);cursor:default}.diagChapter .diagBtns{margin-top:0;flex-basis:100%}.diagChapter button{flex:auto}.diagChapter button:last-child{color:var(--ink);border-color:var(--brand2)}
+#backDiag,#backHome{margin-bottom:10px}#guide{width:min(100%,1190px);max-width:100%;height:96vh;height:96dvh;max-height:100%;overflow:hidden}
+#guide[open]{display:flex;flex-direction:column}#guidePage{border:0;width:100%;flex:1;min-height:0;background:white}
+.guideTop{display:flex;align-items:center;gap:6px;padding:8px;background:var(--brand);color:white}.guideTop strong{flex:1;font-size:14px}.guideTop .chip{color:var(--ink);padding:4px 9px}
+body:has(#guide[open]){overflow:hidden}
+@media(max-width:640px){#guide{height:100%;width:100%;border-radius:0}}
