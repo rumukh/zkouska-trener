@@ -189,9 +189,10 @@ function diagnosticHub(){
       <div class="diagBtns"><button class="chip" data-drill="mix">${t('mixed')} · 5</button>
         ${errors?`<button class="chip" data-drill="errors">${t('retryD')} · ${errors}</button>`:''}</div>
     </div>
-    <h2>${t('chapters')}</h2>`+chapters.map((_,i)=>{
+    <h2>${t('chapters')}</h2>`+chapters.map(([id],i)=>{
       const n=i+1, items=DQ.filter(q=>q.ch===n);
-      return `<div class="card diagChapter"><b>${n}. ${chapterName(n)}</b><span class="muted small">${items.length-items.filter(unseen).length} / ${items.length}</span>
+      return `<div class="card diagChapter"><img class="diagPic" data-guide="${n}" src="img/nahled-${id}.webp" alt="" width="96" height="96">
+        <b>${n}. ${chapterName(n)}</b><span class="muted small">${items.length-items.filter(unseen).length} / ${items.length}</span>
         <div class="diagBtns"><button class="chip" data-guide="${n}">${t('study')}</button><button class="chip" data-drill="${n}">${t('practice')} →</button></div></div>`;
     }).join('');
   $('#backHome').onclick=home;

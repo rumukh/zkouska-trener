@@ -20,4 +20,8 @@ Data: `src/questions.json`, `src/explanations.json` → `python3 tools/build_dat
 ## Diagnostika · analýza těla
 
 [Study hub](https://rumukh.github.io/zkouska-trener/#diagnostika) · [Czech handout, v6](prirucka.html).
-The five chapters include six zoomable diagrams. The 25 bilingual practice situations in `diagnostika.js` link to a chapter and numbered table row. They are study prompts, not official exam questions or clinical diagnoses. Their `diag` IDs use the existing local progress store but do not enter the 141-question exam pool. Review by chapter, in mixed sets of five, by mistakes, or only unanswered cases. Keep IDs stable when extending the set.
+The five chapters include six zoomable diagrams: anatomical renders in `img/` with live text labels, so wording can be edited directly in `prirucka.html`. On phones, letter and number markers with a key below replace the side labels. The 25 bilingual practice situations in `diagnostika.js` link to a chapter and numbered table row. They are study prompts, not official exam questions or clinical diagnoses. Their `diag` IDs use the existing local progress store but do not enter the 141-question exam pool. Review by chapter, in mixed sets of five, by mistakes, or only unanswered cases. Keep IDs stable when extending the set.
+
+When adding or renaming an image, update the list in `sw.js` and bump its cache name; one wrong path stops the offline install.
+
+The renders are adapted from [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html), © The Database Center for Life Science, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); recoloured, sectioned and re-posed. Keep this credit and the one in the handout's footer.

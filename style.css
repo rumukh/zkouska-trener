@@ -85,11 +85,13 @@ hr{border:0;border-top:1px solid var(--line);margin:12px 0}
 .footer{text-align:center;font-size:12px;color:var(--muted);margin-top:24px}
 .footer a{color:inherit}
 /* Practical diagnostics */
-.diagEntry,.diagChapter{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.diagEntry{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.diagChapter{display:grid;grid-template-columns:96px 1fr auto;align-items:center;gap:8px 14px}
+.diagPic{grid-row:1/3;width:96px;height:96px;border-radius:12px;cursor:pointer;background:color-mix(in srgb,var(--brand2) 12%,var(--card))}
 .diagEntry{color:var(--ink);background:color-mix(in srgb,var(--brand2) 10%,var(--card));border:1px solid var(--brand2);border-radius:14px;padding:10px 14px;margin:14px 0;text-decoration:none}
 .diagEntry span{display:block;color:var(--muted);font-size:13px}.diagEntry strong{white-space:nowrap}
 .diagStart .bar{margin:8px 0 16px}.diagBtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.diagBtns button,#guide button,#backDiag,#backHome{min-height:42px}
-.diagStart .secondary:disabled{color:var(--muted);cursor:default}.diagChapter .diagBtns{margin-top:0;flex-basis:100%}.diagChapter button{flex:auto}.diagChapter button:last-child{color:var(--ink);border-color:var(--brand2)}
+.diagStart .secondary:disabled{color:var(--muted);cursor:default}.diagChapter .diagBtns{margin-top:0;grid-column:2/-1}.diagChapter button{flex:auto}.diagChapter button:last-child{color:var(--ink);border-color:var(--brand2)}
 #backDiag,#backHome{margin-bottom:10px}#guide{width:min(100%,1190px);max-width:100%;height:96vh;height:96dvh;max-height:100%;overflow:hidden}
 #guide[open]{display:flex;flex-direction:column}#guidePage{border:0;width:100%;flex:1;min-height:0;background:white}
 .guideTop{display:flex;align-items:center;gap:6px;padding:8px;background:var(--brand);color:white}.guideTop strong{flex:1;font-size:14px}.guideTop .chip{color:var(--ink);padding:4px 9px}
