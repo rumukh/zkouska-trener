@@ -91,6 +91,7 @@ hr{border:0;border-top:1px solid var(--line);margin:12px 0}
 .diagEntry{color:var(--ink);background:color-mix(in srgb,var(--brand2) 10%,var(--card));border:1px solid var(--brand2);border-radius:14px;padding:10px 14px;margin:14px 0;text-decoration:none}
 .diagEntry span{display:block;color:var(--muted);font-size:13px}.diagEntry strong{white-space:nowrap}
 .diagStart .bar{margin:8px 0 16px}.diagBtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.diagBtns button,#guide button,#backDiag,#backHome{min-height:42px}
+.diagStart .pdf{display:flex;align-items:center;justify-content:center;width:fit-content;min-height:42px;margin:8px auto 16px;color:inherit;text-decoration:none}
 .diagStart .secondary:disabled{color:var(--muted);cursor:default}.diagChapter .diagBtns{margin-top:0;grid-column:2/-1}.diagChapter button{flex:auto}.diagChapter button:last-child{color:var(--ink);border-color:var(--brand2)}
 #backDiag,#backHome{margin-bottom:10px}#guide{width:min(100%,1190px);max-width:100%;height:96vh;height:96dvh;max-height:100%;overflow:hidden}
 #guide[open]{display:flex;flex-direction:column}#guidePage{border:0;width:100%;flex:1;min-height:0;background:white}

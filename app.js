@@ -3,6 +3,7 @@
 'use strict';
 const QS = window.QUESTIONS || [];
 const DQ = window.DIAG || [], chapters = window.DIAG_CHAPTERS || [];
+const PDF = 'diagnostika-analyza-tela-cz-v7.pdf';
 const byId = Object.fromEntries([...QS,...DQ].map(q => [q.id, q]));
 const $ = s => document.querySelector(s);
 const app = $('#app');
@@ -10,7 +11,7 @@ const app = $('#app');
 /* ---------- i18n ---------- */
 const T = {
   cs: {
-    diag:'Diagnostika', diagD:'Analýza těla · příručka a trénink', read:'Otevřít příručku', practice:'Procvičit',
+    diag:'Diagnostika', diagD:'Analýza těla · příručka a trénink', read:'Otevřít příručku', pdf:'Stáhnout PDF k tisku', practice:'Procvičit',
     cases:'Nové úlohy', casesD:'Až 5 situací bez opakování. Po odpovědi si můžeš otevřít příslušné schéma.',
     study:'Příručka', plate:'Ukázat schéma', row:'řádek', print:'Tisk', close:'Zavřít', enlarge:'Zvětšit schéma', shrink:'Celé schéma',
     diagNote:'Úlohy podle příručky, nikoli oficiální test. Pozorování samo o sobě nestačí ke stanovení diagnózy.',
@@ -35,7 +36,7 @@ const T = {
     src:'v testu', perfect:'Bez chyby!', good:'Dobrá práce!', keep:'Ještě potrénuj, jde to!', level:'Úroveň'
   },
   ru: {
-    diag:'Диагностика', diagD:'Анализ тела · методичка и тренировка', read:'Открыть методичку', practice:'Тренировка',
+    diag:'Диагностика', diagD:'Анализ тела · методичка и тренировка', read:'Открыть методичку', pdf:'Скачать PDF для печати', practice:'Тренировка',
     cases:'Новые задания', casesD:'До 5 ситуаций без повторов. После ответа можно открыть нужную схему.',
     study:'Методичка', plate:'Показать схему', row:'строка', print:'Печать', close:'Закрыть', enlarge:'Увеличить схему', shrink:'Схема целиком',
     diagNote:'Это задания по методичке, не экзаменационные вопросы. Одного наблюдения недостаточно для постановки диагноза.',
@@ -184,6 +185,7 @@ function diagnosticHub(){
       <b>${t('answered')}: ${DQ.length-left} / ${DQ.length}</b>
       <div class="bar"><i style="background:var(--brand2);width:${100*(1-left/DQ.length)}%"></i></div>
       <button class="primary" data-guide="0">${t('read')} · CZ</button>
+      <a class="chip pdf" href="${PDF}" download>${t('pdf')} · CZ ↓</a>
       <button class="secondary" data-drill="new" ${left?'':'disabled'}>${left?t('cases')+' · '+left+' →':'✓ '+t('covered')}</button>
       ${left?`<p class="muted small">${t('casesD')}</p>`:''}
       <div class="diagBtns"><button class="chip" data-drill="mix">${t('mixed')} · 5</button>

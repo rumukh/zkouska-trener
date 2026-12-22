@@ -19,8 +19,10 @@ Data: `src/questions.json`, `src/explanations.json` → `python3 tools/build_dat
 
 ## Diagnostika · analýza těla
 
-[Study hub](https://rumukh.github.io/zkouska-trener/#diagnostika) · [Czech handout, v6](prirucka.html).
+[Study hub](https://rumukh.github.io/zkouska-trener/#diagnostika) · [Czech handout, v7](prirucka.html) · [PDF for printing](diagnostika-analyza-tela-cz-v7.pdf).
 The five chapters include six zoomable diagrams: anatomical renders in `img/` with live text labels, so wording can be edited directly in `prirucka.html`. On phones, letter and number markers with a key below replace the side labels. The 25 bilingual practice situations in `diagnostika.js` link to a chapter and numbered table row. They are study prompts, not official exam questions or clinical diagnoses. Their `diag` IDs use the existing local progress store but do not enter the 141-question exam pool. Review by chapter, in mixed sets of five, by mistakes, or only unanswered cases. Keep IDs stable when extending the set.
+
+The PDF is a separate A4 print edition with larger labels. Nothing in this repo generates it: when the handout changes, replace the file, then update `PDF` in `app.js` and the link above. It is not cached for offline use.
 
 When adding or renaming an image, update the list in `sw.js` and bump its cache name; one wrong path stops the offline install.
 
